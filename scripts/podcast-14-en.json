@@ -1,0 +1,74 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 205,
+    "text": "This poster is just about antibiotics. Why does it need a whole campaign?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 188,
+    "text": "Because misusing them creates antimicrobial resistance, or AMR, a huge global threat."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 205,
+    "text": "What exactly is AMR?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 188,
+    "text": "It's when bacteria evolve so antibiotics stop working against them."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 205,
+    "text": "Is that actually common?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 188,
+    "text": "Very. WHO links bacterial AMR to over four point seven million deaths worldwide in 2021 alone."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 205,
+    "text": "What causes bacteria to become resistant like that?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 188,
+    "text": "Mainly misuse, wrong antibiotic, wrong dose, or stopping a course too early."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 205,
+    "text": "So what does this poster actually tell people to do?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 188,
+    "text": "Three things: take it exactly as prescribed, never share it, never take someone else's."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 205,
+    "text": "So one patient's choice really matters?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 188,
+    "text": "Exactly. Every unnecessary or incomplete course makes resistant bacteria more likely to survive."
+  }
+]

@@ -1,0 +1,65 @@
+---
+title: "Poster 24 — Breast Health Awareness"
+subtitle: "Know the Warning Signs"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+Breast cancer is the most common cancer in women in most countries worldwide. WHO estimates about 2.4 million women were diagnosed and 694,000 died from breast cancer globally in 2024. About 80% of cases occur in women with no modifiable risk factor other than being female and over 40. In India, breast cancer is now the leading cancer among women, and late-stage detection remains a major driver of poor outcomes.
+
+**Epidemiological Triad / Web of Causation**
+Agent: abnormal cell growth in breast tissue, driven by genetic (e.g. BRCA1/BRCA2/PALB2 mutations), hormonal, and lifestyle factors. Host: age (risk rises sharply over 40), reproductive history, family history. Environment: obesity, harmful alcohol use, tobacco use, postmenopausal hormone therapy, and low awareness/limited access to screening in some settings — all raise population-level risk or delay detection.
+
+**Risk Factors & Outcomes**
+Non-modifiable: being female, increasing age, family history, inherited gene mutations. Modifiable: obesity, alcohol use, tobacco use, physical inactivity, certain hormone therapies. Untreated or late-detected outcomes: local spread to skin and underarm lymph nodes, and distant spread to lungs, liver, bones, or brain — all associated with lower survival than early-stage disease.
+
+**Primary Prevention**
+Maintain a healthy body weight and stay physically active; limit alcohol; avoid tobacco; discuss personal risk (including family history) with a doctor. WHO notes most risk factors aren't fully avoidable, which is why awareness of warning signs and prompt care-seeking matter as much as prevention itself.
+
+**Early Diagnosis & Treatment**
+Know the warning signs this poster lists: a new lump, change in breast size/shape, skin dimpling or puckering, skin that looks like orange peel, nipple pulling inward, red scaly patches on the nipple, nipple discharge (yellow or bloody), unusual thickening, or persistent localized pain. This poster recommends a clinical breast exam immediately if any of these appear, a periodic clinical exam from age 30 onward, and a monthly self-exam. WHO's global guidance emphasizes that early diagnosis — recognizing symptoms and seeking care promptly — saves lives even where mammographic screening isn't widely available.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+स्तन कैंसर अधिकतर देशों में महिलाओं में सबसे आम कैंसर है। विश्व स्वास्थ्य संगठन के अनुसार 2024 में विश्व भर में लगभग 24 लाख महिलाओं में स्तन कैंसर पाया गया और 6.94 लाख महिलाओं की मृत्यु हुई। लगभग 80 प्रतिशत मामलों में महिला होने और 40 वर्ष से अधिक उम्र के अलावा कोई अन्य जोखिम कारक नहीं पाया जाता। भारत में स्तन कैंसर अब महिलाओं में सबसे आम कैंसर बन चुका है, और देर से पहचान होना खराब परिणाम का मुख्य कारण है।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+एजेंट: स्तन ऊतक में असामान्य कोशिका वृद्धि, जो आनुवंशिक (जैसे बीआरसीए1/बीआरसीए2/पीएएलबी2 उत्परिवर्तन), हार्मोनल, और जीवनशैली कारकों से प्रभावित होती है। होस्ट: आयु (40 के बाद जोखिम तेज़ी से बढ़ता है), प्रजनन इतिहास, पारिवारिक इतिहास। वातावरण: मोटापा, अत्यधिक शराब सेवन, तंबाकू सेवन, रजोनिवृत्ति के बाद हार्मोन चिकित्सा, और कुछ स्थानों पर कम जागरूकता व सीमित जांच सुविधा — ये सभी जोखिम बढ़ाते हैं या पहचान में देरी करते हैं।
+
+**जोखिम कारक एवं परिणाम**
+अपरिवर्तनीय: महिला होना, बढ़ती उम्र, पारिवारिक इतिहास, आनुवंशिक उत्परिवर्तन। परिवर्तनीय: मोटापा, शराब सेवन, तंबाकू सेवन, शारीरिक निष्क्रियता, कुछ हार्मोन चिकित्साएं। अनुपचारित या देर से पहचाने गए परिणाम: चमड़ी और बगल की लसीका ग्रंथियों तक स्थानीय फैलाव, और फेफड़ों, यकृत, हड्डियों या मस्तिष्क तक दूर का फैलाव — दोनों ही प्रारंभिक अवस्था की तुलना में कम जीवित रहने की दर से जुड़े हैं।
+
+**प्राथमिक रोकथाम**
+स्वस्थ शारीरिक वज़न बनाए रखें और शारीरिक रूप से सक्रिय रहें; शराब सीमित करें; तंबाकू से बचें; अपने व्यक्तिगत जोखिम (पारिवारिक इतिहास सहित) पर डॉक्टर से चर्चा करें। विश्व स्वास्थ्य संगठन बताता है कि अधिकतर जोखिम कारकों से पूरी तरह बचना संभव नहीं है, इसलिए चेतावनी संकेतों की जागरूकता और समय पर इलाज कराना रोकथाम जितना ही महत्वपूर्ण है।
+
+**समय रहते पहचान एवं उपचार**
+इस पोस्टर में बताए गए चेतावनी संकेत पहचानें: नई गांठ, स्तन के आकार में बदलाव, चमड़ी का सिकुड़ना, संतरे के छिलके जैसी चमड़ी, निप्पल का अंदर खिंचना, निप्पल पर लाल पपड़ीदार चकत्ते, निप्पल से स्राव (पीला या खूनी), असामान्य मोटापन, या एक ही जगह लगातार दर्द। यह पोस्टर सुझाव देता है कि इनमें से कोई भी संकेत दिखे तो तुरंत क्लिनिकल स्तन जांच करवाएं, तीस वर्ष की उम्र से समय-समय पर क्लिनिकल जांच करवाएं, और हर महीने स्वयं जांच करें। विश्व स्वास्थ्य संगठन का वैश्विक मार्गदर्शन बताता है कि लक्षणों को पहचानना और समय पर इलाज कराना जान बचाता है, भले ही मैमोग्राफी जांच हर जगह उपलब्ध न हो।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Breast cancer* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/breast-cancer>
+- National Health Mission, GoI. *Non-Communicable Disease Control Programmes / NPCDCS.* <https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1048&lid=604>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice. This poster's own recommended clinical-breast-exam interval (every 5 years from age 30) is presented as the poster's content — it could not be independently traced to a specific public Government of India screening-guideline document during fact-checking.*

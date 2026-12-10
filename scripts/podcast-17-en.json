@@ -1,0 +1,74 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Why does a poster talk about waist size instead of weight?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Because waist size shows how much fat sits around your belly organs, which matters more for health than total weight."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "So what's the actual number to watch?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "For India, that's 90 centimetres for men and 80 for women."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Why is India's cutoff lower than in other countries?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "South Asians tend to store more fat around the belly at the same body weight, so the risk starts earlier."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "How common is this in India, really?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "A recent national study found almost 4 in 10 adults cross that line."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "How do I measure it properly?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Stand up, wrap the tape midway between your lowest rib and hip bone, and read it after breathing out normally."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "What if mine is above the cutoff?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Get your blood pressure, sugar, and cholesterol checked, and start with more activity and better food choices."
+  }
+]

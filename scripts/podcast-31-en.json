@@ -1,0 +1,62 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "This poster just shows water collecting somewhere. Why does that matter?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Stagnant water anywhere is where malaria and dengue mosquitoes lay their eggs."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "So it's not only about water pots and tyres at home?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Right. Blocked drains, flooded low-lying land, even pooled water at building sites breed just as many mosquitoes."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "How does the government deal with water on that scale?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "India's vector-control programme uses engineering methods: filling low spots, digging proper drainage ditches, even pumps where water can't drain away."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 195,
+    "text": "So what can an ordinary person actually do?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Report a blocked drain or waterlogged spot to your nearest health worker or health centre, just like this poster asks."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "And if someone gets a fever anyway?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Get tested quickly. Diagnosis and treatment for malaria and dengue are free at government health centres."
+  }
+]

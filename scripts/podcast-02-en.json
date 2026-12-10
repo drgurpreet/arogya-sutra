@@ -1,0 +1,74 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "This poster just has a quote. What's it from?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "It's the WHO's own definition of health, in force since 1948."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "What does it actually say?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "Health is complete physical, mental, and social well-being, not just not being sick."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Why did they write it that way?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "After the Second World War, they wanted health to mean more than just treating disease."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Does that change anything in real life?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "Yes. It's why doctors now ask about stress and relationships too, not just symptoms."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Is the definition ever criticized?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "Some say 'complete' well-being is impossible, but it still shapes public health today."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "So this poster isn't really about one disease."
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "Exactly. It's the idea behind every other poster in this museum."
+  }
+]

@@ -1,0 +1,197 @@
+---
+title: "Physical Activity for Adults and Older Adults"
+subtitle: "How much movement is enough?"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-activity"></i>
+<span class="icon-caption">Physical activity</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-04.png){fig-alt="Poster: Physical activity for adults and older adults, scans/museum.pdf page 4, Station Health Organization, SMC 2 Wing Air Force" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-04-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-04-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** This poster is basically an exercise recommendation chart, right?
+
+**Expert:** Exactly. It's the public health guideline for how much adults need to move.
+
+**Student:** How much is enough, really?
+
+**Expert:** At least 150 minutes of moderate activity a week, or 75 minutes if it's vigorous.
+
+**Student:** What if someone can't manage that much?
+
+**Expert:** Any amount helps. Some is good, more is better, so don't wait for perfect.
+
+**Student:** Is walking enough, or do I need a gym?
+
+**Expert:** Walking counts. Just add muscle-strengthening exercise twice a week too.
+
+**Student:** Why does it mention older adults separately?
+
+**Expert:** Because balance training becomes just as important, to help prevent falls.
+
+**Student:** What's the actual health payoff?
+
+**Expert:** Lower risk of heart disease, diabetes, some cancers, and better mood and sleep.
+
+**Student:** So sitting all day is the real enemy?
+
+**Expert:** Right. Even short movement breaks during the day genuinely help.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-04-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-04-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** यह पोस्टर तो बस एक व्यायाम दिशानिर्देश चार्ट है, है ना?
+
+**विशेषज्ञ:** बिल्कुल सही। यही बताता है कि वयस्कों को कितना हिलना-डुलना चाहिए।
+
+**छात्रा:** असल में कितना काफी है?
+
+**विशेषज्ञ:** हफ्ते में कम से कम 150 मिनट मध्यम गतिविधि, या 75 मिनट तेज़ गतिविधि।
+
+**छात्रा:** अगर कोई इतना न कर पाए तो?
+
+**विशेषज्ञ:** थोड़ा भी फायदेमंद है। कुछ अच्छा है, ज़्यादा बेहतर है।
+
+**छात्रा:** क्या सिर्फ चलना काफी है, या जिम ज़रूरी है?
+
+**विशेषज्ञ:** चलना गिनती में आता है। बस हफ्ते में दो बार मांसपेशी मज़बूत करने वाला व्यायाम भी जोड़ें।
+
+**छात्रा:** बुज़ुर्गों का ज़िक्र अलग से क्यों है?
+
+**विशेषज्ञ:** क्योंकि गिरने से बचाव के लिए संतुलन अभ्यास भी उतना ही ज़रूरी हो जाता है।
+
+**छात्रा:** असल फायदा क्या है?
+
+**विशेषज्ञ:** हृदय रोग, मधुमेह, कुछ कैंसर का कम खतरा, और बेहतर मूड और नींद।
+
+**छात्रा:** तो पूरे दिन बैठे रहना ही असली दुश्मन है?
+
+**विशेषज्ञ:** सही कहा। दिन में छोटे-छोटे हलचल के ब्रेक भी सच में मदद करते हैं।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-04.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- Physical inactivity is a major global public-health risk factor, not just a fitness issue.
+- WHO estimates about **23%** of adults worldwide do not get enough physical activity.
+- The same minimum activity targets apply to all adults — a public-health floor, not an elite-athlete standard.
+- These targets (WHO, CDC) are what this poster's "Be active" numbers are drawn from.
+
+**Epidemiological Triad / Web of Causation**
+
+- **Agent:** insufficient physical activity / excess sedentary time itself, as the exposure.
+- **Host:** age, existing health conditions, baseline fitness, time pressure, motivation.
+- **Environment:** desk-bound work, screen-heavy leisure time, unsafe or absent walking/cycling spaces, transport patterns.
+- These interact — a desk job plus an unwalkable neighbourhood compounds individual time pressure into chronic inactivity.
+
+**Risk Factors & Outcomes**
+
+- *Risk factors for inactivity:* sedentary occupation, long daily screen time, lack of safe recreational space, reduced mobility with age.
+- *Outcomes linked to inactivity* (WHO, CDC): higher risk of cardiovascular disease, type 2 diabetes, certain cancers (including colon and breast), and poorer mental health.
+- *In older adults specifically:* higher risk of falls and frailty without ongoing balance and strength work.
+- *Protective effect of meeting the targets:* better sleep, healthier weight, improved mood, stronger muscles and bones.
+
+**Primary Prevention**
+
+- Adults: at least **150 minutes** of moderate-intensity activity a week, or **75 minutes** of vigorous activity, or an equivalent mix (WHO, CDC).
+- Add muscle-strengthening activity on **2 or more days a week**, covering all major muscle groups (CDC).
+- Older adults: add balance-focused activity on multiple days a week to reduce fall risk (CDC).
+- Minimise sedentary time — break up long periods of sitting with short movement.
+- *"Some is good, more is better"* — any activity beats none, and it's never too late to start.
+
+**Getting Started Safely**
+
+- Most adults can begin light-to-moderate activity without a medical check first.
+- Anyone with existing heart disease, joint problems, or another chronic condition should discuss a new activity plan with a clinician first.
+- Start gradually and build up — intensity, duration, and frequency can all increase over weeks.
+- The Station Health Organisation can advise personnel on a safe starting point and on unit-level fitness programmes.
+
+**Sources:** [CDC — Adult Activity: An Overview](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) · [CDC — What Counts as Physical Activity for Adults](https://www.cdc.gov/physical-activity-basics/adding-adults/what-counts.html) · [WHO — Physical activity (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/physical-activity) · [WHO — Physical activity (facts in pictures)](https://www.who.int/news-room/facts-in-pictures/detail/physical-activity)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- शारीरिक निष्क्रियता एक प्रमुख वैश्विक सार्वजनिक स्वास्थ्य जोखिम कारक है, केवल फिटनेस का मुद्दा नहीं।
+- विश्व स्वास्थ्य संगठन के अनुसार दुनिया भर में लगभग **23%** वयस्क पर्याप्त शारीरिक गतिविधि नहीं करते।
+- यही न्यूनतम लक्ष्य सभी वयस्कों पर लागू होते हैं — एक सार्वजनिक स्वास्थ्य आधार रेखा, न कि कोई एलीट एथलीट मानक।
+- इन्हीं लक्ष्यों (विश्व स्वास्थ्य संगठन, सीडीसी) से इस पोस्टर के "सक्रिय रहें" आंकड़े लिए गए हैं।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- **एजेंट:** अपर्याप्त शारीरिक गतिविधि या अत्यधिक गतिहीन समय स्वयं।
+- **होस्ट:** आयु, मौजूदा स्वास्थ्य स्थितियां, बुनियादी फिटनेस, समय की कमी, प्रेरणा।
+- **वातावरण:** डेस्क पर बैठने वाला काम, स्क्रीन-भारी अवकाश समय, पैदल चलने/साइकिल चलाने के लिए असुरक्षित या अनुपस्थित स्थान, आवागमन के तरीके।
+- ये सभी मिलकर असर बढ़ाते हैं — डेस्क जॉब और असुविधाजनक मोहल्ला मिलकर व्यक्तिगत समय-दबाव को दीर्घकालिक निष्क्रियता में बदल देते हैं।
+
+**जोखिम कारक एवं परिणाम**
+
+- *निष्क्रियता के जोखिम कारक:* गतिहीन व्यवसाय, लंबा दैनिक स्क्रीन समय, सुरक्षित मनोरंजन स्थान की कमी, उम्र के साथ कम गतिशीलता।
+- *निष्क्रियता से जुड़े परिणाम* (विश्व स्वास्थ्य संगठन, सीडीसी): हृदय रोग, टाइप 2 मधुमेह, कुछ कैंसर (बृहदान्त्र और स्तन सहित), और कमज़ोर मानसिक स्वास्थ्य का अधिक खतरा।
+- *विशेष रूप से बुज़ुर्गों में:* संतुलन और मज़बूती अभ्यास के बिना गिरने और कमज़ोरी का अधिक खतरा।
+- *लक्ष्य पूरा करने का सुरक्षात्मक प्रभाव:* बेहतर नींद, स्वस्थ वज़न, बेहतर मूड, मज़बूत मांसपेशियां और हड्डियां।
+
+**प्राथमिक रोकथाम**
+
+- वयस्क: हफ्ते में कम से कम **150 मिनट** मध्यम-तीव्रता गतिविधि, या **75 मिनट** तीव्र गतिविधि, या दोनों का मेल (विश्व स्वास्थ्य संगठन, सीडीसी)।
+- हफ्ते में **2 या अधिक दिन** मांसपेशी-मज़बूती वाला व्यायाम जोड़ें, जो सभी प्रमुख मांसपेशी समूहों को शामिल करे (सीडीसी)।
+- बुज़ुर्ग: गिरने का खतरा कम करने के लिए हफ्ते में कई दिन संतुलन-केंद्रित अभ्यास जोड़ें (सीडीसी)।
+- गतिहीन समय कम करें — लंबे समय तक बैठने को छोटी हलचल से तोड़ें।
+- *"कुछ अच्छा है, ज़्यादा बेहतर है"* — कोई भी गतिविधि न करने से बेहतर है, और शुरू करने में कभी देर नहीं होती।
+
+**सुरक्षित शुरुआत**
+
+- ज़्यादातर वयस्क बिना चिकित्सकीय जांच के हल्की-मध्यम गतिविधि शुरू कर सकते हैं।
+- मौजूदा हृदय रोग, जोड़ों की समस्या, या किसी अन्य दीर्घकालिक स्थिति वाले व्यक्ति को नई गतिविधि योजना से पहले चिकित्सक से चर्चा करनी चाहिए।
+- धीरे-धीरे शुरुआत करें और धीरे-धीरे बढ़ाएं — तीव्रता, अवधि, और आवृत्ति सभी हफ्तों में बढ़ाई जा सकती हैं।
+- स्टेशन स्वास्थ्य संगठन कर्मियों को सुरक्षित शुरुआत बिंदु और यूनिट-स्तरीय फिटनेस कार्यक्रमों पर सलाह दे सकता है।
+
+**स्रोत:** अमेरिकी रोग नियंत्रण केंद्र (सीडीसी), विश्व स्वास्थ्य संगठन — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::
+
+::: {.callout-caution collapse="true" title="Note on this entry"}
+The specific percentage risk-reductions printed on the original poster (e.g.
+"-40% Type II Diabetes") could not be confirmed against a WHO, CDC, or
+Government of India source during fact-checking — they appear to trace to a
+UK Chief Medical Officers' infographic, outside this project's approved
+source list — so they are not repeated here. The activity-dose
+recommendations and general disease-risk associations above are drawn
+directly from WHO and CDC guidance instead. No official short video on this
+exact topic was found, so none is linked here. The podcast audio is
+synthesized speech (macOS text-to-speech), not a studio recording.
+:::

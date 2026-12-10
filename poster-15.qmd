@@ -1,0 +1,160 @@
+---
+title: "Patient Safety"
+subtitle: "Everyone's Responsibility — Safer Care, Better Outcomes, Healthier Tomorrow"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-shield-plus"></i>
+<span class="icon-caption">Patient safety</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-15.png){fig-alt="Poster: Patient Safety — Everyone's Responsibility — Safer Care, Better Outcomes, Healthier Tomorrow, with five icons: Clean Hands Save Lives, Check Before You Give, Identify Patients Correctly, Prevent Falls, Speak Up — Station Health Organization, SMC 2 Wing Air Force, scans/museum.pdf page 15" width="40%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-15-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-15-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** This poster has five icons. What's it actually about?
+
+**Expert:** It's about patient safety — making sure care never accidentally causes harm.
+
+**Student:** Why "clean hands save lives"?
+
+**Expert:** Because hand hygiene is still the simplest way to stop infections from spreading.
+
+**Student:** What does "check before you give" mean?
+
+**Expert:** Before any medicine is given, staff confirm the right patient, drug, dose, route, and time.
+
+**Student:** Why identify patients so carefully?
+
+**Expert:** Because mixing up two patients with similar names or beds can cause serious errors.
+
+**Student:** Falls seem like a small thing. Why list them?
+
+**Expert:** Falls are actually one of the most common harms in hospitals, and most are preventable.
+
+**Student:** And "speak up"?
+
+**Expert:** Patients and families asking questions is itself part of keeping care safe.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-15-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-15-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** इस पोस्टर पर पाँच चिन्ह हैं। यह असल में किस बारे में है?
+
+**विशेषज्ञ:** यह रोगी सुरक्षा के बारे में है — यह सुनिश्चित करना कि इलाज ख़ुद नुकसान न पहुँचाए।
+
+**छात्रा:** "स्वच्छ हाथ, बचाएं जान" का क्या मतलब है?
+
+**विशेषज्ञ:** क्योंकि हाथ धोना आज भी संक्रमण फैलने से रोकने का सबसे आसान तरीका है।
+
+**छात्रा:** "देने से पहले जाँचें" का क्या अर्थ है?
+
+**विशेषज्ञ:** दवा देने से पहले कर्मचारी सही मरीज़, सही दवा, सही मात्रा, सही माध्यम और सही समय की पुष्टि करते हैं।
+
+**छात्रा:** मरीज़ की पहचान इतनी सावधानी से क्यों की जाती है?
+
+**विशेषज्ञ:** क्योंकि मिलते-जुलते नाम या बिस्तर वाले दो मरीज़ों में गड़बड़ी गंभीर चूक का कारण बन सकती है।
+
+**छात्रा:** गिरना तो छोटी बात लगती है। इसे क्यों शामिल किया?
+
+**विशेषज्ञ:** असल में गिरना अस्पतालों में सबसे आम नुकसानों में से एक है, और ज़्यादातर रोका जा सकता है।
+
+**छात्रा:** और "आवाज़ उठाएं" का क्या मतलब?
+
+**विशेषज्ञ:** मरीज़ों और परिवारों का सवाल पूछना ख़ुद देखभाल को सुरक्षित रखने का हिस्सा है।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-15.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**The Message**
+
+- *"Safe patients. Stronger communities."* Patient safety means preventing harm, reducing risks, and providing the right care, at the right time, to the right person.
+- Tagline: *"Patient Safety is Quality Care."*
+
+**Where It Comes From**
+
+- Patient safety became a formal global priority when the World Health Assembly adopted a resolution on patient safety in 2019, followed by the **WHO Global Patient Safety Action Plan 2021–2030**, adopted at the 74th World Health Assembly in 2021, built around a vision of **zero avoidable harm** in health care.
+- WHO's long-running **World Patient Safety Day** (marked every 17 September) carries the standing slogan *"Speak up for patient safety."*
+
+**The Five Pillars Shown on This Poster**
+
+- **Clean Hands Save Lives** — hand hygiene is one of the simplest, most effective ways to stop infections spreading in care settings; it's the basis of WHO's long-running hand-hygiene campaign.
+- **Check Before You Give** — medication errors are a leading, largely preventable cause of harm; WHO's *Medication Without Harm* initiative (launched 2017) aims to halve severe, avoidable medication-related harm worldwide, and clinical practice widely uses a "rights" checklist — right patient, right drug, right dose, right route, right time — to guide safe administration.
+- **Identify Patients Correctly** — correct patient identification was named as one of WHO's first *Nine Patient Safety Solutions* (2007, developed with the Joint Commission): a patient's room or bed number should never substitute for a real identity check.
+- **Prevent Falls** — falls are one of the most common adverse events in care settings; keeping patients safe, informed, and supported is part of the broader clinical-process-safety work under the Global Patient Safety Action Plan.
+- **Speak Up** — patients, families, and staff raising concerns and asking questions is itself a safety intervention; WHO's 2023 World Patient Safety Day theme, *"Engaging patients for patient safety,"* specifically highlighted this.
+
+**Why It Matters**
+
+- The WHO Action Plan treats patient safety as a property of the whole system — "everyone's responsibility," from policy down to each bedside interaction — exactly what this poster's title says.
+- Simple, low-cost actions (washing hands, double-checking a medication, confirming identity, asking a question) prevent some of health care's most common and most avoidable harms.
+
+**Sources:** [WHO — Global Patient Safety Action Plan 2021–2030](https://www.who.int/publications-detail-redirect/9789240032705) · [WHO — Medication Without Harm](https://www.who.int/initiatives/medication-without-harm) · [WHO — "Nine Patient Safety Solutions" launch (2007)](https://www.who.int/news/item/02-05-2007-who-launches-nine-patient-safety-solutions) · [WHO — World Patient Safety Day](https://www.who.int/campaigns/world-patient-safety-day)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**संदेश**
+
+- *"सुरक्षित मरीज़। मज़बूत समुदाय।"* रोगी सुरक्षा का अर्थ है नुकसान को रोकना, जोखिम कम करना, और सही समय पर, सही व्यक्ति को, सही देखभाल देना।
+- नारा: *"रोगी सुरक्षा ही गुणवत्तापूर्ण देखभाल है।"*
+
+**यह विचार कहाँ से आया**
+
+- 2019 में विश्व स्वास्थ्य सभा के एक प्रस्ताव के बाद, 2021 में विश्व स्वास्थ्य संगठन की वैश्विक रोगी सुरक्षा कार्ययोजना 2021–2030 अपनाई गई, जिसका लक्ष्य स्वास्थ्य सेवा में टाले जा सकने वाले नुकसान को शून्य तक लाना है।
+- विश्व स्वास्थ्य संगठन का विश्व रोगी सुरक्षा दिवस (हर वर्ष 17 सितंबर) इसी भावना को आगे बढ़ाता है, जिसका स्थायी नारा है — "रोगी सुरक्षा के लिए आवाज़ उठाएं।"
+
+**इस पोस्टर के पाँच स्तंभ**
+
+- **स्वच्छ हाथ, बचाएं जान** — हाथों की स्वच्छता देखभाल में संक्रमण फैलने से रोकने का सबसे सरल और असरदार तरीका है; यही विश्व स्वास्थ्य संगठन के लंबे समय से चले आ रहे हाथ-स्वच्छता अभियान का आधार है।
+- **देने से पहले जाँचें** — दवा संबंधी त्रुटियाँ नुकसान का एक प्रमुख, पर काफ़ी हद तक रोके जा सकने वाला कारण हैं; विश्व स्वास्थ्य संगठन की "दवा से नुकसान नहीं" पहल (2017 में शुरू) का लक्ष्य विश्व भर में गंभीर, रोके जा सकने वाले दवा-संबंधी नुकसान को आधा करना है; नैदानिक अभ्यास में सही रोगी, सही दवा, सही मात्रा, सही माध्यम और सही समय जाँचने की सूची व्यापक रूप से उपयोग होती है।
+- **रोगी की सही पहचान करें** — सही रोगी-पहचान को विश्व स्वास्थ्य संगठन के शुरुआती नौ रोगी-सुरक्षा समाधानों में से एक के रूप में सूचीबद्ध किया गया था (2007); किसी मरीज़ के कमरे या बिस्तर संख्या को कभी पहचान का विकल्प नहीं माना जाना चाहिए।
+- **गिरने से बचाव करें** — देखभाल के दौरान गिरना सबसे सामान्य दुष्प्रभावों में से एक है; मरीज़ों को सुरक्षित, सूचित और सहारा देना वैश्विक रोगी सुरक्षा कार्ययोजना के अंतर्गत व्यापक नैदानिक-प्रक्रिया सुरक्षा कार्य का हिस्सा है।
+- **आवाज़ उठाएं** — मरीज़ों, परिवारों और कर्मचारियों का चिंता जताना और सवाल पूछना स्वयं में एक सुरक्षा उपाय है; विश्व स्वास्थ्य संगठन के विश्व रोगी सुरक्षा दिवस 2023 की थीम, "मरीज़ों को रोगी सुरक्षा में शामिल करना," ने विशेष रूप से इसे उजागर किया।
+
+**यह क्यों मायने रखता है**
+
+- विश्व स्वास्थ्य संगठन की कार्ययोजना रोगी सुरक्षा को किसी एक विभाग का काम नहीं बल्कि पूरी व्यवस्था की ज़िम्मेदारी मानती है — ठीक वैसे ही जैसे इस पोस्टर का शीर्षक कहता है, "हर किसी की ज़िम्मेदारी।"
+- हाथ धोना, दवा दोबारा जाँचना, पहचान पक्की करना, और सवाल पूछना जैसे सरल, कम लागत वाले कदम स्वास्थ्य सेवा के सबसे आम और सबसे ज़्यादा रोके जा सकने वाले नुकसानों को रोकते हैं।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन की वैश्विक रोगी सुरक्षा कार्ययोजना, दवा से नुकसान नहीं पहल, नौ रोगी-सुरक्षा समाधान, तथा विश्व रोगी सुरक्षा दिवस — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::
+
+::: {.callout-caution collapse="true" title="Note on this prototype"}
+This poster presents five safety pillars rather than a single disease topic,
+so it uses a shorter, adapted write-up instead of the full five-subsection
+disease template. The "5 Rights" medication-safety checklist is a widely used
+clinical framework, not a term WHO specifically coined — presented here as
+such rather than attributed solely to WHO. The podcast audio is synthesized
+speech (macOS text-to-speech), not a studio recording.
+:::

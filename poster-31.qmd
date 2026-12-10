@@ -1,0 +1,169 @@
+---
+title: "Where Water Stays, Mosquitoes Breed"
+subtitle: "Environmental & Drainage-Based Vector Control"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-droplet-fill"></i>
+<span class="icon-caption">Vector control</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-31.png){fig-alt="Poster: Jahan Paani Thaharega, Wahan Machhar Panpega (Where water stays stagnant, mosquitoes will breed there) — scans/museum.pdf, page 31 — National Vector Borne Disease Control Programme, Ministry of Health & Family Welfare, Government of India" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-31-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-31-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** This poster just shows water collecting somewhere. Why does that matter?
+
+**Expert:** Stagnant water anywhere is where malaria and dengue mosquitoes lay their eggs.
+
+**Student:** So it's not only about water pots and tyres at home?
+
+**Expert:** Right. Blocked drains, flooded low-lying land, even pooled water at building sites breed just as many mosquitoes.
+
+**Student:** How does the government deal with water on that scale?
+
+**Expert:** India's vector-control programme uses engineering methods: filling low spots, digging proper drainage ditches, even pumps where water can't drain away.
+
+**Student:** So what can an ordinary person actually do?
+
+**Expert:** Report a blocked drain or waterlogged spot to your nearest health worker or health centre, just like this poster asks.
+
+**Student:** And if someone gets a fever anyway?
+
+**Expert:** Get tested quickly. Diagnosis and treatment for malaria and dengue are free at government health centres.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-31-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-31-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** इस पोस्टर में तो बस कहीं पानी जमा दिखाया गया है। इसका क्या महत्व है?
+
+**विशेषज्ञ:** कहीं भी जमा पानी मलेरिया और डेंगू के मच्छरों के अंडे देने की जगह बनता है।
+
+**छात्रा:** तो यह सिर्फ घर के बर्तनों और टायरों तक सीमित नहीं है?
+
+**विशेषज्ञ:** बिलकुल सही। बंद नालियां, निचले इलाकों में जमा पानी, निर्माण स्थलों का पानी भी उतने ही मच्छर पनपाते हैं।
+
+**छात्रा:** सरकार इतने बड़े स्तर के पानी से कैसे निपटती है?
+
+**विशेषज्ञ:** भारत का वेक्टर नियंत्रण कार्यक्रम इंजीनियरिंग तरीके अपनाता है — गड्ढे भरना, सही जल निकासी नालियां बनाना, और निचले इलाकों के लिए पंप लगाना।
+
+**छात्रा:** तो एक आम व्यक्ति क्या कर सकता है?
+
+**विशेषज्ञ:** जैसा यह पोस्टर कहता है, बंद नाली या जमा पानी की सूचना नज़दीकी स्वास्थ्यकर्मी या केंद्र को दें।
+
+**छात्रा:** और अगर फिर भी बुखार हो जाए?
+
+**विशेषज्ञ:** तुरंत जांच करवाएं। सरकारी स्वास्थ्य केंद्रों पर मलेरिया व डेंगू का इलाज मुफ़्त उपलब्ध है।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-31.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- Stagnant or waterlogged water in the surrounding *environment* — not just household containers — is a major breeding ground for the mosquitoes that spread malaria (*Anopheles*) and dengue (*Aedes aegypti*).
+- This poster's own tagline, translated: *"Where water will stay stagnant, mosquitoes will breed there."*
+- Environmental waterlogging is common around blocked or poorly maintained drains, low-lying construction sites, and seasonal monsoon flooding — a community/civic-level concern, distinct from (but related to) household-level breeding sites.
+- India's National Vector Borne Disease Control Programme (NVBDCP) treats environmental, engineering-based source reduction as a first-line, non-chemical vector-control strategy because it is largely one-time and low-maintenance, unlike repeated insecticide spraying.
+
+**Epidemiological Triad / Web of Causation**
+
+- Agent: *Anopheles* mosquitoes (malaria) and *Aedes aegypti* (dengue), both of which lay eggs in standing water.
+- Host: communities living near poorly drained land, high-density settlements lacking drainage infrastructure, and construction/work sites.
+- Environment: topography (low-lying land collects runoff), heavy monsoon rainfall, blocked or silted municipal drains, and unmanaged irrigation water.
+- NVBDCP frames this as needing coordinated action between health departments and civic/engineering bodies, not households acting alone.
+
+**Risk Factors & Outcomes**
+
+- Risk factors: blocked or silted drains, low-lying areas without drainage, pooled water at construction sites, unmanaged irrigation water, and the monsoon season generally.
+- Left unaddressed, these sites sustain repeated local mosquito breeding.
+- Outcome: recurring malaria/dengue transmission in the same neighbourhoods year after year, rather than one-off cases.
+
+**Primary Prevention**
+
+- NVBDCP's own *Guidelines on Source Reduction* classify environmental vector control into (1) elimination of breeding sites through engineering methods — filling, drainage, and drains — and (2) environmental manipulation (changing water conditions to make them unfavourable for breeding).
+- Drainage methods include surface ditches (the most widely used, low-cost method — though they need regular maintenance so the channel itself doesn't become a new breeding pocket), sub-surface drains, and pumps for low-lying areas that can't otherwise be drained.
+- The Government of India's Ministry of Health has directed States/UTs to form committees that survey local mosquito-breeding sources and plan their elimination through minor engineering works.
+- Community level: report a blocked drain or waterlogged site to the nearest health worker or health centre, as this poster itself asks.
+
+**Early Diagnosis & Treatment**
+
+- This poster is prevention-focused; "diagnosis and treatment" here means recognising fever promptly during a local outbreak, not the engineering work itself.
+- Anyone with fever in an area with known waterlogging or breeding sites should get tested promptly at the nearest health centre.
+- Malaria and dengue testing and treatment are available **free of cost** at government health facilities.
+- Reporting waterlogged sites to health workers also triggers larval surveillance and, where needed, indoor residual spraying.
+
+**Sources:** [NCVBDC/MoHFW — Guidelines on Source Reduction](https://ncvbdc.mohfw.gov.in/Doc/Guidelines%20for%20source%20reduction.pdf) · [NCVBDC/MoHFW — National Strategic Plan for Malaria Elimination 2023-27](https://ncvbdc.mohfw.gov.in/Doc/National-Strategic-Plan-Malaria-2023-27.pdf) · [NCVBDC/MoHFW — Integrated Vector Management Manual](https://ncvbdc.mohfw.gov.in/WriteReadData/l892s/IVM-Manual-Draft-2015.pdf)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- वातावरण में कहीं भी जमा या ठहरा हुआ पानी — न कि केवल घर के बर्तन — मलेरिया फैलाने वाले एनोफ़िलीज़ और डेंगू फैलाने वाले एडीज़ मच्छरों के पनपने की बड़ी जगह बनता है।
+- इस पोस्टर का अपना नारा है: जहाँ पानी ठहरेगा, वहाँ मच्छर पनपेगा।
+- बंद या ठीक से साफ न हुई नालियों, निचले निर्माण स्थलों, और मानसून की बाढ़ के आस-पास ऐसा जलजमाव आम है — यह एक सामुदायिक/नागरिक स्तर की सार्वजनिक स्वास्थ्य समस्या है, जो घरेलू स्तर के मच्छर-प्रजनन स्थलों से अलग पर जुड़ी हुई है।
+- भारत का राष्ट्रीय कीटजनित रोग नियंत्रण कार्यक्रम पर्यावरणीय, इंजीनियरिंग-आधारित स्रोत न्यूनीकरण को एक प्रमुख, गैर-रासायनिक रणनीति मानता है क्योंकि यह अधिकतर एक बार का काम है, बार-बार कीटनाशक छिड़कने की तरह नहीं।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- एजेंट: एनोफ़िलीज़ (मलेरिया) और एडीज़ (डेंगू) मच्छर, दोनों ठहरे पानी में अंडे देते हैं।
+- होस्ट: वे समुदाय जो खराब जल निकासी वाली भूमि, घनी बस्तियों, या निर्माण स्थलों के पास रहते हैं।
+- वातावरण: भूभाग (निचली भूमि में पानी इकट्ठा होता है), भारी मानसूनी वर्षा, बंद या गाद भरी नगरपालिका नालियां, और असंभाले सिंचाई जल।
+- यह समस्या स्वास्थ्य विभाग और नागरिक/इंजीनियरिंग निकायों के समन्वित प्रयास से ही हल होती है, केवल घरों से नहीं।
+
+**जोखिम कारक एवं परिणाम**
+
+- जोखिम कारक: बंद या गाद भरी नालियां, बिना जल निकासी की निचली भूमि, निर्माण स्थलों पर जमा पानी, असंभाला सिंचाई जल, और मानसून का मौसम।
+- यदि ध्यान न दिया जाए तो ऐसी जगहें लगातार मच्छर पनपाती रहती हैं।
+- परिणाम: एक ही इलाके में साल-दर-साल मलेरिया-डेंगू फैलता रहता है, न कि अलग-थलग मामले।
+
+**प्राथमिक रोकथाम**
+
+- राष्ट्रीय कीटजनित रोग नियंत्रण कार्यक्रम के अपने स्रोत न्यूनीकरण दिशानिर्देश पर्यावरणीय वेक्टर नियंत्रण को दो भागों में बांटते हैं: (1) इंजीनियरिंग विधियों से प्रजनन स्थलों को खत्म करना — भराई, जल निकासी, और नालियां — तथा (2) पर्यावरणीय परिवर्तन (पानी की स्थिति को मच्छर-प्रजनन के प्रतिकूल बनाना)।
+- जल निकासी विधियों में सतही नालियां (सबसे आम व निम्न लागत विधि, पर नियमित रखरखाव ज़रूरी ताकि नाली स्वयं नया प्रजनन स्थल न बने), भूमिगत नालियां, और उन निचले क्षेत्रों के लिए पंप शामिल हैं जहाँ से पानी अन्यथा नहीं निकल सकता।
+- भारत सरकार के स्वास्थ्य मंत्रालय ने राज्यों/केंद्रशासित प्रदेशों को निर्देश दिया है कि वे समितियां बनाएं जो स्थानीय मच्छर-प्रजनन स्रोतों का सर्वेक्षण करें और लघु इंजीनियरिंग कार्यों से उनके उन्मूलन की योजना बनाएं।
+- सामुदायिक स्तर पर: जैसा यह पोस्टर कहता है, बंद नाली या जलजमाव की सूचना नज़दीकी स्वास्थ्यकर्मी या स्वास्थ्य केंद्र को दें।
+
+**समय रहते पहचान एवं उपचार**
+
+- यह पोस्टर रोकथाम पर केंद्रित है; यहाँ पहचान व उपचार का अर्थ है स्थानीय प्रकोप के दौरान बुखार को समय रहते पहचानना, न कि इंजीनियरिंग कार्य स्वयं।
+- जलजमाव या प्रजनन स्थलों वाले क्षेत्र में बुखार होने पर तुरंत नज़दीकी स्वास्थ्य केंद्र पर जांच करवाएं।
+- सरकारी स्वास्थ्य केंद्रों पर मलेरिया व डेंगू की जांच व उपचार **निःशुल्क** उपलब्ध है।
+- जलजमाव की सूचना स्वास्थ्यकर्मियों को देने से लार्वा सर्वेक्षण व आवश्यकता होने पर कीटनाशक छिड़काव भी शुरू हो जाता है।
+
+**स्रोत:** राष्ट्रीय कीटजनित रोग नियंत्रण कार्यक्रम का स्रोत न्यूनीकरण दिशानिर्देश, राष्ट्रीय मलेरिया उन्मूलन रणनीतिक योजना 2023-27, तथा समन्वित वेक्टर प्रबंधन मैनुअल — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::
+
+::: {.callout-caution collapse="true" title="Note on this prototype"}
+This poster's original text is in Hindi; the Hindi section here carries the poster's own primary content, with the English section as the adapted equivalent. The podcast audio is synthesized speech (macOS text-to-speech), not a studio recording. No official short video was found specifically on source-reduction/drainage-based vector control at the time this page was built, so none is linked here. The poster's own campaign slogan and photographs are presented as the poster's own content and could not be independently traced to a specific public NVBDCP document.
+:::

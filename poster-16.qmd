@@ -1,0 +1,177 @@
+---
+title: "Antibiotics & the Microbiome"
+subtitle: "Rational Antibiotic Use (AMR) — MoHFW Poster 2"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-bug"></i>
+<span class="icon-caption">Antibiotic stewardship</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-16.png){fig-alt="Poster: Antibiotics: Use with Care — antibiotic use can disrupt the human microbiome; a healthy microbiome is important for preventing disease — Ministry of Health and Family Welfare, Government of India, scans/museum.pdf, page 16 — Station Health Organization, SMC 2 Wing Air Force" width="40%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-16-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-16-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** This poster talks about my gut bacteria. What does that have to do with antibiotics?
+
+**Expert:** Antibiotics kill harmful germs, but they can also kill the helpful bacteria living in your gut.
+
+**Student:** Is that actually risky, or just a minor side effect?
+
+**Expert:** It's real. While you're on an antibiotic, you're up to ten times more likely to get a gut infection called C. diff.
+
+**Student:** Does that risk go away once I stop the medicine?
+
+**Expert:** Not right away. The disruption can last for months, and longer courses raise the risk even more.
+
+**Student:** So does that mean antibiotics are bad?
+
+**Expert:** No, they're often life-saving. The point is to use them only when truly needed, and finish the full course.
+
+**Student:** What if I get diarrhea after taking antibiotics?
+
+**Expert:** Don't ignore it. Tell a healthcare professional right away, since that's when most of these infections happen.
+
+**Student:** Is this just a personal issue, or something bigger?
+
+**Expert:** Much bigger. Misusing antibiotics is a top driver of antibiotic resistance, a major global health threat.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-16-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-16-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** इस पोस्टर में तो मेरी आंत के जीवाणुओं की बात है। इसका एंटीबायोटिक से क्या संबंध है?
+
+**विशेषज्ञ:** एंटीबायोटिक हानिकारक जीवाणु मारती है, पर साथ ही आंत के सहायक जीवाणु भी मार सकती है।
+
+**छात्रा:** क्या यह सच में खतरनाक है, या बस एक छोटा साइड-इफेक्ट है?
+
+**विशेषज्ञ:** असली खतरा है। दवा लेते समय सी-डिफ संक्रमण का खतरा दस गुना बढ़ जाता है।
+
+**छात्रा:** क्या दवा बंद करते ही यह खतरा खत्म हो जाता है?
+
+**विशेषज्ञ:** नहीं, गड़बड़ी महीनों तक रहती है, और लंबा कोर्स खतरा और बढ़ाता है।
+
+**छात्रा:** तो क्या इसका मतलब है कि एंटीबायोटिक खराब होती है?
+
+**विशेषज्ञ:** नहीं, यह जान बचाती है। बस ज़रूरत पड़ने पर ही लें, और पूरा कोर्स पूरा करें।
+
+**छात्रा:** अगर एंटीबायोटिक के बाद दस्त हो जाएं तो?
+
+**विशेषज्ञ:** उसे हल्के में न लें, तुरंत डॉक्टर को बताएं, ज़्यादातर मामले इसी समय होते हैं।
+
+**छात्रा:** क्या यह सिर्फ व्यक्तिगत समस्या है, या इससे बड़ी बात है?
+
+**विशेषज्ञ:** बहुत बड़ी बात है। गलत उपयोग एंटीबायोटिक प्रतिरोध का बड़ा कारण है, एक गंभीर वैश्विक खतरा।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-16.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- This poster is the second of two official **Ministry of Health & Family Welfare (MoHFW), GoI** antibiotic-awareness posters ("Stop AMR — Antibiotics: Use with Care"), focused on the **human microbiome** — the community of naturally occurring, mostly helpful germs living in and on the body.
+- A healthy microbiome helps protect against disease, but antibiotics cannot tell helpful microbiome bacteria apart from the bacteria causing an infection — so a course can disrupt this balance as a side effect of treatment.
+- **Antimicrobial resistance (AMR)** is a major global threat: WHO estimates bacterial AMR was associated with over **4.7 million deaths worldwide in 2021**, and about **1 in 6** lab-confirmed bacterial infections globally were already resistant in 2023.
+- Resistance rose in more than **40%** of monitored pathogen-antibiotic combinations between 2018 and 2023 (WHO).
+- India's response is coordinated through the **National Action Plan on Antimicrobial Resistance (NAP-AMR)**, now in its second phase (**NAP-AMR 2.0, 2025-2029**, MoHFW/NCDC), using a *One Health* approach across human, animal, and agricultural sectors.
+
+**Epidemiological Triad / Web of Causation**
+
+- **Agent:** the antibiotic itself — necessary and often life-saving, but non-selective, killing many bacteria indiscriminately, not just the ones causing illness.
+- **Host:** anyone taking antibiotics — gut microbiome diversity can drop within days of starting a course, and the disruption can last for **several months** afterward (CDC).
+- **Environment:** inappropriate use — antibiotics for viral illnesses they can't treat, incomplete courses, or sharing/reusing someone else's leftover antibiotics.
+- WHO names the **misuse and overuse of antimicrobials** as a main driver of AMR, alongside poor infection control and limited access to vaccines/diagnostics.
+
+**Risk Factors & Outcomes**
+
+- Taking any antibiotic makes a person **up to 10 times** more likely to develop a *Clostridioides difficile* (C. diff) infection while on the medicine, with risk continuing into the month after and **longer courses roughly doubling** it further (CDC).
+- A disrupted microbiome weakens the gut's natural defenses, letting harmful organisms like C. diff multiply.
+- C. diff alone causes an estimated **almost half a million infections** in the US every year (CDC, citing Guh et al., *NEJM* 2020).
+- WHO projects the cost of treating resistant infections could reach **US$412 billion a year by 2035**, plus **US$443 billion a year** in lost productivity.
+
+**Primary Prevention**
+
+- Take antibiotics **only when a qualified clinician prescribes them** — not for colds, flu, or other viral illnesses.
+- Take the **full prescribed course and dose**; don't stop early, and never save or share leftover antibiotics.
+- Good **hand hygiene** and cleaning of surfaces/laundry reduce the spread of germs like C. diff.
+- India's **NAP-AMR 2.0** coordinates antibiotic stewardship across human health, animal husbandry, and agriculture.
+
+**Early Diagnosis & Treatment**
+
+- Watch for **diarrhoea starting during or soon after** a course of antibiotics — most C. diff infections occur in this window — and contact a healthcare professional promptly.
+- A clinician can test for C. diff and other microbiome-related complications and adjust treatment.
+- Hospitals increasingly follow **antibiotic stewardship**: the right antibiotic, dose, and duration, only when genuinely needed.
+- Service personnel can discuss any antibiotic course, or symptoms afterward, with the Station Health Organisation.
+
+**Sources:** [WHO — Antimicrobial resistance (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance) · [CDC — About C. diff](https://www.cdc.gov/c-diff/about/index.html) · [MoHFW/NCDC, GoI — National Action Plan on Antimicrobial Resistance (NAP-AMR) 2.0 (2025-2029)](https://www.ncdc.mohfw.gov.in/wp-content/uploads/2025/11/National-Action-Plan-on-Antimicrobial-Resistance-NAP-AMR-2.0.pdf)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- यह पोस्टर भारत सरकार के **स्वास्थ्य एवं परिवार कल्याण मंत्रालय** द्वारा जारी दो आधिकारिक एंटीबायोटिक-जागरूकता पोस्टरों में से दूसरा है, जो **मानव माइक्रोबायोम** — शरीर के अंदर-बाहर रहने वाले, अधिकतर सहायक, जीवाणुओं के समुदाय — पर केंद्रित है।
+- स्वस्थ माइक्रोबायोम रोगों से बचाव में मदद करता है, परंतु एंटीबायोटिक सहायक और हानिकारक जीवाणुओं में अंतर नहीं कर पाती, इसलिए कोर्स इस संतुलन को भी बिगाड़ सकता है।
+- **एंटीमाइक्रोबियल प्रतिरोध** एक बड़ा वैश्विक खतरा है — विश्व स्वास्थ्य संगठन के अनुसार 2021 में इससे विश्व भर में **47 लाख से अधिक मौतें** जुड़ी थीं, और 2023 में हर **6 में से लगभग 1** जीवाणु संक्रमण पहले से प्रतिरोधी था।
+- 2018 से 2023 के बीच निगरानी में लिए गए संयोजनों में से **40% से अधिक** में प्रतिरोध बढ़ा (विश्व स्वास्थ्य संगठन)।
+- भारत की प्रतिक्रिया **एंटीमाइक्रोबियल प्रतिरोध पर राष्ट्रीय कार्ययोजना** के माध्यम से समन्वित है, जो अब अपने दूसरे चरण में है, और मानव, पशु व कृषि क्षेत्रों को साथ जोड़ने वाला एक स्वास्थ्य दृष्टिकोण अपनाती है।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- **एजेंट:** एंटीबायोटिक दवा स्वयं — ज़रूरी व जीवनरक्षक, परंतु अचयनात्मक, कई अन्य जीवाणुओं को भी बिना भेदभाव के नष्ट कर देती है।
+- **होस्ट:** एंटीबायोटिक लेने वाला कोई भी व्यक्ति — कुछ ही दिनों में माइक्रोबायोम की विविधता घट सकती है, और यह गड़बड़ी महीनों तक बनी रह सकती है।
+- **वातावरण:** अनुचित उपयोग — वायरल बीमारियों के लिए एंटीबायोटिक लेना, कोर्स बीच में छोड़ना, या किसी और की बची हुई एंटीबायोटिक लेना/बांटना।
+- विश्व स्वास्थ्य संगठन इसके दुरुपयोग व अत्यधिक उपयोग को प्रतिरोध के प्रमुख कारणों में गिनता है।
+
+**जोखिम कारक एवं परिणाम**
+
+- कोई भी एंटीबायोटिक लेने से **सी-डिफ** संक्रमण की संभावना **10 गुना तक** बढ़ जाती है, और लंबे कोर्स इसे लगभग **दोगुना** कर देते हैं।
+- बिगड़ा माइक्रोबायोम आंत की रक्षा-क्षमता को कमज़ोर कर देता है, जिससे सी-डिफ जैसे हानिकारक जीवाणु बढ़ने लगते हैं।
+- अकेले सी-डिफ से अमेरिका में हर वर्ष लगभग **5 लाख** संक्रमण होने का अनुमान है।
+- विश्व स्वास्थ्य संगठन का अनुमान है कि 2035 तक प्रतिरोधी संक्रमणों के इलाज की वार्षिक लागत **412 अरब डॉलर** तक पहुंच सकती है, साथ ही **443 अरब डॉलर** की उत्पादकता-हानि और जुड़ सकती है।
+
+**प्राथमिक रोकथाम**
+
+- एंटीबायोटिक **केवल योग्य चिकित्सक के परामर्श पर** ही लें — वायरल बीमारियों के लिए नहीं।
+- **पूरा कोर्स व खुराक** ठीक उसी तरह पूरी करें; बची हुई एंटीबायोटिक न बचाएं, न किसी और को दें।
+- हाथों की अच्छी स्वच्छता और सतहों/कपड़ों की सफाई सी-डिफ जैसे जीवाणुओं का फैलाव घटाती है।
+- भारत की **एनएपी-एएमआर 2.0** योजना मानव, पशु व कृषि क्षेत्रों में सही उपयोग को समन्वित करती है।
+
+**समय रहते पहचान एवं उपचार**
+
+- कोर्स के दौरान या तुरंत बाद शुरू होने वाले **दस्त** पर ध्यान दें — तुरंत किसी स्वास्थ्यकर्मी से संपर्क करें।
+- चिकित्सक सी-डिफ व अन्य जटिलताओं की जांच कर इलाज में बदलाव कर सकते हैं।
+- अस्पताल अब तेज़ी से **एंटीबायोटिक स्टूअर्डशिप** अपना रहे हैं — सही दवा, खुराक, अवधि, केवल ज़रूरत पड़ने पर।
+- सेवा-कर्मी ऐसे सवाल या लक्षणों के बारे में स्टेशन स्वास्थ्य संगठन से संपर्क कर सकते हैं।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन, अमेरिकी रोग नियंत्रण केंद्र (सीडीसी), तथा स्वास्थ्य एवं परिवार कल्याण मंत्रालय/एनसीडीसी — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

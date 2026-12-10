@@ -1,0 +1,16 @@
+[
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "This poster is basically an exercise recommendation chart, right?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Exactly. It's the public health guideline for how much adults need to move."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "How much is enough, really?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "At least 150 minutes of moderate activity a week, or 75 minutes if it's vigorous."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What if someone can't manage that much?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Any amount helps. Some is good, more is better, so don't wait for perfect."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Is walking enough, or do I need a gym?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Walking counts. Just add muscle-strengthening exercise twice a week too."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Why does it mention older adults separately?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Because balance training becomes just as important, to help prevent falls."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What's the actual health payoff?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Lower risk of heart disease, diabetes, some cancers, and better mood and sleep."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "So sitting all day is the real enemy?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Right. Even short movement breaks during the day genuinely help."}
+]

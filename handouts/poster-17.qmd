@@ -1,0 +1,67 @@
+---
+title: "Poster 17 — Waist Circumference Matters"
+subtitle: "A simple measure of abdominal obesity and cardiometabolic risk"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+Waist circumference (WC) is a simple, low-cost way to estimate abdominal (visceral) fat — a stronger predictor of cardiometabolic risk than body weight or BMI alone. India's national ICMR-INDIAB survey (2023, *The Lancet Diabetes & Endocrinology*) found abdominal obesity in 39.5% of adults — roughly 351 million people — compared with 28.6% for generalised (BMI-based) obesity, showing many people with a "normal" BMI still carry excess abdominal fat. South Asians tend to store more visceral fat at a given body weight than Western populations (the so-called "thin-fat" phenotype), one reason India uses lower WC cutoffs than Western guidelines.
+
+**Epidemiological Triad / Web of Causation**
+Agent/Determinant: excess visceral (abdominal) adipose tissue. Host: genetic predisposition toward central fat storage in South Asians, age, sedentary behaviour, dietary pattern. Environment: urbanisation, calorie-dense/processed diets, desk-based work, reduced everyday physical activity. The same calorie surplus tends to deposit more centrally in South Asian bodies than in many other populations, which is why WC adds information BMI alone misses.
+
+**Risk Factors & Outcomes**
+Poster's own cutoffs: WC 90 cm or more in men / 80 cm or more in women signals abdominal obesity — India-specific thresholds from a 2009 Asian-Indian consensus statement, now also used in ICMR-NIN's 2024 Dietary Guidelines; lower than generic Western cutoffs (around 102 cm/88 cm). Elevated WC is linked to higher risk of type 2 diabetes, hypertension, heart disease, stroke, and abnormal cholesterol (dyslipidaemia). Left unaddressed, these risks cluster together as metabolic syndrome, raising overall cardiovascular risk.
+
+**Primary Prevention**
+Regular physical activity (WHO: at least 150 minutes/week moderate activity) and reducing sedentary time. A balanced diet per ICMR-NIN's dietary guidelines: more vegetables, fruit, and whole grains; less refined carbohydrate, added sugar, and saturated fat. Routine self-monitoring of waist size, not just body weight.
+
+**Early Diagnosis & Treatment**
+How to measure (WHO technique): standing, tape at the midpoint between the lowest rib and the top of the hip bone, snug but not compressing the skin, read at the end of a normal breath out. If WC is above the cutoff, screen for blood pressure, blood sugar, and lipids even if weight/BMI look normal. Management starts with lifestyle change; medicines or specialist referral are added if screening finds diabetes, hypertension, or dyslipidaemia.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+कमर की परिधि पेट की चर्बी मापने का एक सरल, सस्ता तरीका है — यह शरीर के वज़न या बीएमआई से भी हृदय-चयापचय जोखिम का बेहतर संकेतक है। भारत के राष्ट्रीय आईसीएमआर-इंडियाब सर्वेक्षण (2023, लैंसेट डायबिटीज़ एंड एंडोक्राइनोलॉजी) के अनुसार 39.5% वयस्कों — लगभग 35.1 करोड़ लोगों — में उदर मोटापा पाया गया, जबकि सामान्य (बीएमआई-आधारित) मोटापा केवल 28.6% में था। दक्षिण एशियाई लोगों में समान शरीर-भार पर भी पश्चिमी आबादी की तुलना में अधिक पेट की चर्बी जमा होती है, इसी कारण भारत पश्चिमी दिशानिर्देशों से कम कटऑफ़ उपयोग करता है।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+एजेंट: अतिरिक्त उदर वसा। होस्ट: दक्षिण एशियाई लोगों में केंद्रीय वसा-संचय की आनुवंशिक प्रवृत्ति, आयु, गतिहीन जीवनशैली, आहार पैटर्न। वातावरण: शहरीकरण, उच्च-कैलोरी भोजन, डेस्क-आधारित काम, शारीरिक गतिविधि में कमी। समान अतिरिक्त कैलोरी दक्षिण एशियाई शरीर में अधिक केंद्रीय रूप से जमा होती है, इसलिए कमर की परिधि बीएमआई से अलग जानकारी देती है।
+
+**जोखिम कारक एवं परिणाम**
+पुरुषों में कमर परिधि 90 सेमी या अधिक और महिलाओं में 80 सेमी या अधिक उदर मोटापे का संकेत है — यह भारत-विशिष्ट कटऑफ़ 2009 के एशियाई-भारतीय सहमति वक्तव्य से है, अब आईसीएमआर-एनआईएन के 2024 आहार दिशानिर्देशों में भी उपयोग में है। बढ़ी हुई कमर परिधि से जोखिम बढ़ता है: मधुमेह, उच्च रक्तचाप, हृदय रोग, पक्षाघात, और असामान्य कोलेस्ट्रॉल। यदि अनदेखा किया जाए, तो ये जोखिम मिलकर मेटाबॉलिक सिंड्रोम बनाते हैं।
+
+**प्राथमिक रोकथाम**
+नियमित शारीरिक गतिविधि (विश्व स्वास्थ्य संगठन: सप्ताह में कम से कम 150 मिनट मध्यम गतिविधि) और गतिहीन समय घटाना। संतुलित भोजन — अधिक सब्ज़ियां, फल, साबुत अनाज, कम परिष्कृत कार्बोहाइड्रेट, अतिरिक्त शक्कर, और संतृप्त वसा। केवल वज़न ही नहीं, नियमित रूप से कमर का आकार भी स्वयं मापें।
+
+**समय रहते पहचान एवं उपचार**
+मापने की विधि: खड़े होकर, निचली पसली और कूल्हे की हड्डी के मध्यबिंदु पर टेप रखें, त्वचा को दबाए बिना कसकर, सामान्य सांस छोड़ने के अंत में माप लें। यदि कमर परिधि कटऑफ़ से अधिक है, वज़न सामान्य दिखने पर भी रक्तचाप, रक्त शर्करा, और लिपिड की जांच करवाएं। उपचार जीवनशैली परिवर्तन से शुरू होता है; जांच में मधुमेह, उच्च रक्तचाप, या असामान्य कोलेस्ट्रॉल पाए जाने पर दवाएं या विशेषज्ञ परामर्श जोड़ा जाता है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- The Lancet Diabetes & Endocrinology (2023). *Metabolic non-communicable disease health report of India: the ICMR-INDIAB national cross-sectional study (ICMR-INDIAB-17).* <https://www.thelancet.com/journals/landia/article/PIIS2213-8587(23)00119-5/fulltext>
+- ICMR-NIN. *Dietary Guidelines for Indians 2024.* <https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf>
+- WHO. *Waist Circumference and Waist-Hip Ratio: Report of a WHO Expert Consultation* (2008). <https://iris.who.int/server/api/core/bitstreams/ca408ade-05c9-4b7c-8967-6ee5b5e0ccd8/content>
+- WHO. *Physical activity* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/physical-activity>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice.*

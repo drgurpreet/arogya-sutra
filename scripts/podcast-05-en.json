@@ -1,0 +1,14 @@
+[
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "This poster has two lists. What's the difference?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "One side is health-related fitness, the other is skill-related."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What counts as health-related?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Cardio capacity, strength, endurance, flexibility, and body composition."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "And the skill-related side?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Agility, speed, balance, coordination, power, and reaction time."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Why does the split matter?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "The health-related ones lower disease risk. The skill-related ones matter more for sports."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "So which should I focus on?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "For health, start with the first five, 150 minutes of activity plus strength training each week."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What about balance and flexibility?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Still useful. They help prevent falls, especially as we get older."}
+]

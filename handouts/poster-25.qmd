@@ -1,0 +1,70 @@
+---
+title: "Poster 25 — Breastfeeding"
+subtitle: "Exclusive breastfeeding for the first six months — the global goal"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+Exclusive breastfeeding (only breastmilk, no formula, water, or other food) for the first 6 months of life gives infants, in WHO/UNICEF's words, the perfect nutrition for healthy growth and brain development. This poster's own figures (a global rate of 38% and 800,000 infant deaths linked to suboptimal breastfeeding) trace to an earlier Global Breastfeeding Collective advocacy infographic -- presented here as the poster's own figures, not independently re-verified current statistics. More recent tracking tells a somewhat better story: the WHO/UNICEF Global Breastfeeding Scorecard 2024 put the global exclusive-breastfeeding rate at about 48%. A 2024 WHO brief attributes close to 600,000 diarrhoea- and pneumonia-related under-5 deaths a year to not breastfeeding -- a different, more recent estimate. India's own rate is well above the global average: NFHS-5 (2019-21) found about 64% of infants under 6 months exclusively breastfed.
+
+**Epidemiological Triad / Web of Causation**
+Not a single-disease topic -- the web here is what drives low exclusive-breastfeeding rates. Mother-infant dyad: maternal health, workplace demands, family/social support, correct knowledge of technique. Environment: aggressive marketing of breastmilk substitutes, lack of paid maternity leave, unsupportive hospital practices at birth, weak community counselling networks. WHO/UNICEF frame this as a systems problem across health facilities, workplaces, and communities, not simply mothers not trying hard enough.
+
+**Risk Factors & Outcomes**
+Risk factors: no paid maternity leave, aggressive formula marketing, no skilled breastfeeding counselling at the birth facility, no support to initiate breastfeeding within the first hour of birth. Outcomes linked to inadequate breastfeeding: higher infant risk of respiratory infections and diarrhoeal disease, higher long-term risk of obesity and non-communicable diseases such as asthma and diabetes. Protective factor: facilities following the WHO/UNICEF Ten Steps to Successful Breastfeeding measurably improve initiation and continuation rates.
+
+**Primary Prevention**
+Limit formula marketing (the 1981 WHO International Code of Marketing of Breast-milk Substitutes sets the global minimum standard, though it isn't legally binding on its own). Support paid leave (six months of paid maternity leave, breastfeeding-friendly workplaces/public spaces). Strengthen health systems (the WHO/UNICEF Baby-Friendly Hospital Initiative, since 1991, standards revised 2018). Support mothers (community-based peer counselling, such as ASHA-led support under India's MAA -- Mother's Absolute Affection -- programme, launched 2016 by the Ministry of Health & Family Welfare).
+
+**Early Diagnosis & Treatment**
+No "diagnosis" applies here -- the equivalent is ongoing monitoring and support: early initiation of breastfeeding within one hour of birth is tracked as a key global indicator. Health workers assess feeding technique and latch in the first days/weeks, when most problems are correctable with the right support. Under MAA, health facilities are assessed and accredited on their infant-and-young-child-feeding practices. The original WHA global nutrition target called for at least 50% exclusive breastfeeding by 2025; a newer target raises this to 60% by 2030.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+जीवन के पहले 6 महीनों तक केवल स्तनपान -- न फॉर्मूला, न पानी, न कोई और भोजन -- शिशु को, विश्व स्वास्थ्य संगठन व यूनिसेफ के शब्दों में, स्वस्थ विकास और मस्तिष्क-वृद्धि के लिए सम्पूर्ण पोषण देता है। इस पोस्टर के अपने आँकड़े (वैश्विक दर 38 प्रतिशत और स्तनपान की कमी से जुड़ी 8 लाख शिशु मृत्यु) एक पुराने ग्लोबल ब्रेस्टफीडिंग कलेक्टिव इन्फोग्राफिक से लिए गए प्रतीत होते हैं -- इन्हें पोस्टर के अपने आँकड़ों के रूप में प्रस्तुत किया गया है, किसी स्वतंत्र रूप से पुनः सत्यापित वर्तमान आँकड़े के रूप में नहीं। नए आँकड़े कुछ बेहतर तस्वीर दिखाते हैं: ग्लोबल ब्रेस्टफीडिंग स्कोरकार्ड 2024 के अनुसार वैश्विक केवल-स्तनपान दर लगभग 48 प्रतिशत है। विश्व स्वास्थ्य संगठन की 2024 की एक रिपोर्ट के अनुसार हर वर्ष लगभग 6 लाख पाँच वर्ष से कम आयु के बच्चों की मृत्यु को स्तनपान न कराने से जोड़ा जाता है। भारत की अपनी दर वैश्विक औसत से काफी बेहतर है: एनएफएचएस-5 के अनुसार लगभग 64 प्रतिशत शिशुओं को केवल स्तनपान कराया गया।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+यह किसी एक बीमारी का विषय नहीं है। माँ-शिशु युगल: माँ का स्वास्थ्य, कार्यस्थल की मांगें, पारिवारिक सहयोग, सही तकनीक की जानकारी। वातावरण: आक्रामक मार्केटिंग, सवेतन अवकाश की कमी, अस्पतालों का असहयोगी व्यवहार, कमज़ोर सामुदायिक परामर्श नेटवर्क। विश्व स्वास्थ्य संगठन व यूनिसेफ इसे एक प्रणालीगत समस्या मानते हैं, न कि केवल माताओं की कमी।
+
+**जोखिम कारक एवं परिणाम**
+जोखिम कारक: सवेतन मातृत्व अवकाश न होना, फॉर्मूला की आक्रामक मार्केटिंग, कुशल स्तनपान परामर्श न मिलना, जन्म के पहले घंटे में सहयोग न मिलना। परिणाम: शिशु में श्वसन संक्रमण व दस्त रोग का अधिक जोखिम, बड़े होने पर मोटापे व गैर-संचारी बीमारियों का अधिक जोखिम। सुरक्षा-कारक: सफल स्तनपान के दस कदम अपनाने वाली सुविधाओं में बेहतर दर।
+
+**प्राथमिक रोकथाम**
+फॉर्मूला मार्केटिंग सीमित करें (1981 की अंतरराष्ट्रीय संहिता वैश्विक न्यूनतम मानक तय करती है)। सवेतन अवकाश का समर्थन करें (छह महीने का सवेतन मातृत्व अवकाश)। स्वास्थ्य प्रणालियों को मज़बूत करें (बेबी-फ्रेंडली हॉस्पिटल पहल, 1991 से)। माताओं का सहयोग करें (भारत के माँ कार्यक्रम के अंतर्गत आशा कार्यकर्ताओं द्वारा परामर्श, 2016 से)।
+
+**समय रहते पहचान एवं उपचार**
+कोई निदान नहीं -- इसके बराबर है निरंतर निगरानी व सहयोग: जन्म के एक घंटे के भीतर स्तनपान शुरू करना एक प्रमुख वैश्विक संकेतक है। स्वास्थ्यकर्मी पहले दिनों में आहार-तकनीक की जाँच करते हैं। माँ कार्यक्रम के अंतर्गत, स्वास्थ्य सुविधाओं का आकलन शिशु व बाल आहार प्रथाओं के आधार पर होता है। मूल लक्ष्य 2025 तक कम से कम 50 प्रतिशत का था; नया लक्ष्य इसे 2030 तक 60 प्रतिशत तक बढ़ाता है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO/UNICEF. *Global Breastfeeding Scorecard 2024.* <https://www.globalbreastfeedingcollective.org/media/2856/file>
+- WHO. *Infant and young child feeding* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding>
+- WHO. *Global nutrition targets 2030: breastfeeding brief.* <https://iris.who.int/server/api/core/bitstreams/a245d76c-0849-4fde-aff3-86d4f283c211/content>
+- WHO. *International Code of Marketing of Breast-milk Substitutes.* <https://www.who.int/publications/i/item/9241541601>
+- WHO. *Ten Steps to Successful Breastfeeding.* <https://www.who.int/teams/nutrition-and-food-safety/food-and-nutrition-actions-in-health-systems/ten-steps-to-successful-breastfeeding>
+- MoHFW/NHP, GoI. *MAA (Mother's Absolute Affection) Programme.* <https://www.nhp.gov.in/maa-(mothers%E2%80%99-absolute-affection)-programme-for-infant-and-young-child-feeding_pg>
+- PIB, GoI. *Health Minister launches MAA programme to promote breastfeeding.* <https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=148531>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice.*

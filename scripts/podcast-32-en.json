@@ -1,0 +1,74 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "This poster says H1N1 -- isn't that the swine flu from a few years back?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Same virus family, yes. H1N1 caused the 2009 pandemic, and it's now just one of our regular seasonal flu strains."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "How do people catch it?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Mostly through coughs, sneezes, and touching contaminated surfaces, just like any flu."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "What does it actually feel like?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Fever, cough, sore throat, and body aches -- but H1N1 often adds nausea, vomiting, or diarrhea too."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Who's most at risk?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Pregnant women, young children, people over 65, and anyone with a chronic illness like diabetes or asthma."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Can you prevent it?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "A yearly flu shot helps a lot, plus regular handwashing and covering your cough."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "What if I already have symptoms?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "See a doctor quickly, especially if you're high-risk -- antiviral medicine works best in the first two days."
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "What exactly is dengue, and how do people catch it?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 172,
+    "text": "It's a virus spread by the bite of an infected Aedes mosquito, mostly during the day."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "How common is it worldwide?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 172,
+    "text": "WHO estimates up to a few hundred million infections a year, and about half the world's population is now at risk."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "What does it actually feel like?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 172,
+    "text": "High fever, a bad headache, pain behind the eyes, and aching muscles and joints."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Is there a cure for it?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 172,
+    "text": "No specific treatment. Just paracetamol for pain, plenty of fluids, and rest."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "When should someone worry more?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 172,
+    "text": "If warning signs appear after the fever breaks, like severe belly pain, vomiting, or bleeding, that is severe dengue. It needs hospital care fast."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "So how do we stop it from spreading?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 172,
+    "text": "Mainly by removing standing water where mosquitoes breed, and protecting yourself with repellent and covering clothing."
+  }
+]

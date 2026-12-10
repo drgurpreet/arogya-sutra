@@ -1,0 +1,69 @@
+---
+title: "Poster 10 — Know The Risks"
+subtitle: "Mouth (Oral) Cancer — Risk Factors & Early Warning Signs"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+Oral (mouth) cancer is a major and largely preventable cancer burden in India. GLOBOCAN 2022 recorded 143,759 new oral cancer cases in India (about 10.2% of all cancers), and India alone accounts for roughly 81% of the WHO South-East Asia Region's oral cancer burden despite having about 68% of its population. Tobacco and areca nut use together account for an estimated 70-80% of oral cancer cases in India. This poster's own branding and imagery come from a UK charity (Mouth Cancer Foundation); the epidemiology here is built instead from WHO, CDC, and ICMR sources.
+
+**Epidemiological Triad / Web of Causation**
+Agent: carcinogens in tobacco smoke, smokeless tobacco, areca nut/betel quid, alcohol, and certain HPV types (IARC Group 1 carcinogens). Host: age (risk rises with age), sex (smokeless-tobacco-linked oral cancer affects men more via khaini/gutka, and women more via areca nut/betel quid with tobacco), and genetic/immune susceptibility. Environment: easy availability and low cost of smokeless tobacco products, social norms around chewing and social smoking/drinking, and limited awareness of early warning signs. These interact — e.g. low-cost gutka sold alongside social acceptance of chewing drives sustained daily exposure.
+
+**Risk Factors & Outcomes**
+Risk factors: smoked tobacco (cigarettes, bidis); smokeless tobacco — khaini and gutka are India's most-used forms (GATS-2); areca nut/betel quid, with or without tobacco; alcohol consumption, which compounds tobacco's risk; HPV infection (linked to a subset of throat/oropharyngeal cancers, not caused by tobacco); and a diet low in fruits and vegetables. Outcomes of late diagnosis: disfiguring surgery, impaired speech/swallowing, and poor survival — oral cancer detected early is far more treatable than cancer found late.
+
+**Primary Prevention**
+Avoid starting, or stop, tobacco use in every form — smoked and smokeless alike. Avoid areca nut and betel quid, with or without tobacco. Limit alcohol consumption. HPV vaccination (recommended for adolescents) reduces risk of HPV-linked throat cancers. Routine dental/oral checks can catch early, symptomless changes.
+
+**Early Diagnosis & Treatment**
+Warning signs: a mouth ulcer or white/red patch that does not heal within two weeks; unexplained lump, swelling, or persistent pain in the mouth, lip, or neck; difficulty chewing, swallowing, or moving the jaw/tongue; a long-lasting sore throat or hoarseness. Any such sign needs prompt clinical examination, not a wait-and-see approach. Service personnel can approach the Station Health Organisation for an oral check and referral. 27 July is marked worldwide as World Head and Neck Cancer Day (declared by IFHNOS in 2014) to raise awareness of exactly these cancers and their risk factors.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+भारत में मुख (ओरल) कैंसर एक बड़ा, और काफ़ी हद तक रोकी जा सकने वाली, कैंसर समस्या है। ग्लोबोकैन 2022 के अनुसार भारत में 1,43,759 नए मुख कैंसर मामले सामने आए (सभी कैंसर का लगभग 10.2 प्रतिशत), और भारत विश्व स्वास्थ्य संगठन के दक्षिण-पूर्व एशिया क्षेत्र के मुख कैंसर भार का लगभग 81 प्रतिशत वहन करता है, जबकि इस क्षेत्र की जनसंख्या का लगभग 68 प्रतिशत ही भारत में है। भारत में लगभग 70-80 प्रतिशत मुख कैंसर मामलों के पीछे तंबाकू और सुपारी का सेवन है। इस पोस्टर की ब्रांडिंग व चित्र एक ब्रिटिश संस्था (माउथ कैंसर फ़ाउंडेशन) से हैं; यहाँ महामारी विज्ञान की जानकारी विश्व स्वास्थ्य संगठन, सीडीसी, तथा भारतीय आयुर्विज्ञान अनुसंधान परिषद से ली गई है।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+एजेंट: तंबाकू के धूम्र व धूम्ररहित रूप, सुपारी-पान, शराब, तथा कुछ एचपीवी प्रकार में मौजूद कैंसरकारी तत्व। होस्ट: बढ़ती आयु के साथ खतरा बढ़ना, लिंग (धूम्ररहित तंबाकू से जुड़ा मुख कैंसर पुरुषों में खैनी-गुटखा से और महिलाओं में सुपारी-तंबाकू युक्त पान से अधिक जुड़ा है), तथा आनुवंशिक/प्रतिरक्षा संवेदनशीलता। वातावरण: धूम्ररहित तंबाकू की सहज उपलब्धता व कम कीमत, चबाने व सामाजिक धूम्रपान-मद्यपान को सामाजिक स्वीकृति, तथा चेतावनी संकेतों की सीमित जानकारी।
+
+**जोखिम कारक एवं परिणाम**
+जोखिम कारक: धूम्र तंबाकू (सिगरेट, बीड़ी); धूम्ररहित तंबाकू — खैनी व गुटखा भारत में सबसे अधिक प्रयुक्त रूप हैं; सुपारी-पान, तंबाकू सहित या रहित; शराब सेवन, जो तंबाकू के खतरे को और बढ़ाता है; एचपीवी संक्रमण (गले के कुछ कैंसर से जुड़ा, तंबाकू से स्वतंत्र); तथा फल-सब्ज़ी में कम आहार। देर से पहचान के परिणाम: विकृत करने वाली शल्यक्रिया, बोलने-निगलने में कठिनाई, और कम जीवित रहने की दर — जबकि समय रहते पहचाना गया मुख कैंसर कहीं अधिक उपचार-योग्य है।
+
+**प्राथमिक रोकथाम**
+तंबाकू के हर रूप — धूम्र व धूम्ररहित — से शुरुआत न करें, या छोड़ दें। सुपारी व पान से बचें, तंबाकू सहित या रहित। शराब सेवन सीमित रखें। एचपीवी टीकाकरण (किशोरों के लिए अनुशंसित) गले के एचपीवी-संबंधी कैंसर का खतरा घटाता है। नियमित दंत/मुख जांच लक्षणरहित शुरुआती बदलाव पकड़ सकती है।
+
+**समय रहते पहचान एवं उपचार**
+चेतावनी संकेत: मुख में घाव या सफ़ेद/लाल धब्बा जो दो हफ़्ते में न भरे; मुख, होंठ, या गर्दन में अस्पष्टीकृत गांठ, सूजन, या लगातार दर्द; चबाने, निगलने, या जबड़ा/जीभ हिलाने में कठिनाई; लंबे समय से गला खराब रहना या आवाज़ बैठना। ऐसा कोई भी संकेत तुरंत चिकित्सकीय जांच की मांग करता है, प्रतीक्षा नहीं। सेवा-कर्मी स्टेशन स्वास्थ्य संगठन से मुख जांच व रेफ़रल के लिए सम्पर्क कर सकते हैं। 27 जुलाई को विश्व भर में विश्व मुख व गला कैंसर दिवस (आईएफ़एचएनओएस द्वारा 2014 में घोषित) मनाया जाता है, जो इन्हीं कैंसरों व उनके जोखिम कारकों के प्रति जागरूकता बढ़ाने हेतु है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- GLOBOCAN 2022 / ecancer. *Oral cancer burden and mortality in India: a GLOBOCAN 2022 analysis with regional comparison.* <https://ecancer.org/en/journal/article/2162-oral-cancer-burden-and-mortality-in-india-a-globocan-2022-analysis-with-regional-comparison>
+- IARC/WHO. *Comprehensive assessment of evidence on oral cancer prevention released.* <https://www.who.int/news/item/29-11-2023-comprehensive-assessment-of-evidence-on-oral-cancer-prevention-released-29-november-2023>
+- ICMR. *Tobacco Monograph.* <https://www.icmr.gov.in/icmrobject/custom_data/1720339657_1720339631_tobacco_monograph.pdf>
+- CDC. *HPV and Oropharyngeal Cancer.* <https://www.cdc.gov/cancer/hpv/oropharyngeal-cancer.html>
+- WHO. *Oral health* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/oral-health>
+- IFHNOS / American Head & Neck Society. *World Head and Neck Cancer Day, 27 July.*
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical or dental advice.*

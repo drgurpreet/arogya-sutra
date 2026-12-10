@@ -1,0 +1,86 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 192,
+    "text": "This poster has a whole wheel of breast-cancer warning signs. Why so many?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "Because breast cancer can show up in very different ways, not just as a lump."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 192,
+    "text": "What changes should actually worry someone?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "A new lump, skin dimpling, a nipple pulling inward, or unusual discharge."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 192,
+    "text": "What about pain?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "Pain alone is less common, but one spot that hurts and doesn't settle shouldn't be ignored."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 192,
+    "text": "What does the poster mean by skin like orange peel?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "When breast skin turns thick and pitted, like an orange's surface, that's a warning sign too."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 192,
+    "text": "What should someone do if they notice any of this?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "See a doctor right away for a clinical breast exam. Don't wait it out."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 192,
+    "text": "Is there a routine check-up schedule too, even without symptoms?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "This poster recommends periodic clinical exams from age thirty, plus checking your own breasts every month."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 192,
+    "text": "So what's the one big takeaway?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "Early detection saves lives. Don't ignore what your body is telling you."
+  }
+]

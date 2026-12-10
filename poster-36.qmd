@@ -1,0 +1,192 @@
+---
+title: "Protection from Kala-azar Is Essential"
+subtitle: "Kalazaar Se Bachav Hai Zaroori, Ghar Ka Keetnashak Se Chhidkav Karvayein Poori — Indoor Residual Spraying (NVBDCP)"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-house-exclamation"></i>
+<span class="icon-caption">Sandfly control</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-36.png){fig-alt="Poster: Kalazaar Se Bachav Hai Zaroori, Ghar Ka Keetnashak Se Chhidkav Karvayein Poori — kala-azar prevention through complete indoor insecticide spraying against the sandfly (baalu makkhi), with where-to-spray and do's-and-don'ts guidance — NVBDCP, Station Health Organization, SMC 2 Wing Air Force" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-36-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-36-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** What exactly is kala-azar?
+
+**Expert:** It's visceral leishmaniasis, a parasite infection spread by the bite of an infected sandfly.
+
+**Student:** Why does this poster tell us to spray insecticide at home?
+
+**Expert:** Because the sandfly that spreads it breeds in damp wall cracks and dark indoor corners.
+
+**Student:** Is kala-azar still common in India?
+
+**Expert:** Far less than before. Cases fell from over seventy-seven thousand in the 1990s to under six hundred by 2023, mostly in Bihar and nearby states.
+
+**Student:** What happens if it's left untreated?
+
+**Expert:** It's fatal in more than ninety-five percent of untreated cases, so early treatment really matters.
+
+**Student:** How is it treated today?
+
+**Expert:** A single dose of liposomal amphotericin B given through an IV drip, much simpler than older, longer regimens.
+
+**Student:** Why shouldn't we whitewash the walls right after spraying?
+
+**Expert:** Because fresh paint or lime-wash strips off the insecticide before it can keep working for months.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-36-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-36-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** कालाज़ार असल में क्या है?
+
+**विशेषज्ञ:** यह एक परजीवी संक्रमण है, जो संक्रमित बालू मक्खी के काटने से फैलता है।
+
+**छात्रा:** यह पोस्टर घर में कीटनाशक छिड़कवाने को क्यों कहता है?
+
+**विशेषज्ञ:** क्योंकि यह बालू मक्खी नम दीवार की दरारों और अंधेरी जगहों में पनपती है।
+
+**छात्रा:** क्या कालाज़ार अभी भी भारत में आम है?
+
+**विशेषज्ञ:** पहले से बहुत कम। मामले 1990 के दशक के सतहत्तर हज़ार से घटकर 2023 में छह सौ से कम रह गए, ज़्यादातर बिहार और आसपास के राज्यों में।
+
+**छात्रा:** अगर इलाज न हो तो क्या होता है?
+
+**विशेषज्ञ:** बिना इलाज के पंचानबे प्रतिशत से अधिक मामले घातक होते हैं, इसलिए समय पर इलाज बहुत ज़रूरी है।
+
+**छात्रा:** अब इसका इलाज कैसे होता है?
+
+**विशेषज्ञ:** नस के ज़रिए एक ही खुराक की ड्रिप, पुराने लंबे इलाज से कहीं आसान।
+
+**छात्रा:** छिड़काव के तुरंत बाद दीवारों पर पुताई क्यों नहीं करनी चाहिए?
+
+**विशेषज्ञ:** क्योंकि नई पुताई या चूना कीटनाशक को हटा देता है, इससे पहले कि वह महीनों तक असर दिखाए।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-36.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- **Kala-azar** (visceral leishmaniasis) is a serious parasitic disease that is fatal in **over 95% of untreated cases** (WHO).
+- India has historically carried a large share of the global burden — about **18% of worldwide kala-azar cases in 2020** (WHO South-East Asia Region) — concentrated in **Bihar, Jharkhand, West Bengal, and Uttar Pradesh**.
+- India's progress has been substantial: national case counts fell from **77,102 in 1992 to 599 in 2023**.
+- India reached WHO's elimination incidence threshold (under 1 case per 10,000 population at block level) by **December 2023**, and is now in a 3-year "consolidation phase" that must hold before the country can be formally validated as having eliminated kala-azar as a public-health problem — unlike Bangladesh, which WHO validated in October 2023.
+
+**Epidemiological Triad / Web of Causation**
+
+- **Agent:** the parasite *Leishmania donovani*.
+- **Vector:** the sandfly *Phlebotomus argentipes* — India's national vector-control guidance names it as the **only known vector** of kala-azar in the country.
+- **Transmission is anthroponotic** in India: a sandfly picks up the parasite by biting an infected person, then passes it on by biting someone else — there is no animal reservoir driving transmission here, unlike in some other countries.
+- **Environment:** sandflies rest and breed in the exact places this poster names — damp, humid wall cracks, dark corners, rodent burrows, toilets, and cattle sheds — and transmission peaks from **June to October**, when sandfly density is highest.
+
+**Risk Factors & Outcomes**
+
+- Risk is highest for people living in or near the endemic districts of Bihar, Jharkhand, West Bengal, and Uttar Pradesh, especially in homes with damp mud-wall cracks, poor sanitation, or nearby cattle sheds.
+- Untreated kala-azar causes prolonged fever, weight loss, and enlargement of the spleen and liver; it is fatal in the large majority of untreated cases.
+- **5–10% of treated patients on the Indian subcontinent** go on to develop **post-kala-azar dermal leishmaniasis (PKDL)**, a skin condition that can itself act as a reservoir of infection for sandflies, which is part of why PKDL surveillance matters for sustaining elimination.
+
+**Primary Prevention**
+
+- **Indoor residual spraying (IRS)** is the poster's own core message and remains India's most important kala-azar vector-control tool; the programme switched from DDT to **alpha-cypermethrin 5% wettable powder** after DDT resistance developed in sandflies.
+- *Where to spray* (poster's own guidance): the inner walls of all rooms, the kitchen, prayer room, toilet, and cattle shed — the sandfly's own resting sites.
+- *Before spraying:* remove household items from the home, or cover anything too heavy to move, and cooperate fully with the spray team.
+- *After spraying:* do **not** whitewash, paint, plaster, or lime-wash the walls for at least **2.5 months** — this strips off the residual insecticide before it has finished working.
+- Other measures include insecticide-treated bed nets and prompt case detection, since treating infectious patients quickly also reduces the chance of further sandfly bites spreading the parasite.
+
+**Early Diagnosis & Treatment**
+
+- Diagnosis combines clinical signs (prolonged fever, splenomegaly) with a rapid diagnostic test (rK39) or other serological testing.
+- India's national programme has adopted **single-dose intravenous liposomal amphotericin B (10 mg/kg body weight, given as one infusion)** as its first-line treatment — a major simplification over the older multi-day drug regimens it replaced.
+- Second-line/alternative regimens include combination therapy such as miltefosine with paromomycin.
+- PKDL (see above) needs its own separate treatment course and follow-up, since untreated PKDL can sustain transmission even after the original kala-azar infection is cured.
+- As the poster's own campaign urges, cooperating with the twice-yearly spray rounds in endemic areas is one of the simplest ways an individual household can support elimination.
+
+**Sources:** [WHO — Leishmaniasis (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/leishmaniasis) · [WHO — Visceral leishmaniasis elimination: India gears up to overcome last-mile challenges](https://www.who.int/news/item/29-07-2021-visceral-leishmaniasis-elimination-india-gears-up-to-overcome-last-mile-challenges) · [NVBDCP — National Road Map for Kala-azar Elimination (2014)](https://ncvbdc.mohfw.gov.in/Doc/Road-map-KA_2014.pdf) · [NVBDCP — Operational Guidelines on Kala-azar Elimination (2015)](https://ncvbdc.mohfw.gov.in/Doc/opertional-guideline-KA-2015.pdf) · [NVBDCP — Guidelines on Vector Control in Kala-azar Elimination](https://nvbdcp.gov.in/Doc/Guidelines-Vector-Control-KA-Elimination-FINAL.pdf) · [NVBDCP — How Is Kala-azar Transmitted?](https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=465&lid=3746)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- **कालाज़ार** (विसरल लीशमैनियासिस) एक गंभीर परजीवी रोग है, जो बिना इलाज के **95 प्रतिशत से अधिक मामलों में घातक** होता है (विश्व स्वास्थ्य संगठन)।
+- भारत में ऐतिहासिक रूप से वैश्विक बोझ का एक बड़ा हिस्सा रहा है — **2020 में विश्व के कुल कालाज़ार मामलों का लगभग 18 प्रतिशत** (विश्व स्वास्थ्य संगठन, दक्षिण-पूर्व एशिया क्षेत्र) — मुख्यतः **बिहार, झारखंड, पश्चिम बंगाल, और उत्तर प्रदेश** में केंद्रित।
+- भारत की प्रगति उल्लेखनीय रही है: राष्ट्रीय मामलों की संख्या 1992 के 77,102 से घटकर 2023 में 599 रह गई।
+- भारत ने **दिसंबर 2023 तक** विश्व स्वास्थ्य संगठन की उन्मूलन सीमा (प्रखंड स्तर पर प्रति 10,000 जनसंख्या पर 1 से कम मामला) प्राप्त कर ली है, और अब 3 वर्ष के "समेकन चरण" में है, जिसे पूरा करने के बाद ही देश को कालाज़ार-मुक्त घोषित किया जा सकेगा — जबकि बांग्लादेश को विश्व स्वास्थ्य संगठन ने अक्टूबर 2023 में ही मान्यता दे दी थी।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- एजेंट: परजीवी लीशमैनिया डोनोवानी।
+- वाहक: बालू मक्खी फ्लेबोटोमस आर्जेंटाइप्स — भारत के राष्ट्रीय वेक्टर-नियंत्रण दिशा-निर्देश इसे देश में कालाज़ार का **एकमात्र ज्ञात वाहक** बताते हैं।
+- भारत में संचरण **मानव-से-मानव** है: बालू मक्खी किसी संक्रमित व्यक्ति को काटकर परजीवी लेती है, फिर किसी और को काटकर आगे फैलाती है — यहां किसी पशु-भंडार की भूमिका नहीं है, जैसा कुछ अन्य देशों में होता है।
+- वातावरण: बालू मक्खियां ठीक उन्हीं जगहों पर आराम व प्रजनन करती हैं जो यह पोस्टर बताता है — नम, सीली दीवार की दरारें, अंधेरी जगहें, कृंतक बिल, शौचालय, और गौशाला — और संचरण **जून से अक्टूबर** के बीच सबसे अधिक होता है, जब बालू मक्खी का घनत्व सबसे ऊंचा होता है।
+
+**जोखिम कारक एवं परिणाम**
+
+- बिहार, झारखंड, पश्चिम बंगाल, और उत्तर प्रदेश के स्थानिक ज़िलों में या उनके आसपास रहने वालों को, विशेषकर सीली मिट्टी की दीवार वाली दरारों, कमज़ोर स्वच्छता, या नज़दीकी गौशाला वाले घरों में, सबसे अधिक जोखिम है।
+- बिना इलाज के कालाज़ार लंबे समय तक बुखार, वज़न घटना, तथा तिल्ली व यकृत का बढ़ना जैसे लक्षण देता है; अधिकांश बिना इलाज मामलों में यह घातक होता है।
+- भारतीय उपमहाद्वीप में **इलाज किए गए 5 से 10 प्रतिशत रोगियों** में बाद में **पोस्ट-कालाज़ार डर्मल लीशमैनियासिस** विकसित होती है, एक त्वचा रोग जो स्वयं बालू मक्खियों के लिए संक्रमण का स्रोत बन सकता है — यही एक कारण है कि उन्मूलन को बनाए रखने के लिए इसकी निगरानी ज़रूरी है।
+
+**प्राथमिक रोकथाम**
+
+- **घर के भीतर कीटनाशक का संपूर्ण छिड़काव** इस पोस्टर का मुख्य संदेश है और भारत के कालाज़ार वेक्टर-नियंत्रण का सबसे महत्वपूर्ण उपाय बना हुआ है; बालू मक्खियों में डीडीटी-प्रतिरोध विकसित होने के बाद कार्यक्रम ने **अल्फा-साइपरमेथ्रिन 5 प्रतिशत वेटेबल पाउडर** अपनाया।
+- छिड़काव कहाँ करवाएं (पोस्टर का अपना मार्गदर्शन): घर के सभी कमरों की भीतरी दीवारें, रसोई घर, पूजा घर, शौचालय, और गौशाला — यही बालू मक्खी के आराम करने की जगहें हैं।
+- छिड़काव से पहले: घर का सामान हटा दें, या जो भारी सामान हटाया न जा सके उसे अच्छी तरह ढक दें, तथा छिड़काव दल का पूरा सहयोग करें।
+- छिड़काव के बाद: कम से कम **ढाई महीने** तक दीवारों पर पुताई, पेंट, प्लास्टर, या चूना न करें — ऐसा करने से कीटनाशक असर दिखाने से पहले ही हट जाता है।
+- अन्य उपायों में कीटनाशक-युक्त मच्छरदानी तथा मामलों की शीघ्र पहचान शामिल है, क्योंकि संक्रमित रोगी का शीघ्र उपचार बालू मक्खियों द्वारा आगे संक्रमण फैलाने की संभावना भी घटाता है।
+
+**समय रहते पहचान एवं उपचार**
+
+- निदान में लंबे समय तक बुखार व तिल्ली बढ़ने जैसे नैदानिक लक्षणों के साथ-साथ rK39 रैपिड डायग्नोस्टिक टेस्ट या अन्य सीरोलॉजिकल जांच शामिल है।
+- भारत के राष्ट्रीय कार्यक्रम ने अपने प्रथम-पंक्ति उपचार के रूप में **एक ही खुराक में शिरा के माध्यम से लिपोसोमल एम्फोटेरिसिन बी (10 मिलीग्राम/किग्रा शरीर भार, एक ही इन्फ्यूज़न में)** को अपनाया है — यह पुराने कई-दिन वाले उपचार की तुलना में एक बड़ी सरलता है।
+- द्वितीय-पंक्ति/वैकल्पिक उपचार में मिल्टेफ़ोसीन व पैरोमोमाइसिन का संयोजन शामिल है।
+- पोस्ट-कालाज़ार डर्मल लीशमैनियासिस (ऊपर देखें) के लिए अलग उपचार व फॉलो-अप ज़रूरी है, क्योंकि बिना इलाज यह मूल कालाज़ार ठीक होने के बाद भी संचरण जारी रख सकती है।
+- जैसा पोस्टर स्वयं प्रोत्साहित करता है, स्थानिक क्षेत्रों में वर्ष में दो बार होने वाले छिड़काव दौर में सहयोग करना, हर घर द्वारा उन्मूलन में योगदान देने के सबसे सरल तरीकों में से एक है।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन — लीशमैनियासिस फैक्ट शीट, तथा एनवीबीडीसीपी — राष्ट्रीय कालाज़ार उन्मूलन रोडमैप व परिचालन दिशा-निर्देश — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::
+
+::: {.callout-caution collapse="true" title="Note on this prototype"}
+This poster's own content is in Hindi; the English section above is a
+translated/adapted equivalent of the same spraying guidance, not a separate
+source. The poster's title and campaign slogan are romanized rather than
+shown in Devanagari script inside the English tab/subtitle, matching the
+project's PDF font pipeline convention. India reached WHO's kala-azar
+elimination incidence threshold in December 2023 but, as of the sources
+checked, had not yet completed the required 3-year consolidation phase for
+formal WHO validation (unlike Bangladesh, validated in October 2023) — this
+distinction is kept explicit rather than claiming India has been validated.
+No official short video was found for this specific poster, so none is
+linked here. The podcast audio is synthesized speech (macOS text-to-speech),
+not a studio recording.
+:::

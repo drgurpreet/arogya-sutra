@@ -1,0 +1,74 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "This poster says 'Let's talk about suicide prevention.' Isn't that a heavy topic?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "It is, but talking about it openly actually helps. Silence is what makes it worse."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "How big a problem is this, really?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "Huge. Worldwide, over seven hundred thousand people die by suicide every year."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Is it caused by one single thing?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "No. It's usually a mix of mental health, life stress, and lack of support, not one reason."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "What should I do if a friend seems hopeless?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "Ask them directly, and really listen. Asking never makes it worse."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Where can someone actually get help in India?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "Tele-MANAS. Just call 14416, anytime, free, in twenty languages."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "That's good to know. It feels less scary now."
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "That's the goal. Science and hope, together, save lives."
+  }
+]

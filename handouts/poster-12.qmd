@@ -1,0 +1,67 @@
+---
+title: "Poster 12 — Tobacco Use & NCDs"
+subtitle: "Increases Risk for Non-Communicable Diseases"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+Tobacco kills up to half of its long-term users and causes more than 7 million deaths every year worldwide (WHO), including about 1.6 million deaths among non-smokers exposed to secondhand smoke. No form of tobacco use is safe — cigarettes, beedi, and smokeless tobacco (chewing tobacco, snuff, gutkha) all carry risk. India carries one of the world's highest smokeless-tobacco burdens: GATS-2 (2016-17) found 21.4% of adults using smokeless tobacco (29.6% of men, 12.8% of women), in addition to cigarette and beedi smoking.
+
+**Epidemiological Triad / Web of Causation**
+Agent: nicotine and the thousands of chemicals in tobacco smoke and smokeless tobacco, several of which are carcinogens. Host: age at first use (often adolescence), nicotine dependence, genetic susceptibility, co-occurring mental-health conditions. Environment: easy retail availability of loose cigarettes, beedi, and gutkha, advertising and peer influence, and workplace/social norms around tobacco use. These interact — easy availability plus peer pressure in youth leads to early nicotine dependence that is harder to break later.
+
+**Risk Factors & Outcomes**
+Risk factors: early initiation, daily/heavy use, combined smoking and smokeless use, regular secondhand-smoke exposure at home or work. Outcomes: tobacco damages blood vessels, lungs, and the heart, and raises the risk of cancer, chronic lung disease, and heart attack. Smokeless tobacco specifically raises the risk of oral cancer and precancerous oral lesions — a major concern given its high use in India.
+
+**Primary Prevention**
+Avoid starting tobacco use in any form — cigarettes, beedi, snuff, or chewing tobacco/gutkha. India's National Tobacco Control Programme (NTCP, under the Ministry of Health & Family Welfare since 2007-08) runs awareness campaigns and enforces tobacco-control law (COTPA) across all states and union territories. Pictorial health warnings, smoke-free public places, and advertising/point-of-sale restrictions support prevention at a population level. Secondhand smoke at home puts the whole family at risk, not just the person who smokes.
+
+**Early Diagnosis & Treatment / Benefits of Quitting**
+The benefits of quitting begin almost immediately: heart rate returns to normal within about 20 minutes of the last cigarette. Within a year of quitting, the excess risk of heart disease drops to roughly half that of someone who still uses tobacco; with 10-15 years of abstinence, the excess risk of lung cancer also falls by about half (CDC). Quitting improves blood circulation, lowers blood pressure, restores taste and smell, increases oxygen in the blood, and reduces fatigue. Free help is available through India's National Tobacco Quitline — 1800-11-2356 (toll-free, counselling in English, Hindi, and 15+ regional languages).
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+तंबाकू अपने लंबे समय तक उपयोग करने वालों में से आधे की जान ले लेता है और दुनिया भर में हर साल सत्तर लाख से अधिक मौतों का कारण बनता है, जिनमें लगभग सोलह लाख मौतें ऐसे लोगों की होती हैं जो स्वयं तंबाकू नहीं लेते, बल्कि दूसरों के धुएं के संपर्क में आने से मरते हैं। तंबाकू का कोई भी रूप सुरक्षित नहीं है — सिगरेट, बीड़ी, और धूम्ररहित तंबाकू (खैनी, सुर्ती, गुटखा) सभी में जोखिम है। भारत में धूम्ररहित तंबाकू का उपयोग दुनिया में सबसे अधिक है: जीएटीएस-दो (2016-17) के अनुसार 21.4 प्रतिशत वयस्क धूम्ररहित तंबाकू का उपयोग करते हैं (29.6 प्रतिशत पुरुष, 12.8 प्रतिशत महिलाएं), सिगरेट व बीड़ी पीने के अलावा।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+एजेंट: निकोटीन और तंबाकू के धुएं व धूम्ररहित तंबाकू में मौजूद हज़ारों रसायन, जिनमें से कई कैंसरकारी हैं। होस्ट: पहली बार उपयोग की उम्र (अक्सर किशोरावस्था में), निकोटीन की लत, आनुवंशिक संवेदनशीलता, मानसिक स्वास्थ्य समस्याएं। वातावरण: खुली सिगरेट, बीड़ी व गुटखा की आसान उपलब्धता, विज्ञापन व साथियों का प्रभाव, कार्यस्थल व सामाजिक मान्यताएं। ये सभी मिलकर काम करते हैं — किशोरावस्था में आसान उपलब्धता और साथियों का दबाव जल्दी निकोटीन की लत बना देता है, जिसे बाद में छोड़ना कठिन होता है।
+
+**जोखिम कारक एवं परिणाम**
+जोखिम कारक: कम उम्र में शुरुआत, रोज़ाना या भारी उपयोग, धूम्र व धूम्ररहित तंबाकू दोनों का उपयोग, घर या कार्यस्थल पर नियमित सेकंडहैंड स्मोक। परिणाम: तंबाकू रक्त वाहिकाओं, फेफड़ों, और हृदय को नुकसान पहुंचाता है, और कैंसर, दीर्घकालिक फेफड़ों की बीमारी, तथा हृदयाघात का खतरा बढ़ाता है। धूम्ररहित तंबाकू विशेष रूप से मुख कैंसर व मुख की पूर्व-कैंसर अवस्थाओं का खतरा बढ़ाता है — भारत में इसके अधिक उपयोग के कारण यह बड़ी चिंता का विषय है।
+
+**प्राथमिक रोकथाम**
+किसी भी रूप में तंबाकू का सेवन शुरू न करें — सिगरेट, बीड़ी, खैनी, या गुटखा। भारत का राष्ट्रीय तंबाकू नियंत्रण कार्यक्रम (एनटीसीपी, स्वास्थ्य एवं परिवार कल्याण मंत्रालय के अंतर्गत 2007-08 से) सभी राज्यों व संघ शासित क्षेत्रों में जागरूकता अभियान चलाता है और तंबाकू नियंत्रण कानून (कोटपा) लागू करता है। पैकेट पर चित्रमय चेतावनी, तंबाकू-मुक्त सार्वजनिक स्थान, और विज्ञापन व बिक्री पर प्रतिबंध जनसंख्या स्तर पर रोकथाम में मदद करते हैं। घर में सेकंडहैंड स्मोक से पूरा परिवार जोखिम में आता है, केवल धूम्रपान करने वाला व्यक्ति नहीं।
+
+**समय रहते पहचान एवं उपचार / तंबाकू छोड़ने के लाभ**
+तंबाकू छोड़ने के लाभ तुरंत शुरू हो जाते हैं: अंतिम सिगरेट के लगभग 20 मिनट में हृदय गति सामान्य हो जाती है। छोड़ने के एक साल के भीतर, हृदय रोग का अतिरिक्त खतरा लगभग आधा हो जाता है, उस व्यक्ति की तुलना में जो अभी भी तंबाकू का उपयोग करता है; 10 से 15 साल तक तंबाकू न लेने पर, फेफड़ों के कैंसर का अतिरिक्त खतरा भी लगभग आधा हो जाता है। छोड़ने से रक्त संचार बेहतर होता है, रक्तचाप कम होता है, स्वाद व सुगंध की अनुभूति लौटती है, रक्त में ऑक्सीजन बढ़ती है, और थकान कम होती है। मुफ़्त सहायता उपलब्ध है: भारत की राष्ट्रीय तंबाकू क्विटलाइन — 1800-11-2356 (टोल-फ्री, अंग्रेज़ी, हिंदी, और 15 से अधिक क्षेत्रीय भाषाओं में परामर्श)।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Tobacco* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/tobacco>
+- CDC. *Benefits of Quitting Smoking.* <https://www.cdc.gov/tobacco/about/benefits-of-quitting.html>
+- Government of India, Ministry of Health & Family Welfare. *National Tobacco Control Programme.* <https://ntcp.mohfw.gov.in/about>
+- WHO India. *Tobacco kills: dial 1800-11-2356 to quit.* <https://www.who.int/india/news/detail/08-10-2021-tobacco-kills-dial-1800-11-2356-to-quit!>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice.*

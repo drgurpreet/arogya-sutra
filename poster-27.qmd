@@ -1,0 +1,179 @@
+---
+title: "Small Tricks, Freedom from Malaria and Dengue"
+subtitle: "छोटी-छोटी युक्ति, मलेरिया व डेंगू से मुक्ति — Mosquito Breeding-Site Elimination (NVBDCP)"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-droplet-half"></i>
+<span class="icon-caption">Source reduction</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-27.png){fig-alt="Poster: छोटी-छोटी युक्ति, मलेरिया व डेंगू से मुक्ति — tires, hand pump, and water pot breeding-site prevention — NVBDCP, MoHFW, Government of India, scans/museum.pdf, page 27 — Station Health Organization, SMC 2 Wing Air Force" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-27-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-27-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** This poster has pictures of tires and water pots. What's it about?
+
+**Expert:** It's about stopping mosquitoes before they even hatch, right where we live.
+
+**Student:** Why do old tires matter?
+
+**Expert:** Scattered tires collect rainwater, and that still water is a perfect mosquito nursery.
+
+**Student:** So what should people do with them instead?
+
+**Expert:** Stack them under cover so they can't hold water at all.
+
+**Student:** What about the hand pump in the poster?
+
+**Expert:** Water pooling around it breeds mosquitoes too, so a proper cement floor and drain stops it collecting.
+
+**Student:** And the water pots?
+
+**Expert:** Keep them tightly covered. An open pot of stored water is exactly where Aedes mosquitoes lay eggs.
+
+**Student:** So small habits at home really add up?
+
+**Expert:** Exactly what the poster says, small tricks, real freedom from malaria and dengue.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-27-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-27-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** इस पोस्टर में टायर और पानी के बर्तन दिखाए हैं। यह किस बारे में है?
+
+**विशेषज्ञ:** यह मच्छरों को जन्म लेने से पहले ही रोकने के बारे में है, अपने घर के आसपास।
+
+**छात्रा:** पुराने टायर क्यों मायने रखते हैं?
+
+**विशेषज्ञ:** बिखरे टायरों में बारिश का पानी जमा हो जाता है, और वह ठहरा पानी मच्छरों के पनपने की जगह बन जाता है।
+
+**छात्रा:** तो उन्हें कैसे रखना चाहिए?
+
+**विशेषज्ञ:** टायरों को ढककर इस तरह जमा करें कि उनमें पानी जमा न हो सके।
+
+**छात्रा:** पोस्टर में हैंड पंप की बात भी है?
+
+**विशेषज्ञ:** हैंड पंप के आसपास पानी जमा होने से भी मच्छर पनपते हैं, इसलिए वहां पक्का फर्श और नाली बनवानी चाहिए।
+
+**छात्रा:** और पानी के बर्तन?
+
+**विशेषज्ञ:** बर्तन को हमेशा ढककर रखें। खुला बर्तन डेंगू फैलाने वाले मच्छर को अंडे देने की जगह देता है।
+
+**छात्रा:** तो घर की छोटी-छोटी आदतें वाकई असर करती हैं?
+
+**विशेषज्ञ:** बिल्कुल, जैसा पोस्टर कहता है, छोटी-छोटी युक्ति, मलेरिया व डेंगू से मुक्ति।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-27.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- This NVBDCP (National Vector Borne Disease Control Programme, Ministry of Health & Family Welfare, GoI) poster is a "wrong vs. right" visual guide to eliminating mosquito breeding sites around the home.
+- Both **malaria** (*Anopheles* mosquitoes) and **dengue** (*Aedes* mosquitoes) require standing water for their aquatic larval stage — without it, the life cycle cannot continue.
+- NVBDCP guidance specifically flags household water-storage containers, scattered tires, and water pooling around hand pumps and other fittings as classic peri-domestic breeding habitats, in both urban and rural India.
+
+**Epidemiological Triad / Web of Causation**
+
+- **Agent:** the mosquito vector itself — *Anopheles* for malaria, *Aedes aegypti* for dengue — each needing a few days of standing water to complete its larval and pupal stages.
+- **Host:** anyone living near an unmanaged breeding site; risk rises with the number of such sites nearby, not with any individual trait.
+- **Environment:** monsoon rainfall, poor drainage, discarded containers (tires), unsealed water storage, and standing water around fittings like hand pumps all create and sustain breeding habitat.
+
+**Risk Factors & Outcomes**
+
+- Risk factors shown on the poster: scattered tires holding rainwater, water pooling around a hand pump, and an uncovered water-storage pot.
+- Left unaddressed, these sites can sustain mosquito populations through an entire transmission season, increasing household and neighbourhood risk of both malaria and dengue.
+- Outcomes of unmanaged breeding sites are the diseases themselves — malaria and dengue — whose own burden and severity are covered in this museum's other vector-borne-disease posters.
+
+**Primary Prevention**
+
+- **Source reduction** — removing or permanently altering breeding sites — is NVBDCP's first line of vector control, ahead of chemical methods, because it is cheap, long-lasting once done, and needs little ongoing maintenance.
+- *Tires:* don't leave them scattered — stack and store them under cover so they cannot hold water at all.
+- *Hand pumps:* build a proper cement platform and drain around the base so water cannot pool.
+- *Water-storage pots:* keep a tightly fitting lid on at all times — an open pot is exactly where *Aedes* mosquitoes lay eggs.
+- Source reduction works alongside, not instead of, other measures such as indoor residual spraying and insecticide-treated bed nets.
+
+**Early Diagnosis & Treatment**
+
+- This poster is about *prevention*, not treatment — diagnosis and clinical management of malaria and dengue are covered on this museum's dedicated disease posters.
+- India's National Strategic Plan for Malaria Elimination targets zero indigenous cases, with the government's stated goal of 2027; this poster's own campaign slogan, *"Hamne Thana Hai, Malaria Mitana Hai"* ("We have resolved to eliminate malaria"), comes from this NVBDCP elimination campaign.
+- For more information, or to report a suspected breeding site, contact your nearest health worker or health centre, as the poster itself recommends.
+
+**Sources:** [NVBDCP — Guidelines for Source Reduction](https://ncvbdc.mohfw.gov.in/Doc/Guidelines%20for%20source%20reduction.pdf) · [NVBDCP — National Strategic Plan for Malaria Elimination 2023-27](https://ncvbdc.mohfw.gov.in/Doc/National-Strategic-Plan-Malaria-2023-27.pdf) · [WHO — Promoting dengue vector surveillance and control](https://www.who.int/activities/promoting-dengue-vector-surveillance-and-control) · [WHO India — National Strategic Plan for Malaria Elimination (2017-22) launched](https://www.who.int/india/news/detail/11-07-2017-national-strategic-plan-for-malaria-elimination-(2017-22)-launched)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- यह एनवीबीडीसीपी (राष्ट्रीय कीट जनित रोग नियंत्रण कार्यक्रम, स्वास्थ्य एवं परिवार कल्याण मंत्रालय, भारत सरकार) का पोस्टर घर के आसपास मच्छर पनपने की जगहों को हटाने का एक "गलत बनाम सही" चित्र मार्गदर्शक है।
+- मलेरिया (एनोफ़िलीज़ मच्छर) और डेंगू (एडीज़ मच्छर) दोनों को अपने लार्वा चरण के लिए ठहरा पानी चाहिए — इसके बिना इनका जीवन-चक्र आगे नहीं बढ़ सकता।
+- एनवीबीडीसीपी के दिशा-निर्देश घरों में पानी के बर्तन, बिखरे टायर, तथा हैंड पंप व अन्य फिटिंग के आस-पास जमा पानी को शहरी व ग्रामीण भारत दोनों में मच्छर पनपने की आम जगहें बताते हैं।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- एजेंट: मच्छर वाहक स्वयं — मलेरिया के लिए एनोफ़िलीज़, डेंगू के लिए एडीज़ एजिप्टाई — दोनों को अपना लार्वा व प्यूपा चरण पूरा करने के लिए कुछ दिनों का ठहरा पानी चाहिए।
+- होस्ट: किसी भी बिना-प्रबंधित पनपने की जगह के पास रहने वाला कोई भी व्यक्ति; जोखिम आसपास ऐसी जगहों की संख्या के साथ बढ़ता है, न कि किसी व्यक्तिगत गुण से।
+- वातावरण: मानसून की बारिश, खराब जल निकासी, त्यागे गए बर्तन (टायर), बिना ढका जल भंडारण, तथा हैंड पंप जैसी फिटिंग के आस-पास जमा पानी, सभी मच्छर पनपने की जगह बनाते व बनाए रखते हैं।
+
+**जोखिम कारक एवं परिणाम**
+
+- पोस्टर में दिखाए जोखिम कारक: बारिश का पानी जमा करने वाले बिखरे टायर, हैंड पंप के आसपास जमा पानी, और बिना ढका पानी का बर्तन।
+- यदि इन्हें ठीक न किया जाए, तो ये जगहें पूरे मौसम भर मच्छरों की आबादी बनाए रख सकती हैं, जिससे घर व मोहल्ले में मलेरिया और डेंगू दोनों का खतरा बढ़ता है।
+- बिना-प्रबंधित पनपने की जगहों के परिणाम स्वयं मलेरिया व डेंगू रोग हैं, जिनका विस्तृत विवरण इस संग्रहालय के अन्य कीट-जनित-रोग पोस्टरों में है।
+
+**प्राथमिक रोकथाम**
+
+- स्रोत न्यूनीकरण — मच्छर पनपने की जगहों को हटाना या स्थायी रूप से बदलना — एनवीबीडीसीपी की वेक्टर नियंत्रण की पहली कड़ी है, रासायनिक तरीकों से पहले, क्योंकि यह सस्ता है, एक बार करने पर इसका असर लंबे समय तक रहता है, और इसमें बहुत कम रखरखाव चाहिए।
+- टायर: इन्हें बिखरा न छोड़ें — ढककर इस तरह जमा करें कि पानी बिल्कुल न ठहर सके।
+- हैंड पंप: आधार के आसपास पक्का फ़र्श व नाली बनाएं ताकि पानी जमा न हो।
+- पानी के बर्तन: हमेशा कसकर ढक्कन लगाकर रखें — खुला बर्तन ठीक वही जगह है जहां एडीज़ मच्छर अंडे देते हैं।
+- स्रोत न्यूनीकरण अन्य उपायों जैसे घर के भीतर कीटनाशक छिड़काव व कीटनाशक-युक्त मच्छरदानी के साथ मिलकर काम करता है, उनकी जगह नहीं लेता।
+
+**समय रहते पहचान एवं उपचार**
+
+- यह पोस्टर रोकथाम के बारे में है, उपचार के बारे में नहीं — मलेरिया व डेंगू की पहचान व चिकित्सकीय उपचार इस संग्रहालय के अन्य रोग-विशेष पोस्टरों में शामिल हैं।
+- भारत की राष्ट्रीय मलेरिया उन्मूलन रणनीतिक योजना का लक्ष्य शून्य स्वदेशी मलेरिया मामले हैं, सरकार द्वारा घोषित 2027 तक के लक्ष्य के साथ; इस पोस्टर का अपना नारा, हमने ठाना है, मलेरिया मिटाना है, इसी एनवीबीडीसीपी उन्मूलन अभियान से लिया गया है।
+- अधिक जानकारी के लिए, या मच्छर पनपने की किसी संभावित जगह की सूचना देने के लिए, जैसा पोस्टर स्वयं सुझाता है, अपने नज़दीकी स्वास्थ्यकर्मी या स्वास्थ्य केंद्र से संपर्क करें।
+
+**स्रोत:** एनवीबीडीसीपी — स्रोत न्यूनीकरण दिशा-निर्देश, राष्ट्रीय मलेरिया उन्मूलन रणनीतिक योजना 2023-27, तथा विश्व स्वास्थ्य संगठन — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::
+
+::: {.callout-caution collapse="true" title="Note on this prototype"}
+This poster's own content is in Hindi; the English section above is a
+translated/adapted equivalent of the same "wrong vs. right" tips, not a
+separate source. The campaign slogan is romanized rather than shown in
+Devanagari script inside the English tab, matching the project's PDF font
+pipeline convention. No official short video was found for this specific
+poster, so none is linked here. The podcast audio is synthesized speech
+(macOS text-to-speech), not a studio recording.
+:::

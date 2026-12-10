@@ -1,0 +1,169 @@
+---
+title: "Components of Physical Fitness"
+subtitle: "Health-related vs. skill-related fitness — a framing quote"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-speedometer2"></i>
+<span class="icon-caption">Fitness components</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-05.png){fig-alt="Poster: Components of Physical Fitness — health-related and skill-related components — scans/museum.pdf, page 5 — Station Health Organization, SMC 2 Wing Air Force" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-05-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-05-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** This poster has two lists. What's the difference?
+
+**Expert:** One side is health-related fitness, the other is skill-related.
+
+**Student:** What counts as health-related?
+
+**Expert:** Cardio capacity, strength, endurance, flexibility, and body composition.
+
+**Student:** And the skill-related side?
+
+**Expert:** Agility, speed, balance, coordination, power, and reaction time.
+
+**Student:** Why does the split matter?
+
+**Expert:** The health-related ones lower disease risk. The skill-related ones matter more for sports.
+
+**Student:** So which should I focus on?
+
+**Expert:** For health, start with the first five — 150 minutes of activity plus strength training each week.
+
+**Student:** What about balance and flexibility?
+
+**Expert:** Still useful. They help prevent falls, especially as we get older.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-05-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-05-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** इस पोस्टर में दो सूचियाँ हैं। फ़र्क क्या है?
+
+**विशेषज्ञ:** एक तरफ़ स्वास्थ्य-संबंधी फिटनेस है, दूसरी तरफ़ कौशल-संबंधी।
+
+**छात्रा:** स्वास्थ्य-संबंधी में क्या आता है?
+
+**विशेषज्ञ:** हृदय-श्वसन क्षमता, शक्ति, सहनशक्ति, लचीलापन, और शरीर संरचना।
+
+**छात्रा:** और कौशल-संबंधी तरफ़?
+
+**विशेषज्ञ:** चपलता, गति, संतुलन, समन्वय, शक्ति-वेग, और प्रतिक्रिया समय।
+
+**छात्रा:** यह फ़र्क क्यों मायने रखता है?
+
+**विशेषज्ञ:** स्वास्थ्य-संबंधी वाले बीमारी का खतरा घटाते हैं। कौशल-संबंधी वाले खेल में ज़्यादा काम आते हैं।
+
+**छात्रा:** तो मुझे किस पर ध्यान देना चाहिए?
+
+**विशेषज्ञ:** स्वास्थ्य के लिए, पहले पाँच से शुरू करो, हफ़्ते में 150 मिनट गतिविधि और शक्ति-प्रशिक्षण।
+
+**छात्रा:** संतुलन और लचीलेपन का क्या?
+
+**विशेषज्ञ:** वे भी ज़रूरी हैं, उम्र बढ़ने पर गिरने से बचाते हैं।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-05.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**What's On This Poster**
+
+- Two families of fitness components, side by side: *health-related* and *skill-related*.
+- This is a standard exercise-science classification (ACSM's *Guidelines for Exercise Testing and Prescription*), not a specific disease topic — so this entry is framing, not a 5-part write-up.
+
+**Health-Related Components** (these predict disease risk, not athletic ability)
+
+- **Cardiorespiratory capacity** — how well the heart, lungs, and blood vessels supply oxygen during sustained activity.
+- **Muscular strength** — the most force a muscle can produce in one effort.
+- **Muscular endurance** — how long a muscle can keep working without tiring.
+- **Flexibility** — the range of motion available at a joint.
+- **Body composition** — the proportion of fat versus lean mass (muscle, bone, organs).
+
+**Skill-Related Components**
+
+- *Agility, speed, balance, coordination, power, and reaction time* — these matter more for sports and task performance than for day-to-day disease prevention, though balance and agility also affect fall risk, especially in older adults.
+- *Power* sits between both worlds — it's the product of strength (health-related) and speed (skill-related).
+
+**Why The Distinction Matters**
+
+- Public-health programs focus on the five health-related components, because improving them lowers the risk of heart disease, diabetes, obesity, and early death.
+- Skill-related fitness matters more for a specific sport or job task than for broad disease prevention.
+
+**Where To Start**
+
+- CDC's physical activity guidance: at least 150 minutes/week of moderate (or 75 minutes vigorous) aerobic activity, plus muscle-strengthening activity on 2+ days/week — covers cardiorespiratory capacity, strength, and endurance together.
+- Stretching and balance work (yoga, tai chi) build flexibility and also strengthen the skill-related side, which is especially useful for older adults reducing fall risk.
+
+**Sources:** [CDC — Benefits of Physical Activity](https://www.cdc.gov/physical-activity-basics/benefits/index.html) · Health-related/skill-related fitness classification: ACSM's *Guidelines for Exercise Testing and Prescription* (standard exercise-science reference; widely reproduced in academic physical-activity textbooks)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**इस पोस्टर में क्या है**
+
+- फिटनेस के दो समूह, साथ-साथ दिखाए गए हैं: *स्वास्थ्य-संबंधी* और *कौशल-संबंधी*।
+- यह एक मानक व्यायाम-विज्ञान वर्गीकरण है (एसीएसएम की दिशा-निर्देश पुस्तिका), किसी विशेष बीमारी का विषय नहीं — इसलिए यह विवरण एक संक्षिप्त परिचय है, पूरा 5-भाग विवरण नहीं।
+
+**स्वास्थ्य-संबंधी घटक** (ये बीमारी के खतरे को दर्शाते हैं, खेल-क्षमता को नहीं)
+
+- **हृदय-श्वसन क्षमता** — निरंतर गतिविधि के दौरान हृदय, फेफड़े, और रक्त वाहिकाएं कितनी अच्छी तरह ऑक्सीजन पहुंचाती हैं।
+- **मांसपेशीय शक्ति** — एक प्रयास में मांसपेशी कितना बल लगा सकती है।
+- **मांसपेशीय सहनशक्ति** — मांसपेशी बिना थके कितनी देर काम कर सकती है।
+- **लचीलापन** — किसी जोड़ में गति की सीमा।
+- **शरीर संरचना** — शरीर में वसा और दुबले भाग (मांसपेशी, हड्डी, अंग) का अनुपात।
+
+**कौशल-संबंधी घटक**
+
+- *चपलता, गति, संतुलन, समन्वय, शक्ति-वेग, और प्रतिक्रिया समय* — ये खेल और कार्य-प्रदर्शन के लिए ज़्यादा मायने रखते हैं, रोज़मर्रा की बीमारी-रोकथाम के लिए उतना नहीं, हालांकि संतुलन और चपलता गिरने के खतरे को भी प्रभावित करते हैं, खासकर वृद्धों में।
+- *शक्ति-वेग* दोनों दुनिया के बीच है — यह शक्ति (स्वास्थ्य-संबंधी) और गति (कौशल-संबंधी) का गुणनफल है।
+
+**यह फ़र्क क्यों मायने रखता है**
+
+- लोक स्वास्थ्य कार्यक्रम पाँच स्वास्थ्य-संबंधी घटकों पर ध्यान देते हैं, क्योंकि इन्हें सुधारने से हृदय रोग, मधुमेह, मोटापा, और असमय मृत्यु का खतरा घटता है।
+- कौशल-संबंधी फिटनेस किसी विशेष खेल या कार्य के लिए अधिक मायने रखती है, व्यापक बीमारी-रोकथाम के लिए उतना नहीं।
+
+**कहाँ से शुरू करें**
+
+- सीडीसी का दिशा-निर्देश: हफ़्ते में कम से कम 150 मिनट मध्यम (या 75 मिनट तीव्र) एरोबिक गतिविधि, साथ ही सप्ताह में 2 या अधिक दिन मांसपेशी-मज़बूती वाली गतिविधि — यह हृदय-श्वसन क्षमता, शक्ति, और सहनशक्ति तीनों को साथ बढ़ाता है।
+- स्ट्रेचिंग और संतुलन अभ्यास (योग, ताई ची) लचीलापन बढ़ाते हैं और कौशल-संबंधी पक्ष को भी मज़बूत करते हैं, जो वृद्धों में गिरने का खतरा घटाने के लिए विशेष रूप से उपयोगी है।
+
+**स्रोत:** अमेरिकी रोग नियंत्रण केंद्र (सीडीसी), तथा एसीएसएम दिशा-निर्देश पुस्तिका — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::
+
+::: {.callout-caution collapse="true" title="Note on this prototype"}
+This poster is a framing/classification quote rather than a disease topic,
+so it uses a shorter, adapted write-up. No official CDC or WHO video
+specifically on this fitness-components taxonomy was found, so none is
+linked here. The podcast audio is synthesized speech (macOS text-to-speech),
+not a studio recording.
+:::

@@ -1,0 +1,64 @@
+---
+title: "Poster 30 — Dengue and Severe Dengue"
+subtitle: "WHO global infographic"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+Dengue is a mosquito-borne viral infection found in tropical and sub-tropical regions worldwide, mostly in urban and semi-urban areas (WHO). One WHO-cited modelling estimate puts global infections at 390 million a year, of which about 96 million show symptoms; WHO's own key facts cite a broader range of 100-400 million infections a year. About half of the world's population is now at risk, and dengue is endemic in more than 100 countries; in just the first seven months of 2025, WHO received reports of over 4 million cases and over 3,000 deaths from 97 countries. Reported global case counts have risen sharply in recent years, from about 505,000 in 2000 to 14.6 million in 2024, with over 12,000 dengue-related deaths that year. Note: glare on the museum photo makes a few of the poster's own numbers hard to read with confidence, so this handout uses WHO's current published figures instead.
+
+**Epidemiological Triad / Web of Causation**
+Agent: the dengue virus (DENV). Vector: primarily the female Aedes aegypti mosquito (other Aedes species play a secondary role); these mosquitoes bite during the day, and breed in artificial containers that hold water in and around homes. Host: anyone can be infected; people infected a second time are at greater risk of severe dengue. Environment: urban crowding, inadequate water storage and waste management, and international travel/trade all help the virus and its mosquito vector spread.
+
+**Risk Factors & Outcomes**
+Risk factors: living in or travelling to a dengue-endemic urban area; uncovered household water-storage containers nearby; a prior dengue infection. Most infections are mild or symptom-free and resolve in 1-2 weeks. Severe dengue can follow: severe abdominal pain, persistent vomiting, rapid breathing, bleeding gums or nose, blood in vomit or stool, fatigue, restlessness, pale/cold skin - this needs urgent hospital care and can be fatal without it.
+
+**Primary Prevention**
+Eliminate mosquito breeding sites: cover, empty, and clean domestic water-storage containers weekly; dispose of solid waste properly; remove other artificial containers that can hold water. Personal protection: clothing that covers as much of the body as possible, mosquito repellents (DEET, Picaridin, or IR3535), window screens, and treated mosquito nets if sleeping during the day. A dengue vaccine (QDenga) is licensed in some countries, but WHO currently recommends it only for ages 6-16 in high-transmission settings.
+
+**Early Diagnosis & Treatment**
+Symptoms usually begin 4-10 days after infection: high fever, severe headache, pain behind the eyes, muscle and joint pain, nausea, vomiting, rash. Severe-dengue warning signs often appear after the fever has gone - this is exactly when people may mistakenly think they're recovering. There is no specific antiviral treatment; manage pain/fever with paracetamol only (avoid ibuprofen and aspirin, which raise bleeding risk); severe dengue requires hospitalization. Early detection and prompt medical care greatly lower fatality from severe dengue.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+डेंगू मच्छरों से फैलने वाला एक वायरल संक्रमण है, जो दुनिया भर के उष्णकटिबंधीय और उपोष्णकटिबंधीय क्षेत्रों में, ज़्यादातर शहरी व अर्ध-शहरी इलाकों में पाया जाता है। विश्व स्वास्थ्य संगठन के एक मॉडल अनुमान के अनुसार हर साल 39 करोड़ संक्रमण होते हैं, जिनमें से लगभग 9.6 करोड़ में लक्षण दिखते हैं; संगठन के अपने मुख्य तथ्य 10 से 40 करोड़ संक्रमण प्रति वर्ष का व्यापक दायरा बताते हैं। दुनिया की लगभग आधी आबादी अब खतरे में है, और डेंगू 100 से अधिक देशों में स्थानिक है; अकेले 2025 के पहले सात महीनों में ही 97 देशों से 40 लाख से अधिक मामलों और 3,000 से अधिक मौतों की जानकारी मिली। हाल के वर्षों में वैश्विक मामलों की संख्या तेज़ी से बढ़ी है - वर्ष 2000 में लगभग 5 लाख से बढ़कर 2024 में 1.46 करोड़, जिस वर्ष डेंगू से जुड़ी 12,000 से अधिक मौतें दर्ज हुईं। संग्रहालय की तस्वीर में चमक के कारण पोस्टर के कुछ अपने आंकड़े स्पष्ट रूप से पढ़ना मुश्किल है, इसलिए यह पत्रक विश्व स्वास्थ्य संगठन के वर्तमान आधिकारिक आंकड़ों का उपयोग करता है।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+एजेंट: डेंगू वायरस। वाहक: मुख्य रूप से मादा एडीज़ एजिप्टाई मच्छर; ये मच्छर दिन में काटते हैं, और घरों के आस-पास पानी जमा रखने वाले कृत्रिम पात्रों में पनपते हैं। होस्ट: कोई भी संक्रमित हो सकता है; दूसरी बार संक्रमित होने वालों में गंभीर डेंगू का खतरा अधिक होता है। वातावरण: शहरी भीड़भाड़, अपर्याप्त जल भंडारण व कचरा प्रबंधन, तथा अंतरराष्ट्रीय यात्रा।
+
+**जोखिम कारक एवं परिणाम**
+जोखिम कारक: डेंगू-प्रभावित शहरी क्षेत्र में रहना या वहां यात्रा करना; आस-पास खुले जल-भंडारण पात्र; पहले डेंगू हो चुका होना। अधिकतर संक्रमण हल्के होते हैं या बिना लक्षण के 1-2 सप्ताह में ठीक हो जाते हैं। गंभीर डेंगू में: पेट में तेज़ दर्द, लगातार उल्टी, तेज़ सांस, मसूड़ों या नाक से खून, उल्टी या मल में खून, थकान, बेचैनी, त्वचा का पीला व ठंडा पड़ना - इसके लिए तुरंत अस्पताल में इलाज ज़रूरी है।
+
+**प्राथमिक रोकथाम**
+मच्छरों के प्रजनन स्थल खत्म करें: घरेलू जल-भंडारण पात्रों को हर हफ्ते ढककर, खाली करके और साफ करके रखें; ठोस कचरे का सही निपटान करें। व्यक्तिगत सुरक्षा: शरीर को अधिकतम ढकने वाले कपड़े, मच्छर भगाने वाली क्रीम, खिड़कियों पर जाली, और दिन में सोते समय उपचारित मच्छरदानी। एक डेंगू टीका क्यूडेंगा कुछ देशों में उपलब्ध है, पर फिलहाल इसे केवल उच्च-संक्रमण क्षेत्रों में 6-16 वर्ष के बच्चों के लिए अनुशंसित किया जाता है।
+
+**समय रहते पहचान एवं उपचार**
+लक्षण आमतौर पर संक्रमण के 4-10 दिन बाद शुरू होते हैं: तेज़ बुखार, तेज़ सिरदर्द, आंखों के पीछे दर्द, मांसपेशियों व जोड़ों में दर्द, जी मिचलाना, उल्टी, चकत्ते। गंभीर डेंगू के चेतावनी संकेत अक्सर बुखार उतरने के बाद दिखते हैं। इसका कोई विशेष इलाज नहीं है; दर्द व बुखार के लिए केवल पैरासिटामोल का उपयोग करें; गंभीर डेंगू के लिए अस्पताल में भर्ती ज़रूरी है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Dengue and severe dengue* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice.*

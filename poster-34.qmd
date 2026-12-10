@@ -1,0 +1,187 @@
+---
+title: "Nipah Virus Disease"
+subtitle: "A Zoonotic Disease — Transmission & Symptoms"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-virus2"></i>
+<span class="icon-caption">Zoonotic virus</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-34.png){fig-alt="Poster: Nipah Virus Disease — how transmission occurs and symptoms in humans — scans/museum.pdf, page 34 — Ministry of Health & Family Welfare, Government of India" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-34-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-34-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** What exactly is Nipah virus disease?
+
+**Expert:** It's a virus that normally lives in fruit bats but can spill over and infect humans.
+
+**Student:** How does someone actually catch it?
+
+**Expert:** Mainly by contact with infected bats or pigs, or drinking raw date palm sap they've contaminated.
+
+**Student:** Can it spread from person to person too?
+
+**Expert:** Yes, through close contact with an infected person's body fluids.
+
+**Student:** What does it feel like at first?
+
+**Expert:** Fever, headache, and muscle pain, very easy to mistake for an ordinary flu.
+
+**Student:** And if it gets worse?
+
+**Expert:** It can progress to brain swelling, confusion, and in many cases, death.
+
+**Student:** Is there a cure?
+
+**Expert:** Not yet. No approved antiviral or vaccine exists, so prevention matters most.
+
+**Student:** So what should people actually do?
+
+**Expert:** Avoid raw palm sap, don't touch sick animals, and seek care right away for unexplained fever with confusion.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-34-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-34-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** निपाह वायरस रोग आख़िर है क्या?
+
+**विशेषज्ञ:** यह एक वायरस है जो आमतौर पर फल चमगादड़ों में रहता है, पर कभी-कभी मनुष्यों में फैल जाता है।
+
+**छात्रा:** किसी को यह असल में कैसे लगता है?
+
+**विशेषज्ञ:** मुख्यतः संक्रमित चमगादड़ों या सूअरों के सम्पर्क से, या उनसे दूषित कच्चा खजूर रस पीने से।
+
+**छात्रा:** क्या यह व्यक्ति से व्यक्ति में भी फैलता है?
+
+**विशेषज्ञ:** हाँ, संक्रमित व्यक्ति के शारीरिक तरल पदार्थों से निकट सम्पर्क से।
+
+**छात्रा:** शुरुआत में कैसा महसूस होता है?
+
+**विशेषज्ञ:** बुखार, सिरदर्द और मांसपेशियों में दर्द, आम फ्लू जैसा लगना बहुत आसान है।
+
+**छात्रा:** और अगर यह बढ़ जाए तो?
+
+**विशेषज्ञ:** यह मस्तिष्कशोथ, भ्रम की स्थिति, और कई मामलों में मृत्यु तक पहुंच सकता है।
+
+**छात्रा:** क्या इसका कोई इलाज है?
+
+**विशेषज्ञ:** अभी तक नहीं। कोई अनुमोदित एंटीवायरल या टीका नहीं है, इसलिए रोकथाम ही सबसे ज़रूरी है।
+
+**छात्रा:** तो लोगों को असल में क्या करना चाहिए?
+
+**विशेषज्ञ:** कच्चा खजूर रस न पियें, बीमार पशुओं को न छुएं, और अस्पष्ट बुखार व भ्रम होने पर तुरंत डॉक्टर के पास जाएं।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-34.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- Nipah virus disease (NiVD) is an emerging zoonotic infection that has caused recurring, high-fatality outbreaks in South and Southeast Asia, including repeated outbreaks in Kerala, India, since 2018.
+- WHO treats Nipah virus as a priority pathogen for pandemic-preparedness research, because of its high case-fatality rate and its potential for person-to-person spread.
+- **Case fatality rate: 40–75%** in laboratory-confirmed cases (WHO and India's NCDC), varying by outbreak and local treatment capacity.
+- Kerala has reported several outbreaks — 2018 (Kozhikode–Malappuram, very high fatality), 2019 (Ernakulam, patient survived), and further cases in 2021 and 2023 (Kozhikode) — each confirmed by India's National Institute of Virology (NIV), Pune.
+
+**Epidemiological Triad / Web of Causation**
+
+- **Agent:** Nipah virus, genus *Henipavirus*.
+- **Host (natural reservoir):** fruit bats of the *Pteropodidae* family ("flying foxes") — the virus does not appear to cause disease in the bats themselves.
+- **Intermediate/amplifying host:** pigs can also become infected and transmit the virus to humans, as in the original 1998–99 Malaysia outbreak.
+- **Environment:** areas where bat habitats overlap with human activity — orchards, date-palm-sap collection sites, and wells near bat roosts.
+- **Transmission routes** (WHO/NCDC): direct contact with infected bats or pigs; consuming food contaminated with bat saliva/urine, especially *raw date palm sap or toddy*, or fruit partly eaten by bats; close contact with an infected person's body fluids (human-to-human spread).
+
+**Risk Factors & Outcomes**
+
+- Higher risk: people near fruit-bat roosts, raw date-palm-sap/toddy collectors and drinkers, orchard/shrub workers, and family members or healthcare workers caring for a patient without protection.
+- Early symptoms are *nonspecific* — fever, headache, muscle pain, vomiting, sore throat — which can delay diagnosis.
+- Severe disease can progress to altered consciousness, respiratory distress, and acute *encephalitis* (brain swelling).
+- No approved antiviral treatment or vaccine exists; care is supportive only. Roughly **1 in 5** people who recover have been reported to have long-term neurological after-effects.
+
+**Primary Prevention**
+
+- Avoid direct, unprotected contact with bats, pigs, or other potentially infected animals.
+- Avoid drinking raw/unboiled date palm sap or toddy, and avoid fruit showing bat-bite marks or that has fallen to the ground.
+- In areas where Nipah is known to occur, boil freshly collected date-palm sap, and wash/peel fruit before eating.
+- Use standard infection-control precautions (PPE, hand hygiene) when caring for a suspected or confirmed patient, since human-to-human spread happens through close contact.
+- India's National Centre for Disease Control (NCDC) coordinates outbreak surveillance under the Integrated Disease Surveillance Programme (IDSP); confirmed cases are tested at NIV Pune.
+
+**Early Diagnosis & Treatment**
+
+- Suspect Nipah in anyone with fever and altered consciousness/encephalitis who has a plausible bat/pig exposure or contact with a confirmed case, especially in a known-affected area.
+- *Diagnosis*: laboratory confirmation (RT-PCR, serology) at designated reference labs such as NIV Pune.
+- *Treatment*: no WHO-approved antiviral or vaccine currently exists; management is supportive care (encephalitis management, respiratory support) in hospital.
+- Suspected and confirmed cases should be notified promptly to public-health/surveillance authorities so contacts can be traced and protected.
+
+**Sources:** [WHO — Nipah virus (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/nipah-virus) · [NCDC, MoHFW, GoI — CD Alert: Nipah Virus Disease](https://ncdc.mohfw.gov.in/uploads/glimpse_pdfs/1770282425_CD-Alert-NIPAH-Virus.pdf) · [NCDC, MoHFW, GoI — Nipah Virus Disease: Information for General Public](https://www.ncdc.mohfw.gov.in/uploads/pdf/NIPAH-Virus-Disease-Information-for-General-Public.pdf)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- निपाह वायरस रोग एक उभरती हुई पशुजन्य (जूनोटिक) बीमारी है जिसने दक्षिण और दक्षिण-पूर्व एशिया में बार-बार, उच्च-मृत्यु-दर वाले प्रकोप किए हैं — भारत के केरल राज्य में 2018 से कई बार।
+- विश्व स्वास्थ्य संगठन निपाह वायरस को महामारी-तैयारी अनुसंधान के लिए प्राथमिकता वाला रोगाणु मानता है, इसकी उच्च मृत्यु-दर और व्यक्ति-से-व्यक्ति फैलने की क्षमता के कारण।
+- **प्रयोगशाला-पुष्ट मामलों में मृत्यु-दर 40 से 75 प्रतिशत है** (विश्व स्वास्थ्य संगठन व भारत के एनसीडीसी दोनों के अनुसार) — प्रकोप व स्थानीय उपचार क्षमता के अनुसार अलग-अलग।
+- केरल में कई प्रकोप दर्ज हुए हैं: 2018 (कोझिकोड-मलप्पुरम, बहुत उच्च मृत्यु-दर), 2019 (एर्णाकुलम, रोगी स्वस्थ हुआ), और 2021 व 2023 में कोझिकोड में और मामले — हर बार भारत के राष्ट्रीय विषाणु विज्ञान संस्थान (एनआईवी), पुणे द्वारा पुष्टि की गई।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- **एजेंट:** निपाह वायरस (हेनिपावायरस वंश)।
+- **होस्ट (प्राकृतिक स्रोत):** टेरोपोडिडाए परिवार के फल चमगादड़ ("फ्लाइंग फॉक्स") — वायरस स्वयं चमगादड़ों में बीमारी पैदा नहीं करता दिखता।
+- **मध्यवर्ती/संवर्धक होस्ट:** सूअर भी संक्रमित होकर मनुष्यों में संचरण कर सकते हैं, जैसा 1998-99 के मलेशिया प्रकोप में हुआ।
+- **वातावरण:** वे क्षेत्र जहाँ चमगादड़ों के आवास मानव गतिविधि से मिलते हैं — बाग, खजूर-रस संग्रहण स्थल, और चमगादड़ों के बसेरों के पास स्थित कुएं।
+- **संचरण के तरीके** (विश्व स्वास्थ्य संगठन/एनसीडीसी): संक्रमित चमगादड़ों या सूअरों से सीधा सम्पर्क; चमगादड़ की लार/मूत्र से दूषित भोजन का सेवन, विशेषकर *कच्चा खजूर रस या ताड़ी*, या चमगादड़ द्वारा आंशिक रूप से खाया गया फल; संक्रमित व्यक्ति के शारीरिक तरल पदार्थों से निकट सम्पर्क (व्यक्ति-से-व्यक्ति संचरण)।
+
+**जोखिम कारक एवं परिणाम**
+
+- अधिक जोखिम में: फल चमगादड़ों के बसेरे वाले क्षेत्रों के निवासी, कच्चा खजूर रस/ताड़ी एकत्र करने व पीने वाले, बाग/झाड़ी क्षेत्र में काम करने वाले, तथा बिना सुरक्षा के संक्रमित रोगी की देखभाल करने वाले परिवारजन/स्वास्थ्यकर्मी।
+- शुरुआती लक्षण *गैर-विशिष्ट* होते हैं — बुखार, सिरदर्द, मांसपेशियों में दर्द, उल्टी, गले में खराश — जिससे निदान में देरी हो सकती है।
+- गंभीर बीमारी में चेतना में बदलाव, सांस लेने में तकलीफ, और तीव्र *मस्तिष्कशोथ* (एन्सेफलाइटिस) तक पहुंच सकती है।
+- कोई अनुमोदित एंटीवायरल उपचार या टीका उपलब्ध नहीं है — देखभाल केवल सहायक होती है; ठीक होने वाले लगभग **हर 5 में से 1** व्यक्ति में दीर्घकालिक तंत्रिका-संबंधी समस्याएं दर्ज हुई हैं।
+
+**प्राथमिक रोकथाम**
+
+- चमगादड़ों, सूअरों, या किसी भी संभावित संक्रमित पशु से सीधा, असुरक्षित सम्पर्क न करें।
+- कच्चा/बिना उबाला खजूर का रस या ताड़ी न पियें, और ऐसा फल न खाएं जिस पर चमगादड़ के काटने के निशान हों या जो ज़मीन पर गिरा हो।
+- जिन क्षेत्रों में निपाह वायरस के मामले आते हैं वहाँ ताज़ा एकत्रित खजूर रस को उबालें, और फल खाने से पहले धोकर छीलें।
+- संक्रमित या संदिग्ध रोगी की देखभाल करते समय मानक संक्रमण-नियंत्रण सावधानियां अपनाएं (पीपीई, हाथों की स्वच्छता), क्योंकि व्यक्ति-से-व्यक्ति संचरण निकट सम्पर्क से होता है।
+- भारत का राष्ट्रीय रोग नियंत्रण केंद्र (एनसीडीसी) एकीकृत रोग निगरानी कार्यक्रम (आईडीएसपी) के अंतर्गत प्रकोप निगरानी व प्रतिक्रिया का समन्वय करता है; पुष्ट मामलों की जांच राष्ट्रीय विषाणु विज्ञान संस्थान, पुणे में होती है।
+
+**समय रहते पहचान एवं उपचार**
+
+- ऐसे किसी भी व्यक्ति में निपाह का संदेह करें जिसे बुखार व चेतना में बदलाव/मस्तिष्कशोथ हो और जिसका चमगादड़/सूअर से सम्पर्क या किसी पुष्ट मामले से सम्पर्क रहा हो, विशेषकर किसी ज्ञात-प्रभावित क्षेत्र में।
+- *निदान*: निर्दिष्ट संदर्भ प्रयोगशालाओं जैसे एनआईवी पुणे में प्रयोगशाला पुष्टि (आरटी-पीसीआर, सीरोलॉजी)।
+- *उपचार*: वर्तमान में कोई विश्व स्वास्थ्य संगठन-अनुमोदित एंटीवायरल या टीका उपलब्ध नहीं है; उपचार अस्पताल में सहायक देखभाल (मस्तिष्कशोथ प्रबंधन, श्वसन सहायता आदि) तक सीमित है।
+- संदिग्ध व पुष्ट मामलों की तुरंत सार्वजनिक-स्वास्थ्य/निगरानी अधिकारियों को सूचना दी जानी चाहिए ताकि संपर्कों का पता लगाकर उनकी सुरक्षा की जा सके।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन, भारत का राष्ट्रीय रोग नियंत्रण केंद्र (एनसीडीसी) — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

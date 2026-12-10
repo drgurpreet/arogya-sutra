@@ -1,0 +1,74 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 195,
+    "text": "This poster has a quote from an actress. Why is a celebrity on a health poster?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 180,
+    "text": "It's from a real CDC campaign called Inside Knowledge. She's sharing her own cervical cancer screening story."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 195,
+    "text": "What does Inside Knowledge actually cover?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 180,
+    "text": "Five cancers: cervical, ovarian, uterine, vaginal, vulvar. Only cervical has a routine screening test."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 195,
+    "text": "So what about the other four?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 180,
+    "text": "For those, you watch for symptoms yourself, like bleeding or pain, and see a doctor if they last two weeks or more."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 195,
+    "text": "What causes cervical cancer specifically?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 180,
+    "text": "Almost always a long-term infection with certain strains of HPV."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 195,
+    "text": "Can that be prevented?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 180,
+    "text": "Yes, HPV vaccination, and regular Pap or HPV testing afterward. India even has its own HPV vaccine now, Cervavac."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 195,
+    "text": "What's the one thing to remember from this poster?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 180,
+    "text": "Don't wait for symptoms to get screened, and don't ignore them either, for the cancers that have no screening test."
+  }
+]

@@ -1,0 +1,62 @@
+---
+title: "Poster 23 — Myths and Facts on Menstruation"
+subtitle: "Busting Period Stigma"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**The Myths — and the Facts**
+Myth: girls should not enter kitchens or cook during their periods. Fact: menstruation is a natural biological process; it does not make a girl impure or unclean. Myth: girls should skip school or sports during their period. Fact: with pads and support, girls can stay active, attend school, and participate fully. Myth: only women should know about menstruation, not boys. Fact: menstruation affects everyone around a menstruating person; boys and men understanding it too helps reduce stigma. Myth: menstruating girls and women should sleep separately or on the floor. Fact: this is a discriminatory practice with no medical basis.
+
+**Why This Matters**
+WHO estimates about 2.1 billion women and girls worldwide menstruate at some point in their lives, roughly half the world's population. Menstrual stigma can limit health and well-being, years of education completed, wages and income, and a sense of social belonging (WHO). Globally only around 2 in 5 schools (39%) currently provide menstrual health education, so many girls reach their first period without accurate information (WHO, 2024). Many health and care workers also lack enough training in menstrual health, which can delay diagnosis of real health conditions (WHO). An estimated 500 million people who menstruate worldwide lack access to menstrual materials and adequate water, sanitation, and hygiene facilities (WHO, data 2000-2019).
+
+**What India Is Doing**
+MoHFW's Scheme for Promotion of Menstrual Hygiene, run through the National Health Mission, targets adolescent girls aged 10-19 with a rural focus. Its three objectives: raise awareness, increase access to quality sanitary napkins, and ensure environment-friendly disposal. ASHAs distribute a subsidised pack of sanitary napkins and hold monthly group meetings for adolescent girls, often at Anganwadi centres.
+
+**The Takeaway**
+None of the four myths above have a medical basis: menstruation is a normal, healthy process, not a condition that makes someone impure or justifies exclusion. Talking openly about periods, including with boys and men, is itself part of reducing the stigma WHO describes.
+
+Note: no specific figure on school dropout caused directly by period stigma was found in an approved source, so that claim is not made here; only WHO's own, more general statement that stigma can limit education and opportunity is used.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**मिथक और तथ्य**
+मिथक माहवारी के दौरान लड़कियों को रसोई में नहीं जाना चाहिए या खाना नहीं बनाना चाहिए। तथ्य माहवारी एक स्वाभाविक जैविक प्रक्रिया है, इससे कोई लड़की अशुद्ध नहीं होती। मिथक माहवारी के दौरान लड़कियों को स्कूल या खेल छोड़ देना चाहिए। तथ्य पैड और सहयोग मिलने पर लड़कियां सक्रिय रह सकती हैं और स्कूल जा सकती हैं। मिथक माहवारी के बारे में केवल महिलाओं को पता होना चाहिए, लड़कों को नहीं। तथ्य माहवारी हर उस व्यक्ति को प्रभावित करती है जो आस-पास है, इसे समझना कलंक घटाता है। मिथक माहवारी के दौरान महिलाओं को अलग सोना चाहिए। तथ्य यह भेदभावपूर्ण प्रथा है जिसका कोई चिकित्सीय आधार नहीं है।
+
+**यह क्यों मायने रखता है**
+विश्व स्वास्थ्य संगठन के अनुसार दुनिया भर में लगभग 2.1 अरब महिलाएं व किशोरियां अपने जीवन में कभी न कभी माहवारी से गुज़रती हैं, यानी विश्व की लगभग आधी जनसंख्या। माहवारी से जुड़ा कलंक स्वास्थ्य, शिक्षा के वर्षों, आय, और सामाजिक जुड़ाव की भावना को सीमित कर सकता है। दुनिया भर में केवल लगभग 5 में से 2 स्कूल ही माहवारी स्वास्थ्य शिक्षा देते हैं, जिससे कई लड़कियां पहली माहवारी से पहले सही जानकारी नहीं पातीं। कई स्वास्थ्यकर्मियों को भी माहवारी स्वास्थ्य में पर्याप्त प्रशिक्षण नहीं मिलता, जिससे निदान में देरी हो सकती है। दुनिया भर में अनुमानतः 50 करोड़ लोगों के पास माहवारी सामग्री और उचित स्वच्छता सुविधाओं की कमी है।
+
+**भारत में क्या किया जा रहा है**
+स्वास्थ्य एवं परिवार कल्याण मंत्रालय की माहवारी स्वच्छता संवर्धन योजना राष्ट्रीय स्वास्थ्य मिशन के तहत चलती है और मुख्यतः ग्रामीण क्षेत्रों की 10 से 19 वर्ष की किशोरियों को लक्षित करती है। इसके तीन उद्देश्य हैं जागरूकता बढ़ाना, सैनिटरी नैपकिन तक पहुंच बढ़ाना, और पर्यावरण-अनुकूल निपटान सुनिश्चित करना। आशा कार्यकर्ता सब्सिडी दर पर सैनिटरी नैपकिन उपलब्ध कराती हैं और आंगनवाड़ी केंद्रों पर किशोरियों के लिए मासिक बैठकें आयोजित करती हैं।
+
+**सार रूप में**
+ऊपर बताए गए चारों मिथकों का कोई चिकित्सीय आधार नहीं है, माहवारी एक सामान्य, स्वस्थ प्रक्रिया है। माहवारी के बारे में खुलकर बात करना, लड़कों व पुरुषों सहित, कलंक घटाने के उपायों का हिस्सा है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Menstrual health* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/menstrual-health>
+- PIB, GoI. *Scheme for Promotion of Menstrual Hygiene.* <https://www.pib.gov.in/PressReleasePage.aspx?PRID=1846147>
+- National Health Mission, GoI. *Menstrual Hygiene Scheme.* <https://nhm.gov.in/index1.php?lang=1&level=3&sublinkid=1021&lid=391>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice.*

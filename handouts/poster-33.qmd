@@ -1,0 +1,93 @@
+---
+title: "Poster 33 — TB Harega, Desh Jeetega!"
+subtitle: "Tuberculosis — Nutrition Support & Recovery"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+
+- TB (tuberculosis) is a major public health problem in India, which has the highest TB burden of any country — roughly one in four TB cases worldwide (WHO *Global Tuberculosis Report 2025*, 2024 data).
+- India's TB incidence fell to about **187 cases per 100,000 people** in 2024, down from 195 in 2023 — real progress, but still far above the government's own target of 77 per 100,000 by 2025.
+- TB deaths in India fell from **28 to 21 per 100,000** between 2015 and 2024 — a meaningful improvement, though short of the National Strategic Plan's more ambitious 2025 milestones.
+- India renamed its TB programme the National TB Elimination Programme (NTEP) in 2020, aiming to eliminate TB five years ahead of the global 2030 target; independent assessments suggest the 2025 goal was not fully met, even as official statements describe the country as "on track."
+
+**Epidemiological Triad / Web of Causation**
+
+- Agent: *Mycobacterium tuberculosis*, an airborne bacterium spread when an infectious person coughs, speaks, or sneezes.
+- Host: anyone can be infected, but risk rises with malnutrition, HIV, diabetes, tobacco and alcohol use, and a weakened immune system.
+- Environment: overcrowded housing or workplaces and poor ventilation increase the chance of transmission.
+- TB and malnutrition reinforce each other — malnutrition weakens immunity and raises TB risk, while active TB itself causes weight loss, exactly the link this poster's "eat healthy, recover quickly" message addresses.
+
+**Risk Factors & Outcomes**
+
+- Risk factors: close contact with an infectious TB patient, malnutrition, HIV, diabetes, tobacco or alcohol use, overcrowded living conditions, and interrupted treatment.
+- Incomplete or interrupted treatment is the main driver of drug-resistant TB, which is harder and costlier to treat.
+- Untreated active TB can severely damage the lungs, spread to other organs, and is often fatal — but with proper treatment, TB is curable in the vast majority of cases.
+
+**Primary Prevention**
+
+- BCG vaccination at birth, part of India's Universal Immunization Programme.
+- Early detection and prompt, complete treatment of active cases — treatment itself is one of the most effective ways to stop further spread.
+- Better ventilation, reduced overcrowding, and improved nutrition reduce both transmission and the risk of latent infection progressing to active disease.
+- NTEP's active case-finding drives, including door-to-door screening and AI-assisted chest X-ray screening, aim to find cases earlier.
+
+**Early Diagnosis & Treatment**
+
+- Diagnosis: sputum microscopy, rapid molecular tests (such as CBNAAT/Truenat), and chest X-ray.
+- Treatment: a supervised multi-drug regimen over several months, free of cost through NTEP via the Ni-kshay portal.
+- Nutritional support: the **Ni-kshay Poshan Yojana** gives registered TB patients direct monthly cash support for the duration of treatment — increased from ₹500 to **₹1,000 per month in October 2024** (this poster shows the earlier ₹500 figure, now out of date).
+- Finishing the full course matters: stopping early risks relapse and drug resistance; community volunteers ("Ni-kshay Mitras") also provide food baskets to patients and their household contacts.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+
+विश्व स्वास्थ्य संगठन की वैश्विक क्षय रोग रिपोर्ट 2025 (2024 के आंकड़ों) के अनुसार, भारत में विश्व में सबसे अधिक टीबी रोगी हैं — विश्व के कुल मामलों का लगभग एक चौथाई हिस्सा। 2024 में भारत की टीबी घटना दर घटकर लगभग 187 प्रति लाख रह गई, 2023 में 195 से — यह वास्तविक प्रगति है, पर सरकार के अपने 2025 के लक्ष्य, 77 प्रति लाख, से अभी भी दूर है। 2015 से 2024 के बीच टीबी से मृत्यु दर 28 से घटकर 21 प्रति लाख हुई। भारत ने 2020 में अपने कार्यक्रम का नाम बदलकर राष्ट्रीय क्षय उन्मूलन कार्यक्रम रखा, जिसका लक्ष्य वैश्विक 2030 लक्ष्य से पांच साल पहले उन्मूलन है — स्वतंत्र आकलन बताते हैं कि यह 2025 लक्ष्य पूरी तरह हासिल नहीं हुआ।
+
+**महामारी विज्ञान त्रिकोण**
+
+एजेंट: माइकोबैक्टीरियम ट्यूबरकुलोसिस, एक हवा से फैलने वाला जीवाणु। होस्ट: कोई भी संक्रमित हो सकता है, पर जोखिम बढ़ता है कुपोषण, एचआईवी, मधुमेह, तंबाकू व शराब सेवन, और कमज़ोर प्रतिरोधक क्षमता से। वातावरण: भीड़भाड़ वाले घर या कार्यस्थल और खराब हवादारी संक्रमण फैलने की संभावना बढ़ाते हैं। टीबी और कुपोषण एक दूसरे को बढ़ावा देते हैं।
+
+**जोखिम कारक एवं परिणाम**
+
+जोखिम कारक: संक्रामक टीबी रोगी के निकट संपर्क में रहना, कुपोषण, एचआईवी, मधुमेह, तंबाकू या शराब सेवन, भीड़भाड़ वाली स्थितियां, और उपचार में रुकावट। अधूरा उपचार दवा-प्रतिरोधी टीबी का मुख्य कारण है। अनुपचारित सक्रिय टीबी फेफड़ों को गंभीर नुकसान पहुंचा सकती है और जानलेवा हो सकती है, लेकिन उचित उपचार से अधिकांश मामलों में टीबी पूरी तरह ठीक हो जाती है।
+
+**प्राथमिक रोकथाम**
+
+जन्म के समय बीसीजी टीकाकरण, जो भारत के सार्वभौमिक टीकाकरण कार्यक्रम का हिस्सा है। सक्रिय मामलों की जल्द पहचान और तुरंत पूर्ण उपचार। बेहतर हवादारी, कम भीड़भाड़, और बेहतर पोषण। सक्रिय मामला खोज अभियान, जिनमें घर घर जांच और एआई सहायता प्राप्त छाती एक्स रे जांच शामिल हैं।
+
+**समय रहते पहचान एवं उपचार**
+
+निदान बलगम माइक्रोस्कोपी, तीव्र आणविक जांच, और छाती के एक्स रे से होता है। उपचार कई महीनों तक चलने वाली निगरानी में दी जाने वाली बहु दवा चिकित्सा है, जो राष्ट्रीय क्षय उन्मूलन कार्यक्रम के अंतर्गत पूरी तरह निःशुल्क उपलब्ध है। निक्षय पोषण योजना के अंतर्गत पंजीकृत टीबी रोगियों को उपचार की अवधि के दौरान मासिक नकद सहायता मिलती है — अक्टूबर 2024 में यह राशि 500 रुपये से बढ़ाकर 1000 रुपये प्रतिमाह कर दी गई (इस पोस्टर में पुरानी 500 रुपये वाली राशि दिखाई गई है, जो अब अद्यतन नहीं है)। पूरा उपचार पूरा करना ज़रूरी है — बीच में छोड़ने से दोबारा बीमारी व दवा प्रतिरोध का खतरा रहता है; निक्षय मित्र स्वयंसेवक रोगियों व उनके परिवार को खाद्य टोकरी देकर भी सहयोग करते हैं।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+
+- WHO. *Global Tuberculosis Report 2025.* <https://www.who.int/teams/global-tuberculosis-programme/tb-reports/global-tuberculosis-report-2025>
+- WHO. *Tuberculosis* (10 facts). <https://www.who.int/news-room/facts-in-pictures/detail/tuberculosis>
+- WHO (12 Nov 2025). *Global gains in tuberculosis response endangered by funding challenges.* <https://www.who.int/news/item/12-11-2025-global-gains-in-tuberculosis-response-endangered-by-funding-challenges>
+- MoHFW, GoI / Press Information Bureau. *Monthly nutrition support for TB patients doubled to Rs 1,000* (Oct 2024). <https://www.newsonair.gov.in/union-minister-jp-nadda-announces-several-key-initiatives-to-enhance-nutrition-support-for-tb-patients>
+- Directorate General of Health Services, MoHFW, GoI. *National Tuberculosis Elimination Programme.* <https://dghs.mohfw.gov.in/national-tuberculosis-elimination-programme.php>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice.*

@@ -1,0 +1,171 @@
+---
+title: "Ideal Body Weight"
+subtitle: "Why Healthy Weight Depends on More Than One Number"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-speedometer2"></i>
+<span class="icon-caption">Healthy body weight</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-18.png){fig-alt="Poster: What Is Ideal Body Weight? — scans/museum.pdf, page 18 — Station Health Organization, SMC 2 Wing Air Force" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-18-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-18-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** What actually counts as an "ideal" body weight?
+
+**Expert:** There isn't one number, it depends on your height, age, and sex.
+
+**Student:** So how do doctors usually check it?
+
+**Expert:** Mostly with BMI, your weight divided by your height squared.
+
+**Student:** Is the healthy BMI range the same for everyone?
+
+**Expert:** Not quite. Indians are flagged as overweight and obese at lower BMI numbers than Western charts use.
+
+**Student:** Why lower numbers for us?
+
+**Expert:** Because at the same BMI, Indians tend to carry more risky internal fat.
+
+**Student:** What happens if someone keeps gaining weight?
+
+**Expert:** Higher risk of heart disease, diabetes, stroke, even some cancers, exactly what this poster lists.
+
+**Student:** So what should someone actually do?
+
+**Expert:** Track your weight over time, stay active, and get it checked rather than guessing.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-18-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-18-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** सही माने में आदर्श शरीर भार क्या होता है?
+
+**विशेषज्ञ:** कोई एक संख्या नहीं होती, यह आपकी ऊंचाई, आयु और लिंग पर निर्भर करता है।
+
+**छात्रा:** डॉक्टर इसे कैसे जांचते हैं?
+
+**विशेषज्ञ:** ज़्यादातर बीएमआई से, यानी आपका वज़न भाग ऊंचाई के वर्ग से।
+
+**छात्रा:** क्या स्वस्थ बीएमआई सीमा सबके लिए एक जैसी होती है?
+
+**विशेषज्ञ:** बिल्कुल नहीं। भारतीयों में पश्चिमी तालिका से कम बीएमआई पर ही अधिक वज़न और मोटापा माना जाता है।
+
+**छात्रा:** हमारे लिए संख्या कम क्यों है?
+
+**विशेषज्ञ:** क्योंकि समान बीएमआई पर भारतीयों में जोखिम भरी आंतरिक चर्बी अधिक होती है।
+
+**छात्रा:** अगर कोई लगातार वज़न बढ़ाता रहे तो क्या होगा?
+
+**विशेषज्ञ:** हृदय रोग, मधुमेह, लकवा, यहां तक कि कुछ कैंसर का खतरा बढ़ जाता है, ठीक वैसे ही जैसे यह पोस्टर बताता है।
+
+**छात्रा:** तो असल में क्या करना चाहिए?
+
+**विशेषज्ञ:** समय के साथ अपना वज़न देखें, सक्रिय रहें, और अंदाज़ा लगाने के बजाय जांच करवाएं।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-18.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- Ideal or healthy body weight is not one fixed number — it depends on **height, age, and sex**, and is usually screened for using **Body Mass Index (BMI)** = weight (kg) / height (m)².
+- WHO's global adult bands: underweight below 18.5, healthy 18.5–24.9, overweight 25 and above, obese 30 and above.
+- A **2004 WHO Expert Consultation** (published in *The Lancet*) found Asian populations, including Indians, develop diabetes and cardiovascular disease at *lower* BMI than Western populations do — so it set lower Asian action points: overweight from **23**, obese from **27.5**. India's more recent dietary guidance reflects this lower range too.
+- As the poster states: *"The more weight one gains, the greater the risk for NCDs."*
+
+**Epidemiological Triad / Web of Causation**
+
+- **Agent:** a sustained excess of energy intake over energy expenditure — not a pathogen.
+- **Host:** age, sex, genetics, metabolic rate, and conditions (e.g. thyroid disorders) or medications that promote weight gain.
+- **Environment:** easy access to calorie-dense processed food, sedentary jobs/transport, screen time, and urban lifestyles that cut daily incidental activity.
+- Small, sustained energy surpluses compound into significant weight gain over months to years.
+
+**Risk Factors & Outcomes**
+
+- *Risk factors:* low physical activity, poor diet quality, poor sleep, chronic stress, sedentary occupation.
+- *Outcomes of excess weight* (as the poster itself lists): heart disease, diabetes, stroke, depression, certain cancers, high blood pressure, high blood cholesterol.
+- Being significantly *underweight* carries its own risks too (nutrient deficiency, weaker immunity) and also deserves a check, even though this poster's framing is about excess weight.
+
+**Primary Prevention**
+
+- Maintain energy balance: regular physical activity + a balanced diet (see this site's physical-activity and diet posters).
+- Track weight as a **trend over months**, not a single reading — gradual creep is easier to correct early than later.
+- Pair BMI with **waist circumference** (see that poster on this site), since BMI alone doesn't capture where fat is distributed.
+
+**Early Diagnosis & Treatment**
+
+- Simple self-check: weigh yourself, measure height, calculate BMI, and compare against the **Asian/Indian cutoffs** above, not the Western ones.
+- If overweight/obese, a clinician can assess further with waist circumference, blood pressure, blood sugar, and a lipid profile — BMI is a *screening* tool, not a diagnosis on its own.
+- Management should be individualised with a healthcare provider, not self-directed extreme measures.
+- Service personnel may approach the Station Health Organisation for a baseline assessment.
+
+**Sources:** [WHO — Obesity and overweight (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight) · [WHO Expert Consultation (2004) — Appropriate body-mass index for Asian populations, *The Lancet* 363(9403), 157–163](https://doi.org/10.1016/S0140-6736(03)15268-3) · ICMR-National Institute of Nutrition — Dietary Guidelines for Indians (2024 edition)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- आदर्श या स्वस्थ शरीर भार कोई एक निश्चित संख्या नहीं है — यह **ऊंचाई, आयु और लिंग** पर निर्भर करता है, और आमतौर पर **बॉडी मास इंडेक्स (बीएमआई)** (वज़न किग्रा में भाग ऊंचाई मीटर के वर्ग में) से जांचा जाता है।
+- विश्व स्वास्थ्य संगठन की वैश्विक श्रेणियां: कम वज़न 18.5 से नीचे, स्वस्थ 18.5–24.9, अधिक वज़न 25 और ऊपर, मोटापा 30 और ऊपर।
+- **2004 के एक विश्व स्वास्थ्य संगठन विशेषज्ञ परामर्श** (*द लैंसेट* में प्रकाशित) ने पाया कि भारतीयों सहित एशियाई आबादी में पश्चिमी आबादी से **कम बीएमआई** पर ही मधुमेह व हृदय रोग का खतरा बढ़ जाता है — इसलिए एशियाई मानक कम रखे गए: अधिक वज़न **23** से, मोटापा **27.5** से। भारत के हाल के आहार दिशानिर्देशों में भी यही झलकता है।
+- जैसा पोस्टर कहता है: *"जितना अधिक वज़न बढ़ता है, एनसीडी यानी असंचारी रोगों का खतरा उतना ही अधिक होता है।"*
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- **एजेंट:** ऊर्जा व्यय से अधिक ऊर्जा सेवन का निरंतर बना रहना — कोई रोगाणु नहीं।
+- **होस्ट:** आयु, लिंग, आनुवंशिकता, उपापचय दर, तथा थायरॉइड जैसी स्थितियां या वज़न बढ़ाने वाली दवाएं।
+- **वातावरण:** कैलोरी-सघन प्रसंस्कृत भोजन की आसान उपलब्धता, गतिहीन नौकरियां व परिवहन, स्क्रीन पर अधिक समय, तथा शहरी जीवनशैली जो दैनिक गतिविधि घटाती है।
+- छोटी-छोटी निरंतर ऊर्जा अधिकता महीनों-वर्षों में बड़े वज़न वृद्धि में बदल जाती है।
+
+**जोखिम कारक एवं परिणाम**
+
+- *जोखिम कारक:* कम शारीरिक गतिविधि, खराब आहार गुणवत्ता, अपर्याप्त नींद, दीर्घकालिक तनाव, गतिहीन व्यवसाय।
+- *अधिक वज़न के परिणाम* (जैसा पोस्टर स्वयं बताता है): हृदय रोग, मधुमेह, लकवा, अवसाद, कुछ कैंसर, उच्च रक्तचाप, उच्च रक्त कोलेस्ट्रॉल।
+- काफी *कम वज़न* होने के भी अपने जोखिम हैं (पोषण की कमी, कमज़ोर रोग प्रतिरोधक क्षमता) और इसकी भी जांच करानी चाहिए, भले ही पोस्टर का ज़ोर अधिक वज़न पर है।
+
+**प्राथमिक रोकथाम**
+
+- नियमित शारीरिक गतिविधि और संतुलित आहार से ऊर्जा संतुलन बनाए रखें।
+- वज़न को एक ही माप से नहीं, बल्कि **महीनों के रुझान** के रूप में देखें — धीरे-धीरे बढ़ता वज़न शुरुआत में ही ठीक करना आसान होता है।
+- बीएमआई के साथ **कमर की परिधि** भी मापें, क्योंकि बीएमआई अकेले यह नहीं बताता कि चर्बी शरीर में कहां जमा है।
+
+**समय रहते पहचान एवं उपचार**
+
+- सरल स्व-जांच: अपना वज़न व ऊंचाई मापें, बीएमआई निकालें, और इसे पश्चिमी नहीं बल्कि **एशियाई/भारतीय मानकों** से तुलना करें।
+- यदि अधिक वज़न या मोटापा हो, तो चिकित्सक कमर परिधि, रक्तचाप, रक्त शर्करा व लिपिड प्रोफ़ाइल से आगे जांच कर सकते हैं — बीएमआई केवल एक **जांच उपकरण** है, स्वयं में निदान नहीं।
+- उपचार चिकित्सक के मार्गदर्शन में व्यक्तिगत होना चाहिए, स्वयं कोई अतिवादी उपाय अपनाने के बजाय।
+- सेवा-कर्मी आधारभूत जांच हेतु स्टेशन स्वास्थ्य संगठन से सम्पर्क कर सकते हैं।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन, 2004 का विश्व स्वास्थ्य संगठन विशेषज्ञ परामर्श (द लैंसेट), तथा भारतीय आयुर्विज्ञान अनुसंधान परिषद-राष्ट्रीय पोषण संस्थान — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

@@ -1,0 +1,69 @@
+---
+title: "Poster 7 — Vegetarian Balanced Diet for Women"
+subtitle: "ICMR-NIN Portion Guide — Including Pregnancy & Lactation"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+Poor dietary diversity and inadequate intake among Indian women drive widespread undernutrition. NFHS-5 (2019-21) found 57% of women aged 15-49 in India anaemic, up from 53% in NFHS-4 (2015-16). Pregnancy and lactation sharply raise nutrient needs — ICMR's RDA adds roughly 350 kcal/day by the third trimester and about 600 kcal/day plus extra protein during the first six months of lactation. A correctly portioned vegetarian diet, as this poster shows, is a practical daily tool to help meet these needs.
+
+**Epidemiological Triad / Web of Causation**
+Agent: an imbalanced diet — too few portions of protective foods (pulses, milk, fruit, vegetables), not simply too little food. Host: women and adolescent girls, especially during pregnancy and lactation when requirements rise fastest. Environment: food cost and availability, household food-distribution patterns that can disadvantage women, limited nutrition awareness, and workload. Prevention needs to act on all three — correct portions plus supplementation and awareness, not diet advice alone.
+
+**Risk Factors & Outcomes**
+Risk factors: skipped meals, low-variety cereal-heavy diets poor in protein and produce, closely spaced pregnancies, and poor awareness of portion sizes. Outcomes of inadequate diet: anaemia, fatigue, low-birth-weight babies, poor lactation, weakened immunity, and slower recovery after childbirth.
+
+**Primary Prevention**
+Build a balanced plate from exchange portions, as this poster shows: cereals & millets (30 g/portion, 9 portions/day), pulses (30 g, 2 portions), milk/milk products (100 g, 3 portions), vegetables (100 g, 3 portions), fruit (100 g, 1 portion), and fats/oils and sugar (5 g, 4 portions each) — the classic ICMR-NIN exchange-list system. Add extra portions in pregnancy (more fats/oils, milk, fruit, vegetables) and lactation (more cereals, pulses, fats/oils, milk, fruit, vegetables) to cover the higher RDA. POSHAN Abhiyaan (2018, Ministry of Women & Child Development with MoHFW) supports this with nutrition counselling, take-home rations, and growth monitoring focused on a child's first 1,000 days.
+
+**Early Diagnosis & Treatment**
+Persistent tiredness, pallor, or breathlessness can signal anaemia — check haemoglobin, especially during routine antenatal visits. Government programmes provide free iron-folic acid (IFA) supplementation and dietary counselling through ASHA/Anganwadi workers and antenatal clinics. Persistent fatigue, dizziness, or poor pregnancy weight gain warrants medical evaluation, not diet changes alone.
+
+Note: the exact portion counts shown on this poster follow the long-standing ICMR-NIN "exchange list" portion system; ICMR-NIN's newer (2024) Dietary Guidelines for Indians present daily intake as absolute amounts ("My Plate") rather than portion counts — both describe the same underlying balanced-diet principle.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+भारतीय महिलाओं में खराब आहार विविधता और अपर्याप्त सेवन व्यापक कुपोषण का कारण बनता है। एनएफएचएस-5 (2019-21) के अनुसार भारत में 15-49 वर्ष की 57 प्रतिशत महिलाएं खून की कमी से ग्रस्त हैं, जो एनएफएचएस-4 (2015-16) के 53 प्रतिशत से अधिक है। गर्भावस्था और स्तनपान में पोषण संबंधी आवश्यकताएं तेज़ी से बढ़ती हैं — भारतीय आयुर्विज्ञान अनुसंधान परिषद के अनुसार तीसरी तिमाही तक लगभग 350 कैलोरी प्रतिदिन, और स्तनपान के पहले छह महीनों में लगभग 600 कैलोरी तथा अतिरिक्त प्रोटीन की आवश्यकता होती है। इस पोस्टर जैसा सही पोर्शन वाला शाकाहारी आहार इन ज़रूरतों को पूरा करने का एक व्यावहारिक रोज़ाना उपाय है।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+एजेंट: असंतुलित आहार — सुरक्षा देने वाले खाद्य पदार्थों (दाल, दूध, फल, सब्ज़ी) के बहुत कम पोर्शन, न कि केवल कम भोजन। होस्ट: महिलाएं और किशोरियां, विशेषकर गर्भावस्था व स्तनपान के दौरान जब आवश्यकताएं सबसे तेज़ी से बढ़ती हैं। वातावरण: भोजन की लागत व उपलब्धता, घर में भोजन बंटवारे का तरीका जो महिलाओं के लिए प्रतिकूल हो सकता है, सीमित पोषण जागरूकता, और कार्यभार। रोकथाम को तीनों स्तरों पर काम करना चाहिए — सही पोर्शन के साथ-साथ पूरक पोषण और जागरूकता भी।
+
+**जोखिम कारक एवं परिणाम**
+जोखिम कारक: भोजन छोड़ना, अनाज-प्रधान कम विविधता वाला आहार जिसमें प्रोटीन व ताज़ा भोजन कम हो, कम अंतराल पर बार-बार गर्भधारण, और पोर्शन के आकार की कम जानकारी। अपर्याप्त आहार के परिणाम: खून की कमी, थकान, कम वज़न के शिशु, कमज़ोर स्तनपान, कमज़ोर प्रतिरोधक क्षमता, और प्रसव के बाद धीमी रिकवरी।
+
+**प्राथमिक रोकथाम**
+इस पोस्टर में दिखाए अनुसार पोर्शन से संतुलित थाली बनाएं: अनाज व मिलेट्स (30 ग्राम प्रति पोर्शन, 9 पोर्शन प्रतिदिन), दालें (30 ग्राम, 2 पोर्शन), दूध व दूध उत्पाद (100 ग्राम, 3 पोर्शन), सब्ज़ियां (100 ग्राम, 3 पोर्शन), फल (100 ग्राम, 1 पोर्शन), तथा वसा-तेल व चीनी (5 ग्राम, 4-4 पोर्शन) — यह पारंपरिक एनआईएन पोर्शन-प्रणाली है। गर्भावस्था में अतिरिक्त पोर्शन (अधिक वसा-तेल, दूध, फल, सब्ज़ी) और स्तनपान में अतिरिक्त पोर्शन (अधिक अनाज, दाल, वसा-तेल, दूध, फल, सब्ज़ी) जोड़ें। पोषण अभियान (2018, महिला एवं बाल विकास मंत्रालय तथा स्वास्थ्य मंत्रालय) बच्चे के पहले 1000 दिनों पर केंद्रित पोषण परामर्श, टेक-होम राशन, और वृद्धि निगरानी से इसमें सहयोग करता है।
+
+**समय रहते पहचान एवं उपचार**
+लगातार थकान, पीलापन, या सांस फूलना खून की कमी का संकेत हो सकता है — नियमित प्रसव-पूर्व जांच में हीमोग्लोबिन अवश्य जंचवाएं। सरकारी कार्यक्रम आशा व आंगनवाड़ी कार्यकर्ताओं तथा प्रसव-पूर्व क्लीनिकों के माध्यम से मुफ़्त आयरन-फोलिक एसिड गोलियां व आहार परामर्श उपलब्ध कराते हैं। लगातार थकान, चक्कर, या गर्भावस्था में कम वज़न बढ़ना केवल आहार बदलने से नहीं, चिकित्सकीय जांच से हल होना चाहिए।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- ICMR-National Institute of Nutrition. *Dietary Guidelines for Indians — A Manual.* <https://nin.res.in/downloads/DietaryGuidelinesforNINwebsite.pdf>
+- ICMR-NIN. *Dietary Guidelines for Indians 2024.* <https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf>
+- Government of India, Lok Sabha reply (via PIB). *NFHS-5 anaemia prevalence among women.* <https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/sep/doc2022922107701.pdf>
+- Ministry of Women & Child Development / India.gov.in. *POSHAN Abhiyaan.* <https://www.india.gov.in/spotlight/poshan-abhiyaan-pms-overarching-scheme-holistic-nourishment>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical or dietetic advice.*

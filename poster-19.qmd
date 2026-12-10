@@ -1,0 +1,157 @@
+---
+title: "Distributing Your Exercise Throughout the Day"
+subtitle: "Everyday activity that counts toward your weekly target"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-person-walking"></i>
+<span class="icon-caption">Everyday movement</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-19.png){fig-alt="Poster: Tips for Distributing Your Exercise Throughout the Day — scans/museum.pdf, page 19 — Station Health Organization, SMC 2 Wing Air Force" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-19-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-19-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** This poster's just everyday tips. Does that really count as exercise?
+
+**Expert:** Yes — WHO's own guidelines say it does.
+
+**Student:** What exactly does it say?
+
+**Expert:** Moving used to only "count" in blocks of at least 10 minutes. That rule was dropped in 2020.
+
+**Student:** So now any amount counts?
+
+**Expert:** Right. A few minutes of stairs, a short walk — it all adds toward your weekly target.
+
+**Student:** What's the actual weekly target?
+
+**Expert:** 150 to 300 minutes of moderate activity a week, however you split it.
+
+**Student:** Does CDC list specific everyday activities?
+
+**Expert:** Yes — stairs instead of the lift, parking farther away, even vacuuming and sweeping.
+
+**Student:** What about playing with your kids?
+
+**Expert:** That counts too — CDC recommends family walks or active games together.
+
+**Student:** So this replaces a real workout?
+
+**Expert:** Not quite — think of it as closing the gaps, not a substitute for structured exercise.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-19-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-19-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** इस पोस्टर में तो बस रोज़मर्रा के सुझाव हैं। क्या यह सच में व्यायाम गिना जाता है?
+
+**विशेषज्ञ:** हाँ — विश्व स्वास्थ्य संगठन के अपने दिशा-निर्देश यही कहते हैं।
+
+**छात्रा:** वे असल में क्या कहते हैं?
+
+**विशेषज्ञ:** पहले गतिविधि कम से कम 10 मिनट के हिस्सों में ही "गिनी" जाती थी। यह नियम 2020 में हटा दिया गया।
+
+**छात्रा:** तो अब कितना भी समय गिना जाता है, और साप्ताहिक लक्ष्य क्या है?
+
+**विशेषज्ञ:** सप्ताह में 150 से 300 मिनट मध्यम गतिविधि, चाहे जैसे बाँटी जाए।
+
+**छात्रा:** क्या सीडीसी कुछ खास रोज़मर्रा की गतिविधियाँ बताता है?
+
+**विशेषज्ञ:** हाँ — लिफ़्ट की बजाय सीढ़ियाँ, गाड़ी दूर पार्क करना, यहाँ तक कि झाड़ू-पोंछा भी।
+
+**छात्रा:** बच्चों के साथ खेलने के बारे में क्या?
+
+**विशेषज्ञ:** वह भी गिना जाता है — सीडीसी पारिवारिक सैर या साथ में सक्रिय खेल की सलाह देता है।
+
+**छात्रा:** तो क्या यह असली व्यायाम की जगह ले लेता है?
+
+**विशेषज्ञ:** पूरी तरह नहीं — इसे कमी पूरी करने वाला समझें, संरचित व्यायाम का विकल्प नहीं।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-19.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**The Poster's Everyday Tips**
+
+- Climb stairs instead of taking the escalator.
+- Park the vehicle further away and walk the rest of the distance.
+- Play with your children.
+- Join in household work — washing, cleaning, and gardening.
+
+**Why "Spreading It Through the Day" Actually Works**
+
+- WHO's **2020 guidelines on physical activity and sedentary behaviour** dropped the older rule that moderate activity only "counted" in bouts of at least 10 minutes — activity of *any* length now counts toward the weekly target, based on evidence that even short bouts are linked to better health outcomes.
+- The adult target is **150–300 minutes a week of moderate activity** (or 75–150 minutes vigorous) — however it's split across the day.
+- This matters most for people who feel they "don't have time to exercise": a few minutes here and there genuinely adds up.
+
+**Everyday Activities That Count (CDC)**
+
+- CDC specifically lists taking the stairs instead of the elevator, parking farther from a destination, and housework such as vacuuming, sweeping, and cleaning as physical activity that counts toward weekly goals.
+- Family activity counts too — CDC recommends making movement part of a family's daily routine through walks or active games with children.
+- None of this needs special equipment or a gym — it reuses time already spent on daily tasks.
+
+**Keep It In Perspective**
+
+- Incidental activity like this is a genuine supplement to a weekly activity target, not usually enough on its own to replace structured exercise for most adults.
+- It's a realistic first step for someone starting from very low activity levels, and a useful top-up for everyone else.
+
+**Sources:** [WHO — Guidelines on physical activity and sedentary behaviour (2020)](https://www.who.int/publications/i/item/9789240015128) · [CDC — Steps for Getting Started With Physical Activity](https://www.cdc.gov/healthy-weight-growth/physical-activity/getting-started.html) · [CDC — Making Physical Activity Part of a Child's Life](https://www.cdc.gov/physical-activity-basics/adding-children-adolescents/index.html)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**पोस्टर के रोज़मर्रा के सुझाव**
+
+- एस्केलेटर की बजाय सीढ़ियाँ चढ़ें।
+- वाहन थोड़ी दूर पार्क करें और बाकी दूरी पैदल चलें।
+- अपने बच्चों के साथ खेलें।
+- घर के काम में साथ दें — कपड़े धोना, सफ़ाई करना, और बागवानी।
+
+**"दिन भर में बाँटना" असल में क्यों काम करता है**
+
+- विश्व स्वास्थ्य संगठन के **2020 दिशा-निर्देशों** ने वह पुराना नियम हटा दिया कि गतिविधि कम से कम 10 मिनट के हिस्सों में ही "गिनी" जाएगी — अब किसी भी अवधि की गतिविधि साप्ताहिक लक्ष्य में गिनी जाती है।
+- वयस्कों के लिए लक्ष्य है सप्ताह में **150–300 मिनट मध्यम गतिविधि** (या 75–150 मिनट तीव्र गतिविधि) — चाहे दिन भर में जैसे भी बाँटी जाए।
+- यह उन लोगों के लिए सबसे ज़्यादा मायने रखता है जिन्हें लगता है कि उनके पास व्यायाम के लिए समय नहीं है — थोड़ी-थोड़ी देर की गतिविधि वाकई जुड़ती जाती है।
+
+**रोज़मर्रा की गतिविधियाँ जो गिनी जाती हैं (सीडीसी)**
+
+- अमेरिकी रोग नियंत्रण केंद्र (सीडीसी) के अनुसार लिफ़्ट की बजाय सीढ़ियाँ लेना, गंतव्य से दूर गाड़ी पार्क करना, और घर के काम जैसे झाड़ू लगाना, पोंछा लगाना और सफ़ाई करना — ये सभी साप्ताहिक लक्ष्यों में गिने जाते हैं।
+- पारिवारिक गतिविधि भी गिनी जाती है — सीडीसी परिवार की रोज़ की दिनचर्या में बच्चों के साथ टहलना या सक्रिय खेल खेलना शामिल करने की सलाह देता है।
+- इनमें से किसी के लिए भी विशेष उपकरण या जिम की ज़रूरत नहीं — ये रोज़ के कामों में पहले से लगने वाले समय का ही उपयोग करती हैं।
+
+**इसे सही नज़रिए से देखें**
+
+- इस तरह की रोज़मर्रा की गतिविधि साप्ताहिक लक्ष्य के लिए एक सच्ची पूरक है, पर अधिकतर वयस्कों के लिए यह अकेले संरचित व्यायाम की जगह पूरी तरह नहीं ले सकती।
+- जो लोग बहुत कम सक्रिय जीवनशैली से शुरुआत कर रहे हैं उनके लिए यह एक यथार्थवादी पहला कदम है, और बाकी सभी के लिए एक उपयोगी अतिरिक्त है।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन के शारीरिक गतिविधि दिशा-निर्देश (2020), सीडीसी — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

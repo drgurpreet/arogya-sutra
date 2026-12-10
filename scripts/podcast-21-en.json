@@ -1,0 +1,74 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Why do baby teeth even matter if they fall out anyway?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "Cavities in baby teeth can hurt and damage the adult teeth growing underneath."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "How does a cavity actually start?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "Mouth bacteria turn sugar into acid, and the acid slowly eats into the tooth."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Is that why bedtime bottles are risky?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "Yes. Milk pooling in the mouth all night feeds that bacteria for hours."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "What's the safest way to brush a toddler's teeth?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "Start at the first tooth, using just a rice-grain smear of fluoride toothpaste."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Does snacking matter too?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "A lot. One sugar-free snack beats grazing on food all day."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "When should a child first see a dentist?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "By their first birthday, or within six months of that first tooth, whichever comes first."
+  }
+]

@@ -1,0 +1,74 @@
+---
+title: "Poster 1 — Say No to Drugs"
+subtitle: "Substance Use & Addiction Prevention"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+**Poster reference:** *scans/museum.pdf*, page 1 — Station Health Organization, SMC 2 Wing Air Force.
+
+## English
+
+**Problem Statement / Epidemiology**
+Substance use and addiction are a major global and Indian public-health problem, not just a personal failing. WHO estimates about 400 million people aged 15+ worldwide live with alcohol use disorders, and almost 40 million with drug use disorders; alcohol and drug use together cause over 3 million deaths a year, about three-quarters of them in men (WHO, 2024). India's first national survey, *Magnitude of Substance Use in India* (2019, AIIMS-NDDTC for the Ministry of Social Justice & Empowerment), found about 16 crore people use alcohol, 3.1 crore use cannabis, and 2.26 crore (2.1% of the population) use opioids — yet only around 1 in 20 people with a drug use disorder have ever received any treatment.
+
+**Epidemiological Triad / Web of Causation**
+Agent: the psychoactive substance itself (alcohol, tobacco, cannabis, opioids, inhalants, stimulants). Host: the individual — age (adolescence/young adulthood is highest-risk for first use), genetic vulnerability, co-existing mental-health conditions, impulsivity, past trauma. Environment: family history/attitudes, peer influence, availability and price, advertising, social norms, weak monitoring. Modern public health favours a "web of causation": these factors interact across individual, relationship, community, and societal levels — prevention must act on several levels at once.
+
+**Risk Factors & Outcomes**
+Risk factors (CDC): family history of use, favourable parental attitudes toward use, poor parental monitoring, substance-using peers, low school/work connectedness, childhood sexual abuse, mental-health conditions. Protective factors: parental engagement/monitoring, parental disapproval, school/community connectedness. Untreated outcomes: overdose, liver/cardiovascular disease, blood-borne infection, worsening mental health, broken relationships, financial loss, accidents, crime, and lost education/career/future.
+
+**Primary Prevention**
+Stop use before it starts: school/community life-skills and refusal-skills education; strengthen protective factors (parental monitoring/engagement, positive peers); restrict availability/advertising of alcohol and tobacco; community outreach (e.g., Nasha Mukt Bharat Abhiyaan). At individual level: healthy outlets for stress (sport, study, leadership, family time), open communication, avoiding first use.
+
+**Early Diagnosis & Treatment**
+Warning signs: falling performance/discipline, secretive behaviour, mood/sleep change, financial strain, withdrawal from family/duties, tolerance, withdrawal symptoms. WHO's ASSIST tool helps early screening. In India, free/low-cost treatment is available via NAPDDR-funded Integrated Rehabilitation Centres for Addicts (IRCAs) and AIIMS-NDDTC-supported de-addiction centres (counselling, detoxification, pharmacotherapy, relapse prevention). Service personnel may approach the Station Health Organisation in confidence.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+नशीले पदार्थों का सेवन और लत केवल व्यक्तिगत कमज़ोरी नहीं, बल्कि एक बड़ी वैश्विक और भारतीय सार्वजनिक स्वास्थ्य समस्या है। विश्व स्वास्थ्य संगठन के अनुसार दुनिया भर में लगभग 40 करोड़ लोग शराब से जुड़ी बीमारी के साथ जी रहे हैं, और लगभग 4 करोड़ लोग नशीले पदार्थों से जुड़ी बीमारी से ग्रस्त हैं; शराब व नशीले पदार्थों के सेवन से प्रतिवर्ष 30 लाख से अधिक मौतें होती हैं, जिनमें लगभग तीन-चौथाई पुरुष हैं (विश्व स्वास्थ्य संगठन, 2024)। भारत के पहले राष्ट्रीय सर्वेक्षण *मैग्निट्यूड ऑफ सब्सटांस यूज़ इन इंडिया* (2019, एम्स-एनडीडीटीसी, सामाजिक न्याय एवं अधिकारिता मंत्रालय हेतु) के अनुसार लगभग 16 करोड़ लोग शराब, 3.1 करोड़ भांग-समूह, और 2.26 करोड़ (2.1% जनसंख्या) अफ़ीम-समूह के पदार्थों का सेवन करते हैं — फिर भी नशे से ग्रस्त लगभग 20 में से केवल 1 व्यक्ति को ही कभी इलाज मिल पाया है।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+एजेंट: स्वयं नशीला पदार्थ (शराब, तंबाकू, भांग, अफ़ीम-समूह, इनहेलेंट, उत्तेजक)। होस्ट: व्यक्ति स्वयं — आयु (किशोरावस्था/युवावस्था सबसे जोखिम भरा समय), आनुवंशिक संवेदनशीलता, मानसिक स्वास्थ्य समस्याएं, आवेगी स्वभाव, पूर्व आघात। वातावरण: पारिवारिक इतिहास व दृष्टिकोण, साथियों का प्रभाव, उपलब्धता व कीमत, विज्ञापन, सामाजिक मान्यताएं, कमज़ोर निगरानी। आधुनिक लोक स्वास्थ्य कारणता जाल को प्राथमिकता देता है, रोकथाम को कई स्तरों पर काम करना चाहिए।
+
+**जोखिम कारक एवं परिणाम**
+जोखिम कारक (अमेरिकी रोग नियंत्रण केंद्र — सीडीसी): नशे का पारिवारिक इतिहास, सेवन के प्रति माता-पिता का अनुकूल दृष्टिकोण, कमज़ोर निगरानी, नशा करने वाले साथी, स्कूल/कार्यस्थल से कम जुड़ाव, बचपन में यौन शोषण, मानसिक स्वास्थ्य समस्याएं। सुरक्षा-कारक: माता-पिता की भागीदारी व निगरानी, अस्वीकृति, स्कूल/समुदाय से जुड़ाव। अनुपचारित परिणाम: ओवरडोज़, यकृत/हृदय रोग, संक्रमण, बिगड़ता मानसिक स्वास्थ्य, टूटते रिश्ते, आर्थिक नुकसान, दुर्घटनाएं, अपराध, और भविष्य की हानि।
+
+**प्राथमिक रोकथाम**
+सेवन शुरू होने से पहले ही रोकना: जीवन-कौशल व ना कहने का प्रशिक्षण; सुरक्षा-कारकों को मज़बूत करना; शराब-तंबाकू की उपलब्धता/विज्ञापन पर रोक; नशा मुक्त भारत अभियान जैसी सामुदायिक पहुंच। व्यक्तिगत स्तर पर: तनाव के स्वस्थ विकल्प (खेल, पढ़ाई, नेतृत्व, परिवार), खुला संवाद, सेवन से बचाव।
+
+**समय रहते पहचान एवं उपचार**
+चेतावनी संकेत: गिरावट, छिपा व्यवहार, मनोदशा/नींद में बदलाव, आर्थिक तंगी, दूरी, सहनशीलता, वापसी के लक्षण। विश्व स्वास्थ्य संगठन का असिस्ट जांच उपकरण समय रहते पहचान में मदद करता है। भारत में राष्ट्रीय नशा मांग न्यूनीकरण कार्ययोजना द्वारा वित्तपोषित एकीकृत पुनर्वास केंद्रों और एम्स-एनडीडीटीसी समर्थित नशा मुक्ति केंद्रों के माध्यम से मुफ़्त/कम लागत उपचार उपलब्ध है। सेवा-कर्मी स्टेशन स्वास्थ्य संगठन से गोपनीय सम्पर्क कर सकते हैं।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Alcohol* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/alcohol>
+- WHO. *Opioid overdose* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/opioid-overdose>
+- WHO (25 Jun 2024). *Over 3 million annual deaths due to alcohol and drug use.* <https://www.who.int/news/item/25-06-2024-over-3-million-annual-deaths-due-to-alcohol-and-drug-use-majority-among-men>
+- CDC. *Substance Use Among Youth.* <https://www.cdc.gov/youth-behavior/risk-behaviors/substance-use-among-youth.html>
+- CDC / NIDA. *Preventing Drug Use Among Children and Adolescents (PODAT).* <https://www.cdc.gov/cannabis/media/pdfs/2024/05/PODAT-InBrief-Preventing-Drug-Use-Child-Adolescents-FINAL.pdf>
+- Ministry of Social Justice & Empowerment, GoI / AIIMS-NDDTC. *Magnitude of Substance Use in India* (2019). <https://www.aiims.edu/images/pdf/Departments_Centers/NDDTC/Magnitude_Substance_Use_India_REPORT.pdf>
+- PIB, GoI. *Progress under National Action Plan for Drug Demand Reduction and Nasha Mukt Bharat Abhiyaan.* <https://www.pib.gov.in/PressReleasePage.aspx?PRID=2010097&reg=48&lang=2>
+- WHO. *ASSIST — Alcohol, Smoking and Substance Involvement Screening Test.* <https://www.who.int/teams/mental-health-and-substance-use/alcohol-drugs-and-addictive-behaviours/assist>
+- PIB, GoI. *Magnitude of Drug Abuse in the Country.* <https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1911769&reg=48&lang=2>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice.*

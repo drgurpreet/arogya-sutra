@@ -1,0 +1,171 @@
+---
+title: "How to Hand Wash"
+subtitle: "WHO's Hand Hygiene Technique"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-droplet-half"></i>
+<span class="icon-caption">Hand hygiene</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-22.png){fig-alt="Poster: How to hand wash — a 12-step WHO hand hygiene technique, 40-60 seconds total — Station Health Organization, SMC 2 Wing Air Force, scans/museum.pdf, page 22" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-22-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-22-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** Why does this poster show twelve steps just for washing hands?
+
+**Expert:** Because a quick rinse misses spots. This is WHO's official technique.
+
+**Student:** Which spots get missed the most?
+
+**Expert:** Thumbs, fingertips, and the skin between your fingers.
+
+**Student:** Do I always need soap and water?
+
+**Expert:** Only when hands are visibly dirty. Otherwise, a hand rub works just as well.
+
+**Student:** How long should washing actually take?
+
+**Expert:** About 40 to 60 seconds total, per WHO guidelines.
+
+**Student:** Is there a simpler version for everyday use?
+
+**Expert:** Yes. CDC's version is just wet, soap, scrub for 20 seconds, rinse, dry.
+
+**Student:** When should I definitely wash my hands?
+
+**Expert:** Before eating, after the toilet, after coughing, and after touching animals or trash.
+
+**Student:** So it's basically the easiest way to stop infections?
+
+**Expert:** Exactly. Simple, cheap, and one of the best tools we have.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-22-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-22-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** यह पोस्टर हाथ धोने के बारह चरण क्यों दिखाता है?
+
+**विशेषज्ञ:** क्योंकि जल्दी से धोने में कई जगह छूट जाती हैं। यह विश्व स्वास्थ्य संगठन की आधिकारिक तकनीक है।
+
+**छात्रा:** सबसे ज़्यादा कौन सी जगह छूट जाती है?
+
+**विशेषज्ञ:** अंगूठे, उंगलियों के अग्र भाग, और उंगलियों के बीच की त्वचा।
+
+**छात्रा:** क्या हमेशा साबुन-पानी ज़रूरी है?
+
+**विशेषज्ञ:** तभी जब हाथ साफ़ तौर पर गंदे दिखें। वरना हैंडरब भी उतना ही असरदार है।
+
+**छात्रा:** हाथ धोने में असल में कितना समय लगना चाहिए?
+
+**विशेषज्ञ:** विश्व स्वास्थ्य संगठन के अनुसार कुल चालीस से साठ सेकंड।
+
+**छात्रा:** क्या रोज़मर्रा के लिए कोई आसान तरीका भी है?
+
+**विशेषज्ञ:** हाँ। गीला करें, साबुन लगाएं, बीस सेकंड रगड़ें, धोएं, सुखाएं।
+
+**छात्रा:** मुझे हाथ कब ज़रूर धोने चाहिए?
+
+**विशेषज्ञ:** खाने से पहले, शौचालय के बाद, छींकने के बाद, और जानवर या कचरा छूने के बाद।
+
+**छात्रा:** तो यह संक्रमण रोकने का सबसे आसान तरीका है?
+
+**विशेषज्ञ:** बिल्कुल सही। सरल, सस्ता, और हमारे पास सबसे अच्छे उपायों में से एक।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-22.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**The WHO Technique**
+
+- WHO's official **12-step hand hygiene technique**, used in healthcare settings worldwide: wet hands, apply soap to cover all surfaces, rub palm to palm, right palm over left hand's back with interlaced fingers (and vice versa), palm to palm with fingers interlaced, backs of fingers to opposing palm with fingers interlocked, rotational rubbing of each thumb, rotational rubbing of fingertips in the opposite palm, rinse, dry thoroughly with a single-use towel, and use that towel to turn off the tap.
+- Confirmed against WHO's own *Hand Hygiene: When and How* job aid — this poster's steps match the official sequence closely.
+
+**Why Each Step Matters**
+
+- **Thumbs, fingertips, and the skin between fingers** are the areas hand-hygiene studies most often find missed during an ordinary quick rinse — WHO's technique deliberately targets each one in turn.
+- Soap doesn't "kill" germs so much as **lift them off the skin's oils** so running water can carry them away — full surface coverage matters more than scrubbing hard in one spot.
+
+**When to Wash vs. When to Use Handrub**
+
+- WHO: wash with soap and water **only when hands are visibly soiled**; otherwise an alcohol-based handrub is just as effective and faster.
+- WHO's stated duration: handwashing with soap and water, **40-60 seconds** total; handrub, **20-30 seconds** total — matching this poster's own "40-60 seconds" figure.
+- For everyday public use, CDC's simpler 5-step version covers the same ground: wet, lather (backs of hands, between fingers, under nails too), **scrub for at least 20 seconds**, rinse, dry.
+
+**When People Should Wash Their Hands (CDC)**
+
+- Before, during, and after preparing food, and before/after eating.
+- After using the toilet, and after changing a diaper.
+- After blowing your nose, coughing, or sneezing.
+- After touching an animal, its food, or its waste, and after touching garbage.
+- Before/after caring for someone who is sick, or treating a wound.
+
+**The Bigger Picture**
+
+- WHO's *"5 Moments for Hand Hygiene"* — the version used specifically in hospitals: before touching a patient, before a clean/aseptic procedure, after any risk of body-fluid exposure, after touching a patient, and after touching a patient's surroundings.
+- Hand hygiene remains one of the **simplest, lowest-cost** ways to stop the spread of infection, in hospitals and at home alike.
+
+**Sources:** [WHO — Hand Hygiene: When and How](https://cdn.who.int/media/docs/default-source/infection-prevention-and-control/injection-safety/job-aids/1card_handwash_web.pdf) · [WHO/AFRO — Hand Hygiene: Why, How and When](https://www.afro.who.int/sites/default/files/2017-06/Hand_Hygiene_Why_How_and_When_Brochure.pdf) · [WHO — Five Moments for Hand Hygiene](https://www.who.int/publications/m/item/five-moments-for-hand-hygiene) · [CDC — About Handwashing](https://www.cdc.gov/clean-hands/about/index.html)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**विश्व स्वास्थ्य संगठन की तकनीक**
+
+- विश्व स्वास्थ्य संगठन की आधिकारिक **12-चरण हाथ स्वच्छता तकनीक**, दुनिया भर के अस्पतालों में प्रयोग होती है: हाथ गीले करें, सभी सतहों को ढकने के लिए साबुन लगाएं, हथेली से हथेली रगड़ें, दायीं हथेली को बायें हाथ की पीठ पर उंगलियां फंसाकर रगड़ें (और इसके विपरीत), उंगलियां फंसाकर हथेली से हथेली रगड़ें, उंगलियों की पीठ को विपरीत हथेली पर उंगलियां जोड़कर रगड़ें, प्रत्येक अंगूठे को गोलाकार रगड़ें, उंगलियों के अग्र भाग को विपरीत हथेली में गोलाकार रगड़ें, धोएं, डिस्पोज़ेबल तौलिये से अच्छी तरह सुखाएं, और नल बंद करने के लिए उसी तौलिये का उपयोग करें।
+- विश्व स्वास्थ्य संगठन के अपने "हाथ कैसे धोएं" मार्गदर्शक से इसकी पुष्टि की गई है — यह पोस्टर आधिकारिक क्रम से काफ़ी मिलता है।
+
+**हर चरण क्यों ज़रूरी है**
+
+- **अंगूठे, उंगलियों के अग्र भाग, और उंगलियों के बीच की त्वचा** — अध्ययनों में सबसे अधिक बार छूट जाने वाले क्षेत्र हैं; विश्व स्वास्थ्य संगठन की तकनीक जानबूझकर हर हिस्से को बारी-बारी रगड़ती है।
+- साबुन कीटाणु नहीं मारता, बल्कि **त्वचा से उन्हें ढीला कर देता है** ताकि बहता पानी उन्हें बहा ले जाए — इसलिए किसी एक जगह ज़ोर से रगड़ने से ज़्यादा ज़रूरी है पूरी सतह को ढकना।
+
+**कब धोएं, कब हैंडरब का उपयोग करें**
+
+- विश्व स्वास्थ्य संगठन: साबुन-पानी से तभी धोएं जब हाथ **साफ़ तौर पर गंदे दिखें**; अन्यथा अल्कोहल-आधारित हैंडरब उतना ही असरदार और तेज़ है।
+- विश्व स्वास्थ्य संगठन के अनुसार समय: साबुन-पानी से हाथ धोने में कुल **40-60 सेकंड**; हैंडरब में कुल **20-30 सेकंड** — यह पोस्टर के अपने "40-60 सेकंड" आंकड़े से मेल खाता है।
+- आम जनता के रोज़मर्रा उपयोग के लिए अमेरिकी रोग नियंत्रण केंद्र की सरल पांच-चरण विधि भी वही काम करती है: गीला करें, साबुन लगाएं (हाथ की पीठ, उंगलियों के बीच, नाखूनों के नीचे सहित), **कम से कम 20 सेकंड रगड़ें**, धोएं, सुखाएं।
+
+**हाथ कब धोने चाहिए (अमेरिकी रोग नियंत्रण केंद्र)**
+
+- खाना बनाने से पहले, बनाते समय और बाद में, तथा खाने से पहले और बाद में।
+- शौचालय उपयोग के बाद, और बच्चे का डायपर बदलने के बाद।
+- नाक साफ़ करने, खांसने या छींकने के बाद।
+- किसी जानवर, उसके भोजन या मल को छूने के बाद, तथा कचरा छूने के बाद।
+- किसी बीमार व्यक्ति की देखभाल करने या घाव का उपचार करने से पहले और बाद में।
+
+**बड़ी तस्वीर**
+
+- विश्व स्वास्थ्य संगठन के *"हाथ स्वच्छता के 5 पल"* विशेष रूप से अस्पतालों के लिए हैं: रोगी को छूने से पहले, किसी स्वच्छ प्रक्रिया से पहले, शारीरिक तरल पदार्थ के संपर्क के जोखिम के बाद, रोगी को छूने के बाद, और रोगी के आसपास की वस्तुओं को छूने के बाद।
+- हाथ की स्वच्छता संक्रमण फैलने से रोकने का सबसे **सरल और सस्ता** तरीका बना हुआ है — अस्पतालों में भी और घर पर भी।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन, अमेरिकी रोग नियंत्रण केंद्र — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

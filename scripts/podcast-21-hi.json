@@ -1,0 +1,74 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Lekha",
+    "rate": 185,
+    "text": "दूध के दांत तो वैसे भी गिर जाते हैं, फिर इनकी चिंता क्यों?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Neel",
+    "rate": 210,
+    "text": "दूध के दांतों में कैविटी दर्द देती है और नीचे बन रहे स्थायी दांतों को भी नुकसान पहुंचा सकती है।"
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Lekha",
+    "rate": 185,
+    "text": "कैविटी शुरू कैसे होती है?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Neel",
+    "rate": 210,
+    "text": "मुंह के बैक्टीरिया चीनी को एसिड में बदलते हैं, और यह एसिड धीरे-धीरे दांत को गला देता है।"
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Lekha",
+    "rate": 185,
+    "text": "क्या इसीलिए रात में बोतल देना खतरनाक है?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Neel",
+    "rate": 210,
+    "text": "हां। रातभर मुंह में दूध रुकना बैक्टीरिया को घंटों तक खाना देता है।"
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Lekha",
+    "rate": 185,
+    "text": "बच्चे के दांत साफ करने का सही तरीका क्या है?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Neel",
+    "rate": 210,
+    "text": "पहला दांत आते ही शुरू करें, बस चावल के दाने जितना फ्लोराइड टूथपेस्ट लगाएं।"
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Lekha",
+    "rate": 185,
+    "text": "क्या नाश्ते की आदत भी मायने रखती है?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Neel",
+    "rate": 210,
+    "text": "बहुत। भोजन के बीच एक बिना-चीनी वाला नाश्ता, पूरे दिन कुछ न कुछ खाते रहने से बेहतर है।"
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Lekha",
+    "rate": 185,
+    "text": "बच्चे को पहली बार दंत चिकित्सक के पास कब ले जाना चाहिए?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Neel",
+    "rate": 210,
+    "text": "पहले जन्मदिन तक, या पहला दांत आने के छह महीने के भीतर, जो भी पहले हो।"
+  }
+]

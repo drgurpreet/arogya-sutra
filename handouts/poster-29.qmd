@@ -1,0 +1,69 @@
+---
+title: "Poster 29 — Use an Insecticide-Treated Mosquito Net"
+subtitle: "Kitnashak se Upcharit Macchardani Lagaiye, aur Chain ki Neend Paiye — Personal Protection Against Malaria (NVBDCP)"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What's On This Poster**
+An NVBDCP (National Vector Borne Disease Control Programme, Ministry of Health & Family Welfare, Government of India) poster showing a person sleeping peacefully under a mosquito net, with the message to get that net treated with insecticide for better protection, under the campaign slogan "Hamne Thana Hai, Malaria Mitana Hai" ("We have resolved to eliminate malaria").
+
+**Epidemiological Background**
+Malaria is transmitted by the bite of an infected female *Anopheles* mosquito. These mosquitoes are mainly crepuscular and nocturnal — active at dusk, through the night, and at dawn — in contrast to *Aedes* mosquitoes (the dengue vector), which bite mostly during the day. This night-biting pattern is exactly why sleeping under a net is such an effective, targeted protection against malaria specifically.
+
+**How an Insecticide-Treated Net Works**
+A plain net is only a physical barrier. A Long-Lasting Insecticidal Net (LLIN) adds insecticide woven or coated into its fibres, which kills or repels mosquitoes that land on it — reducing both the bites a sleeper receives and, with high community coverage, the local mosquito population and its lifespan overall. CDC reports that in community-wide trials across several African settings, insecticide-treated net use reduced all-cause death in children under 5 by about 20%. A five-country WHO investigation that included India found LLIN users had significantly lower malaria infection rates than non-users, even where mosquitoes had developed resistance to the insecticide — partly because the net's physical barrier still works regardless.
+
+**Why "Treated" Matters, and Getting One**
+Older conventional nets needed re-dipping in insecticide every 6-12 months to stay protective. Modern LLINs are factory-treated and keep working for years without any re-treatment, which is what the poster's own caption is highlighting — "get your net treated with insecticide to make it even more effective." NVBDCP distributes LLINs free of cost in malaria-endemic states through periodic household campaigns; ask your nearest health worker or health centre.
+
+**Primary Prevention & When to Seek Care**
+Sleeping under an LLIN every night works best alongside source reduction (removing standing water around the home — see this museum's companion posters) and indoor residual spraying. No protection is complete: a fever during or after time in a malaria-endemic area still needs prompt testing. Malaria is diagnosed with a rapid test or microscopy and treated with antimalarial medicines, both available free of cost at government health facilities under NVBDCP.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**इस पोस्टर में क्या है**
+राष्ट्रीय कीट जनित रोग नियंत्रण कार्यक्रम (एनवीबीडीसीपी), स्वास्थ्य एवं परिवार कल्याण मंत्रालय, भारत सरकार का एक पोस्टर, जिसमें एक व्यक्ति मच्छरदानी के नीचे चैन से सोया हुआ दिखाया गया है, साथ ही यह संदेश है कि बेहतर सुरक्षा के लिए अपनी मच्छरदानी को कीटनाशक से उपचारित करवाएं, नारे के साथ, हमने ठाना है, मलेरिया मिटाना है।
+
+**महामारी विज्ञान पृष्ठभूमि**
+मलेरिया संक्रमित मादा एनोफ़िलीज़ मच्छर के काटने से फैलता है। ये मच्छर मुख्यतः गोधूलि-बेला व रात्रि में सक्रिय रहते हैं — शाम, रात और भोर के समय — इसके विपरीत डेंगू फैलाने वाला एडीज़ मच्छर मुख्यतः दिन में काटता है। रात में काटने के इसी व्यवहार के कारण मच्छरदानी के नीचे सोना मलेरिया से विशेष रूप से असरदार सुरक्षा है।
+
+**कीटनाशक-उपचारित मच्छरदानी कैसे काम करती है**
+सामान्य मच्छरदानी केवल एक भौतिक अवरोध है। दीर्घकालिक कीटनाशक-युक्त मच्छरदानी (एलएलआईएन) में रेशों में कीटनाशक बुना या लगाया जाता है, जो उस पर बैठने वाले मच्छर को मार देता या भगा देता है - इससे सोने वाले को काटने की घटनाएं तो कम होती ही हैं, साथ ही अधिक सामुदायिक उपयोग होने पर आसपास मच्छरों की संख्या व उनकी आयु भी घटती है। अमेरिकी रोग नियंत्रण केंद्र के अनुसार, कई अफ़्रीकी क्षेत्रों के सामुदायिक अध्ययनों में कीटनाशक-उपचारित मच्छरदानी के उपयोग से 5 वर्ष से कम उम्र के बच्चों में सभी कारणों से होने वाली मृत्यु दर में लगभग 20% की कमी आई। भारत सहित पांच देशों में हुए विश्व स्वास्थ्य संगठन के एक अध्ययन में पाया गया कि दीर्घकालिक मच्छरदानी इस्तेमाल करने वालों में मलेरिया संक्रमण दर उपयोग न करने वालों से काफी कम थी, यहां तक कि जहां मच्छरों में कीटनाशक प्रतिरोध विकसित हो चुका था - क्योंकि मच्छरदानी का भौतिक अवरोध फिर भी काम करता रहता है।
+
+**उपचारित मच्छरदानी ही क्यों, और इसे कैसे पाएं**
+पुरानी सामान्य मच्छरदानियों को असरदार बने रहने के लिए हर 6-12 महीने में दोबारा कीटनाशक में डुबाना पड़ता था। आधुनिक दीर्घकालिक मच्छरदानियां कारखाने में ही उपचारित की जाती हैं और बिना दोबारा उपचार के वर्षों तक असरदार रहती हैं - यही बात पोस्टर का संदेश बता रहा है, अपनी मच्छरदानी को कीटनाशक से उपचारित करवाकर और भी असरदार बनाएं। एनवीबीडीसीपी मलेरिया-प्रभावित राज्यों में समय-समय पर घर-घर अभियान चलाकर ये मच्छरदानियां मुफ़्त बांटता है - अपने नज़दीकी स्वास्थ्यकर्मी या स्वास्थ्य केंद्र से पूछें।
+
+**प्राथमिक रोकथाम एवं कब जांच करवाएं**
+हर रात दीर्घकालिक मच्छरदानी के नीचे सोना, घर के आसपास ठहरे पानी को हटाने (स्रोत न्यूनीकरण, इस संग्रहालय के अन्य पोस्टरों में देखें) और घर के भीतर कीटनाशक छिड़काव के साथ मिलकर सबसे बेहतर काम करता है। कोई भी सुरक्षा पूर्ण नहीं होती - मलेरिया-प्रभावित क्षेत्र में या वहां से लौटने के बाद बुखार आने पर तुरंत जांच करवानी चाहिए। मलेरिया की जांच रैपिड टेस्ट या माइक्रोस्कोपी से होती है और इसका उपचार एंटीमलेरियल दवाओं से किया जाता है, दोनों ही एनवीबीडीसीपी के तहत सरकारी स्वास्थ्य केंद्रों पर मुफ़्त उपलब्ध हैं।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- CDC. *Insecticide-Treated Nets.* <https://www.cdc.gov/malaria/php/public-health-strategy/insecticide-treated-nets.html>
+- WHO. *Five-year WHO investigation shows that LLINs remain a highly effective tool in the malaria fight.* <https://www.who.int/news/item/16-11-2016-five-year-who-investigation-shows-that-llins-remain-a-highly-effective-tool-in-the-malaria-fight>
+- NCVBDC/NVBDCP, MoHFW, GoI. *National Strategic Plan for Malaria Elimination 2023-27.* <https://ncvbdc.mohfw.gov.in/Doc/National-Strategic-Plan-Malaria-2023-27.pdf>
+- WHO India. *National Strategic Plan for Malaria Elimination (2017-22) launched.* <https://www.who.int/india/news/detail/11-07-2017-national-strategic-plan-for-malaria-elimination-(2017-22)-launched>
+
+**Fact-check note:** CDC's page supports "effective levels of insecticide for several years, even after repeated washing" for LLINs, but does not state an exact wash count or a single-year figure for insecticide retention — this handout avoids citing an unverified precise number (such as "20 washes" or "3 years of insecticide potency," figures that appear in some secondary sources but not on the CDC/WHO pages checked here). The Anopheles-night-biting / Aedes-day-biting contrast is well-established general vector biology, presented here without pinning it to one specific dead/unreachable CDC page link.
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for official vector-control guidance.*

@@ -1,0 +1,175 @@
+---
+title: "Influenza A (H1N1)"
+subtitle: "Common Symptoms"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-virus"></i>
+<span class="icon-caption">Seasonal influenza</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-32.png){fig-alt="Poster: Influenza A (H1N1) — Common symptoms — Ministry of Health and Family Welfare / National Health Mission, scans/museum.pdf, page 32 — Station Health Organization, SMC 2 Wing Air Force" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-32-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-32-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** This poster says H1N1 — isn't that the swine flu from a few years back?
+
+**Expert:** Same virus family, yes. H1N1 caused the 2009 pandemic, and it's now just one of our regular seasonal flu strains.
+
+**Student:** How do people catch it?
+
+**Expert:** Mostly through coughs, sneezes, and touching contaminated surfaces, just like any flu.
+
+**Student:** What does it actually feel like?
+
+**Expert:** Fever, cough, sore throat, and body aches — but H1N1 often adds nausea, vomiting, or diarrhea too.
+
+**Student:** Who's most at risk?
+
+**Expert:** Pregnant women, young children, people over 65, and anyone with a chronic illness like diabetes or asthma.
+
+**Student:** Can you prevent it?
+
+**Expert:** A yearly flu shot helps a lot, plus regular handwashing and covering your cough.
+
+**Student:** What if I already have symptoms?
+
+**Expert:** See a doctor quickly, especially if you're high-risk — antiviral medicine works best in the first two days.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-32-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-32-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** इस पोस्टर में एच1एन1 लिखा है, क्या यह वही स्वाइन फ्लू है?
+
+**विशेषज्ञ:** हाँ, वही वायरस परिवार। एच1एन1 ने 2009 में महामारी फैलाई थी, अब यह सामान्य मौसमी फ्लू का ही एक प्रकार है।
+
+**छात्रा:** यह कैसे फैलता है?
+
+**विशेषज्ञ:** खांसी, छींक, और छुई हुई सतहों से, बाकी फ्लू की तरह।
+
+**छात्रा:** इसके लक्षण क्या होते हैं?
+
+**विशेषज्ञ:** बुखार, खांसी, गले में खराश, बदन दर्द, और अक्सर उल्टी या दस्त भी।
+
+**छात्रा:** सबसे ज़्यादा खतरा किसे है?
+
+**विशेषज्ञ:** गर्भवती महिलाओं, छोटे बच्चों, पैंसठ से ऊपर के लोगों, और मधुमेह या दमा जैसी पुरानी बीमारी वालों को।
+
+**छात्रा:** क्या इससे बचा जा सकता है?
+
+**विशेषज्ञ:** हर साल फ्लू का टीका, हाथ धोना, और खांसते समय मुँह ढकना बहुत मदद करता है।
+
+**छात्रा:** अगर लक्षण आ जाएं तो?
+
+**विशेषज्ञ:** जल्दी डॉक्टर को दिखाएं, खासकर ज़्यादा खतरे वालों को, पहले दो दिन में दवा सबसे असरदार होती है।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-32.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- **Influenza A(H1N1)pdm09** is the strain that caused the **2009 global flu pandemic**; in India, that pandemic recorded **27,236 reported cases and 981 deaths** (National Medical Journal of India, 2019, citing national surveillance data).
+- Since 2010, H1N1 is no longer a distinct pandemic threat — it circulates as one of the regular **seasonal influenza A subtypes**, alongside A(H3N2) and influenza B (WHO).
+- In India, influenza circulation is tracked year-round through the **Integrated Disease Surveillance Programme (IDSP)**, run by the National Centre for Disease Control (NCDC); case activity typically peaks around the **monsoon (June–September)** with a secondary winter peak, though timing varies by region.
+- Globally, which subtype dominates shifts season to season — WHO reported H1N1 was the leading strain in the 2024–25 northern-hemisphere winter, before H3N2 became dominant again later in 2025.
+
+**Epidemiological Triad / Web of Causation**
+
+- **Agent:** the influenza A(H1N1) virus, an RNA virus that spreads via respiratory droplets, aerosols, and contaminated surfaces.
+- **Host:** anyone can be infected; outcome severity depends heavily on age, pregnancy, immune status, and existing chronic illness.
+- **Environment:** crowded or poorly ventilated spaces, seasonal/climatic patterns, and gaps in vaccination coverage all shape how easily the virus spreads through a community.
+
+**Risk Factors & Outcomes**
+
+- WHO names **pregnant women (at any stage), children under 5, and adults over 65** as groups at highest risk of severe illness.
+- India's health ministry additionally flags people with **chronic obstructive pulmonary disease, asthma, heart disease, liver or kidney disease, diabetes, cancer, or a weakened immune system**, plus healthcare workers with high exposure.
+- Most people recover within about a week without treatment; in high-risk groups, illness can progress to **pneumonia, respiratory failure, or hospitalization**.
+
+**Primary Prevention**
+
+- **Annual influenza vaccination** is recommended by India's health ministry for high-risk groups — healthcare workers, pregnant women, and people with chronic conditions — though it is not yet part of the routine, free public immunization schedule, so it needs to be arranged separately.
+- Everyday hand hygiene and covering coughs/sneezes (with an elbow or tissue, not bare hands) reduce droplet spread.
+- Avoiding close contact with visibly sick people, and good ventilation in shared indoor spaces, both lower transmission risk.
+
+**Early Diagnosis & Treatment**
+
+- This poster's own symptom list — **lethargy and loss of appetite, cough and sore throat, nausea and vomiting, joint and muscle pain, runny nose, fever, headache, and diarrhea** — matches WHO/CDC's general flu symptom pattern, with the gastrointestinal symptoms (nausea, vomiting, diarrhea) being a feature noted more often with H1N1 specifically than with typical seasonal flu.
+- Diagnosis during outbreaks combines the clinical symptom pattern with laboratory (RT-PCR) confirmation through the IDSP surveillance network.
+- Most cases need only rest, fluids, and symptom relief; antiviral drugs (such as oseltamivir) are recommended for high-risk or hospitalized patients and work best when started within **48 hours** of symptoms starting.
+- As the poster itself advises: **"See your doctor right away"** if you develop these symptoms — especially if you're in a high-risk group, or if symptoms are severe or returning after initially improving.
+
+**Sources:** [WHO — Influenza (seasonal)](https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)) · [WHO Western Pacific — Influenza (seasonal)](https://www.who.int/westernpacific/health-topics/influenza-seasonal) · [NCDC, MoHFW — Seasonal Influenza](https://ncdc.mohfw.gov.in/seasonal-influenza-2) · [National Medical Journal of India (2019) — 2009 H1N1 pandemic in India](https://www.nmji.in/content/141/2019/32/2/Images/NatlMedJIndia_2019_32_2_107_253355.pdf) · [MoHFW — Guidelines for Vaccination with Influenza Vaccine](https://main.mohfw.gov.in/sites/default/files/Seasonal%20Influenza%20-%20Guidelines%20for%20vaccination%20with%20Influenza%20Vaccine%20%28updated%29.pdf)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- **इन्फ्लुएंजा ए (एच1एन1) पीडीएम09** वह प्रकार है जिसने **2009 में वैश्विक महामारी** फैलाई थी; भारत में उस महामारी के दौरान **27,236 दर्ज मामले और 981 मौतें** हुईं (नेशनल मेडिकल जर्नल ऑफ इंडिया, 2019, राष्ट्रीय निगरानी आंकड़ों के अनुसार)।
+- 2010 के बाद से एच1एन1 अब कोई अलग महामारी खतरा नहीं है — यह अब सामान्य **मौसमी इन्फ्लुएंजा ए** के एक प्रकार के रूप में फैलता है, एच3एन2 और इन्फ्लुएंजा बी के साथ (विश्व स्वास्थ्य संगठन)।
+- भारत में इन्फ्लुएंजा की निगरानी पूरे वर्ष **एकीकृत रोग निगरानी कार्यक्रम** के माध्यम से होती है, जिसे राष्ट्रीय रोग नियंत्रण केंद्र चलाता है; मामले आमतौर पर **मानसून (जून से सितंबर)** में और सर्दियों में एक दूसरी लहर में बढ़ते हैं, पर समय क्षेत्र के अनुसार बदलता है।
+- विश्व स्तर पर कौन सा प्रकार प्रमुख रहेगा यह मौसम दर मौसम बदलता है — विश्व स्वास्थ्य संगठन के अनुसार 2024-25 की उत्तरी गोलार्ध सर्दी में एच1एन1 प्रमुख रहा, फिर 2025 में एच3एन2 फिर से प्रमुख हो गया।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- **एजेंट:** इन्फ्लुएंजा ए (एच1एन1) वायरस, जो खांसी, छींक, और छुई हुई सतहों से फैलता है।
+- **होस्ट:** कोई भी संक्रमित हो सकता है; गंभीरता आयु, गर्भावस्था, प्रतिरोधक क्षमता, और पुरानी बीमारियों पर निर्भर करती है।
+- **वातावरण:** भीड़भाड़ वाली या कम हवादार जगहें, मौसमी बदलाव, और टीकाकरण में कमी — ये सब मिलकर वायरस के फैलाव को प्रभावित करते हैं।
+
+**जोखिम कारक एवं परिणाम**
+
+- विश्व स्वास्थ्य संगठन के अनुसार सबसे अधिक खतरा **गर्भवती महिलाओं, पांच वर्ष से कम उम्र के बच्चों, और पैंसठ वर्ष से अधिक उम्र के लोगों** को है।
+- भारत का स्वास्थ्य मंत्रालय इसमें **सांस की पुरानी बीमारी, दमा, हृदय रोग, यकृत या गुर्दे की बीमारी, मधुमेह, कैंसर, या कमज़ोर प्रतिरोधक क्षमता** वाले लोगों को भी जोड़ता है, साथ ही अधिक जोखिम वाले स्वास्थ्यकर्मियों को भी।
+- अधिकांश लोग बिना इलाज के लगभग एक सप्ताह में ठीक हो जाते हैं; अधिक जोखिम वाले समूहों में यह **निमोनिया, सांस की विफलता, या अस्पताल भर्ती** तक बढ़ सकता है।
+
+**प्राथमिक रोकथाम**
+
+- भारत का स्वास्थ्य मंत्रालय अधिक जोखिम वाले समूहों — स्वास्थ्यकर्मी, गर्भवती महिलाएं, और पुरानी बीमारी वाले लोग — के लिए **हर साल फ्लू का टीका** लेने की सलाह देता है, हालांकि यह अभी मुफ़्त सार्वजनिक टीकाकरण कार्यक्रम का हिस्सा नहीं है, इसे अलग से लगवाना पड़ता है।
+- नियमित हाथ धोना और खांसते-छींकते समय मुँह ढकना (कोहनी या टिशू से, हाथ से नहीं) फैलाव कम करता है।
+- बीमार व्यक्ति से नज़दीकी संपर्क से बचना और बंद जगहों में अच्छा हवादार रहना भी जोखिम घटाता है।
+
+**समय रहते पहचान एवं उपचार**
+
+- इस पोस्टर के अपने लक्षण — **सुस्ती और भूख न लगना, खांसी व गले में खराश, जी मिचलाना व उल्टी, जोड़ों व मांसपेशियों में दर्द, नाक बहना, बुखार, सिरदर्द, और दस्त** — विश्व स्वास्थ्य संगठन व अमेरिकी रोग नियंत्रण केंद्र के सामान्य फ्लू लक्षणों से मेल खाते हैं; पेट से जुड़े लक्षण (उल्टी, दस्त) सामान्य मौसमी फ्लू से अधिक एच1एन1 में देखे जाते हैं।
+- महामारी के दौरान पहचान लक्षणों और प्रयोगशाला जांच (आरटी-पीसीआर) दोनों से होती है, एकीकृत रोग निगरानी नेटवर्क के माध्यम से।
+- अधिकांश मामलों में आराम, तरल पदार्थ, और लक्षणों से राहत ही काफी होती है; अधिक जोखिम या भर्ती मरीज़ों के लिए एंटीवायरल दवा दी जाती है, जो लक्षण शुरू होने के **48 घंटे** के भीतर सबसे असरदार होती है।
+- पोस्टर की अपनी सलाह के अनुसार: **"जल्दी डॉक्टर को दिखाएं"** — खासकर यदि आप अधिक जोखिम वाले समूह में हैं, या लक्षण गंभीर हैं या ठीक होने के बाद फिर से आ रहे हैं।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन, राष्ट्रीय रोग नियंत्रण केंद्र, और नेशनल मेडिकल जर्नल ऑफ इंडिया — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::
+
+::: {.callout-caution collapse="true" title="Note on this prototype"}
+The podcast audio is synthesized speech (macOS text-to-speech), not a studio
+recording. No official short video specific to this topic was found with a
+stable, clearly-current link, so none is linked here.
+:::

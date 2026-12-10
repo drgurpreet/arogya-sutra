@@ -1,0 +1,66 @@
+---
+title: "Poster 35 — Acute Febrile Illness? Could It Be Scrub Typhus?"
+subtitle: "Recognition, Diagnosis & Treatment"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+Scrub typhus is caused by *Orientia tsutsugamushi*, an obligate intracellular bacterium, and is the commonest rickettsial infection reported in India (DHR-ICMR). It has been reported from many Indian states, and in some regions accounts for up to 50% of undifferentiated fevers presenting to hospital. Disease activity is seasonal, tracking mite activity, and is more common in rural populations. Severe (organ-involvement) scrub typhus, if untreated, carries an average case-fatality of around 24% (NCDC).
+
+**Epidemiological Triad / Web of Causation**
+Agent: *Orientia tsutsugamushi*. Vector/reservoir chain: infected larval mites ("chiggers", family Trombiculidae, e.g. Leptotrombidium deliense) feed on wild rodents, their natural reservoir; only the larval stage takes a blood meal, and humans are bitten accidentally while sharing the same habitat. Environment — "Mite Islands": poorly maintained kitchen gardens, abandoned plantations, overgrown forest clearings, shrubby field/forest fringes, grassy fields, and river banks/sandy beaches; mites are also found on mice and rats. Host: farmers, orchard/shrub-area workers, and anyone visiting these habitats for work or recreation are most exposed.
+
+**Risk Factors & Outcomes**
+Occupational and recreational exposure in mite-infested terrain raises risk. Suspect scrub typhus when acute undifferentiated fever lasts 5 days or more, once malaria, dengue, and typhoid are ruled out. An eschar — a painless, dark scab-like lesion at the bite site — is seen in roughly 50-80% of patients, most often on the chest, abdomen, axilla, groin, or genitalia, and occasionally on the cheek, earlobe, or top of the foot. Other clues: chills, headache, body/muscle aches, enlarged lymph nodes, and a maculopapular rash. Untreated disease can progress (usually in the second week) to interstitial pneumonia, meningoencephalitis, myocarditis, or other organ dysfunction.
+
+**Primary Prevention**
+Wear fully covered clothing before visiting bushy or shrubby areas or undertaking farming work. Apply a mite repellent such as DEET to exposed skin, and a miticidal agent such as benzyl benzoate to clothing and bedding. Avoid sleeping on the ground, and avoid mite-infested terrain where possible. Treat the ground and vegetation around houses/hospitals with residual insecticides; remove shrubs and low vegetation around houses; control rodent populations; clean animal sheds regularly. No vaccine exists.
+
+**Early Diagnosis & Treatment**
+Diagnosis uses the Weil-Felix test and IgM ELISA for presumptive/supportive diagnosis in India; PCR and isolation of the organism give molecular confirmation (CDC considers Weil-Felix insensitive/non-specific and does not recommend it). Treatment (DHR-ICMR national guideline) should start on clinical suspicion, without waiting for lab confirmation: Adults above 45 kg — doxycycline 200 mg/day in two divided doses for 7 days, or azithromycin 500 mg once daily for 5 days. Children below 45 kg — doxycycline 4.5 mg/kg/day in two divided doses, or azithromycin 10 mg/kg once daily for 5 days. Pregnant women — azithromycin 500 mg once daily for 5 days (doxycycline is contraindicated in pregnancy and in children under 8 years). Severe/complicated cases (cardiac, pulmonary, renal, or CNS involvement) should be referred to a higher centre. All presumptive and confirmed cases must be notified to the District Surveillance Officer of IDSP.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+स्क्रब टाइफस ओरिएंशिया त्सुत्सुगामुशी नामक जीवाणु से होता है, और भारत में सबसे अधिक पाया जाने वाला रिकेट्सियल संक्रमण है (डीएचआर-आईसीएमआर)। कई भारतीय राज्यों से रिपोर्ट किया गया है, और कुछ क्षेत्रों में अस्पताल पहुंचने वाले अस्पष्ट बुखार के मामलों में से लगभग 50% इसी के कारण होते हैं। रोग का प्रकोप मौसमी होता है और ग्रामीण आबादी में अधिक पाया जाता है। बिना इलाज, अंग-प्रभावित गंभीर स्क्रब टाइफस में मृत्यु दर औसतन लगभग 24% है (एनसीडीसी)।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+एजेंट: ओरिएंशिया त्सुत्सुगामुशी। वाहक/आश्रय शृंखला: संक्रमित माइट लार्वा (चिगर) जंगली चूहों को काटते हैं, जो इनके प्राकृतिक आश्रय हैं, और मनुष्य उसी वातावरण में संयोगवश काटे जाते हैं। वातावरण, माइट आइलैंड: उपेक्षित किचन गार्डन, परती बागान, घने जंगल के साफ़ किए गए क्षेत्र, झाड़ीदार खेत व जंगल किनारे, घास के मैदान, और नदी तट व रेतीले समुद्र-तट। होस्ट: किसान, बाग-बगीचा व झाड़ी-सफाई करने वाले श्रमिक, और इन क्षेत्रों में जाने वाले सबसे अधिक जोखिम में हैं।
+
+**जोखिम कारक एवं परिणाम**
+खेती व झाड़ी-सफाई जैसे कार्य और शिविर जैसी गतिविधियां जोखिम बढ़ाती हैं। मलेरिया, डेंगू और टाइफाइड खारिज होने पर, 5 दिन या अधिक बुखार बने रहने पर स्क्रब टाइफस का संदेह करें। एस्कर, काटने की जगह पर एक दर्द-रहित काली पपड़ी जैसा घाव, लगभग 50-80% रोगियों में दिखता है, सबसे अधिक छाती, पेट, कांख, कमर, या जननांगों पर, और कभी-कभी गाल, कान की लोब, या पैर के ऊपरी हिस्से पर। अन्य संकेत: ठंड लगना, सिरदर्द, बदन व मांसपेशियों में दर्द, सूजी हुई लसीका गांठें, और मैक्यूलोपैपुलर दाने। बिना इलाज रोग सामान्यतः दूसरे सप्ताह में फेफड़ों की सूजन, मेनिंगोएन्सेफलाइटिस, मायोकार्डाइटिस, या अन्य अंग-विफलता तक बढ़ सकता है।
+
+**प्राथमिक रोकथाम**
+झाड़ीदार क्षेत्रों में जाने या खेती का कार्य करने से पहले पूरी तरह ढके हुए कपड़े पहनें। खुली त्वचा पर डीईईटी जैसा माइट-रोधी रिपेलेंट लगाएं, और कपड़ों व बिस्तर पर बेंज़िल बेंज़ोएट जैसा एकारिसाइडल एजेंट लगाएं। ज़मीन पर सोने से बचें, और जहां संभव हो माइट-ग्रस्त इलाकों में जाने से बचें। घरों व अस्पतालों के आस-पास ज़मीन व वनस्पति पर अवशिष्ट कीटनाशक का उपयोग करें, झाड़ियां हटाएं, कृंतक नियंत्रण करें, और पशु-शालाओं की नियमित सफ़ाई करें। कोई टीका उपलब्ध नहीं है।
+
+**समय रहते पहचान एवं उपचार**
+निदान हेतु वील-फेलिक्स जांच और आईजीएम एलिसा उपयोग होती हैं; पीसीआर व जीवाणु का पृथक्करण आणविक पुष्टि देते हैं (सीडीसी वील-फेलिक्स को असंवेदनशील व अविशिष्ट मानता है)। उपचार, प्रयोगशाला पुष्टि की प्रतीक्षा किए बिना, नैदानिक संदेह होने पर ही शुरू करें। 45 किग्रा से अधिक वयस्क: डॉक्सीसाइक्लिन 200 मि.ग्रा. प्रतिदिन, दो बराबर खुराकों में, 7 दिन तक, या एज़िथ्रोमाइसिन 500 मि.ग्रा. एक बार प्रतिदिन, 5 दिन तक। 45 किग्रा से कम बच्चे: डॉक्सीसाइक्लिन 4.5 मि.ग्रा. प्रति किग्रा शरीर भार प्रतिदिन, दो बराबर खुराकों में, या एज़िथ्रोमाइसिन 10 मि.ग्रा. प्रति किग्रा एक बार प्रतिदिन, 5 दिन तक। गर्भवती महिलाएं: एज़िथ्रोमाइसिन 500 मि.ग्रा. एक बार प्रतिदिन, 5 दिन तक, क्योंकि गर्भावस्था में डॉक्सीसाइक्लिन वर्जित है। गंभीर व जटिल मामलों को उच्चतर केंद्र में रेफर करें। सभी संदिग्ध व पुष्ट मामलों को आईडीएसपी के जिला निगरानी अधिकारी को सूचित करना अनिवार्य है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- DHR-ICMR. *Guidelines for Diagnosis & Management of Rickettsial Diseases in India.* Indian J Med Res, 2015. <https://pmc.ncbi.nlm.nih.gov/articles/PMC4510721/>
+- NCDC, MoHFW. *A Comprehensive Learning Guide: Scrub Typhus.* <https://ncdc.mohfw.gov.in/uploads/pdf/SCRUB%20TYPHUS_final%20LRP.pdf>
+- CDC. *Clinical Overview of Scrub Typhus.* <https://www.cdc.gov/typhus/hcp/clinical-overview/clinical-overview-of-scrub-typhus.html>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice.*

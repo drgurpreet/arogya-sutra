@@ -1,0 +1,86 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "What is scrub typhus?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "It's an infection from a bacterium called Orientia tsutsugamushi, spread by the bite of a tiny mite larva."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "How common is it in India?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "Quite common. In some regions it causes up to half of all unexplained fevers reaching hospitals."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Who's most at risk?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "Farmers, orchard workers, and anyone visiting bushy or grassy mite habitats."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "How would I know if I have it?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "Fever lasting more than five days, plus a dark scab called an eschar at the bite site."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Is it serious if untreated?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "Yes, it can damage the lungs, brain, or heart without treatment."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "How is it treated?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "Doxycycline or azithromycin, with the exact dose set by age, weight, and pregnancy."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "How can I protect myself?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "Cover up in bushy areas, use a mite repellent, and avoid sleeping on the ground outdoors."
+  }
+]

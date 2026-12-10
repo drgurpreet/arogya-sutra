@@ -1,0 +1,64 @@
+---
+title: "Poster 9 — Biomedical Waste Segregation"
+subtitle: "Right Waste, Right Bin — The Four Colour Categories"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What's On This Poster**
+A four-colour waste segregation scheme for healthcare facilities, under India's Bio-Medical Waste Management Rules, 2016 (as amended 2018 & 2019), administered by the Ministry of Environment, Forest and Climate Change (MoEFCC) and the Central Pollution Control Board (CPCB).
+
+**The Four Colour Categories (CPCB/MoEFCC official scheme)**
+Yellow: human anatomical waste (tissues, organs, placenta), soiled waste (dressings, cotton, bandages, linen), expired/discarded medicines, and chemical waste (disinfectants, formalin). Red: contaminated recyclable plastic waste — IV sets and tubing, catheters, syringes without needles, contaminated gloves/gowns/aprons, and empty blood bags. White (translucent): sharps only — needles, syringes with the needle fixed, scalpels, blades, and lancets — in a puncture-proof container. Blue: broken or discarded glassware (vials, ampoules, slides) and metallic body implants (plates, screws) and other metallic waste.
+
+**Key Segregation Rules**
+Segregate waste at the point of generation, not later. Use only the correct colour-coded bag or bin for each category; never overfill. Wash hands after handling or disposing of any waste. Never mix categories, re-use bags or bins, or recap a used needle — recapping is one of the most common causes of accidental needle-stick injury among healthcare staff.
+
+**Why Correct Segregation Matters**
+Mixing categories turns a small, containable hazard into a large one. Correct segregation protects sanitation and waste-handling staff, and determines how the waste is legally treated — incineration, autoclaving, or secure landfill differ by category. Segregated waste is sent to a Common Bio-Medical Waste Treatment Facility (CBWTF) for disposal, as required under the 2016 Rules.
+
+**Fact-check note:** this poster's own "White (Sharps)" panel lists broken glass alongside needles and blades. Checked against the CPCB/MoEFCC-endorsed Pictorial Guide on Biomedical Waste Management Rules 2016 (amended 2018 & 2019), the official scheme places broken/discarded glassware under Blue (with metallic implants), while White is reserved for metal sharps — needles, syringes with needle, scalpels, blades, lancets. This handout follows the official CPCB/MoEFCC mapping rather than the poster's own wording on this one point.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**इस पोस्टर में क्या है**
+स्वास्थ्य सेवा केंद्रों के लिए एक चार-रंग अपशिष्ट पृथक्करण प्रणाली, जो भारत के जैव-चिकित्सा अपशिष्ट प्रबंधन नियम, 2016 (संशोधित 2018 व 2019) के अंतर्गत आती है — पर्यावरण, वन एवं जलवायु परिवर्तन मंत्रालय तथा केंद्रीय प्रदूषण नियंत्रण बोर्ड द्वारा लागू।
+
+**चार रंग श्रेणियाँ (आधिकारिक वर्गीकरण)**
+पीला: मानव शारीरिक कचरा (ऊतक, अंग, नाल), गंदा कचरा (पट्टियाँ, रुई, बैंडेज, लिनन), एक्सपायर्ड दवाइयाँ, तथा रासायनिक कचरा। लाल: दूषित पुनर्चक्रण योग्य प्लास्टिक कचरा — आईवी सेट व ट्यूबिंग, कैथेटर, बिना सुई वाली सीरिंज, दूषित दस्ताने-गाउन-एप्रन, तथा खाली ब्लड बैग। सफ़ेद (पारभासी): केवल तेज़ धार वाली वस्तुएं — सुइयाँ, सुई सहित सीरिंज, स्केलपेल, ब्लेड, लैंसेट — पंचर-प्रूफ़ डिब्बे में। नीला: टूटा या त्यागा हुआ कांच (शीशियाँ, एम्पुल, स्लाइड) तथा धातु प्रत्यारोपण (प्लेट, स्क्रू) व अन्य धातु कचरा।
+
+**मुख्य पृथक्करण नियम**
+कचरे को उत्पत्ति स्थान पर ही अलग करें, बाद में नहीं। हर श्रेणी के लिए सही रंग के थैले या डिब्बे का ही उपयोग करें; कभी अधिक न भरें। कचरा संभालने या फेंकने के बाद हाथ धोएं। श्रेणियों को कभी न मिलाएं, थैले-डिब्बे दोबारा उपयोग न करें, और इस्तेमाल की गई सुई पर कभी ढक्कन न लगाएं — यह स्वास्थ्यकर्मियों में दुर्घटनावश सुई-चुभन का सबसे आम कारण है।
+
+**सही पृथक्करण क्यों ज़रूरी है**
+श्रेणियां मिलाने से एक छोटा जोखिम बड़े जोखिम में बदल जाता है। सही पृथक्करण सफ़ाई व कचरा-संभालने वाले कर्मियों की रक्षा करता है, और यह भी तय करता है कि कचरे का कानूनी उपचार कैसे होगा — भस्मीकरण, ऑटोक्लेविंग, या सुरक्षित भूमि-भराव, श्रेणी अनुसार अलग होते हैं। पृथक्कृत कचरा साझा जैव-चिकित्सा अपशिष्ट उपचार सुविधा में भेजा जाता है, जैसा 2016 नियमों में अनिवार्य है।
+
+**तथ्य-जांच टिप्पणी:** इस पोस्टर के अपने सफ़ेद (तेज़ धार) भाग में सुइयों और ब्लेड के साथ टूटा कांच भी सूचीबद्ध है। आधिकारिक चित्रमय मार्गदर्शिका (2016, संशोधित 2018-19) के अनुसार टूटा या त्यागा हुआ कांच आधिकारिक रूप से नीली श्रेणी में आता है, जबकि सफ़ेद श्रेणी केवल धातु तेज़ धार वस्तुओं के लिए है। यह हैंडआउट पोस्टर के अपने शब्दों के बजाय आधिकारिक वर्गीकरण का अनुसरण करता है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- Centre for Chronic Disease Control / Centre for Environmental Health–PHFI / Health Care Without Harm, endorsed by MoEFCC. *Pictorial Guide on Biomedical Waste Management Rules 2016 (amended 2018 & 2019).* <https://dpcc.delhi.gov.in/sites/default/files/DPCC/generic_multiple_files/pictorial_guide_covid.pdf>
+- Central Pollution Control Board (CPCB). *Bio-Medical Waste.* <https://cpcb.nic.in/bio-medical/>
+- Ministry of Environment, Forest and Climate Change, Government of India. *Bio-Medical Waste Management Rules, 2016* (G.S.R. 343(E), 28 March 2016).
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for facility-specific biomedical waste management training.*

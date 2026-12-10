@@ -1,0 +1,62 @@
+---
+title: "Poster 2 — What Is Health?"
+subtitle: "WHO's 1946 Definition of Health"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+**Poster reference:** *scans/museum.pdf*, page 2 — Station Health Organization, SMC 2 Wing Air Force.
+
+## English
+
+**The Quote**
+"Health is a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity." — WHO Constitution, Principles.
+
+**Where It Comes From**
+Adopted 22 July 1946, in the aftermath of the Second World War; entered into force 7 April 1948, founding the World Health Organization. Deliberately broad: not "absence of illness," but a positive state across three domains — physical, mental, social. The same Constitution calls the "highest attainable standard of health" a fundamental right of every human being, and ties the health of all peoples to peace and security.
+
+**Why It Still Matters**
+It shifted public health's job from only treating disease to also addressing mental well-being and social conditions — a holistic, biopsychosocial view of health. It underlies later milestones such as WHO's 1986 Ottawa Charter for Health Promotion, and today's focus on the social determinants of health — housing, income, education, community — not just clinical care. In practice, it's why a good consultation today asks about stress, relationships, and daily functioning, not only physical symptoms.
+
+**A Known Criticism**
+Some scholars argue "complete" well-being sets an unreachable, utopian standard. Others (e.g. Schramme, 2023, *Public Health Ethics*) read "complete" as "comprehensive" — covering all three domains — not "perfect." The debate continues, but the definition has never been formally amended and remains WHO's official starting point for what health means.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**उद्धरण**
+स्वास्थ्य पूर्ण शारीरिक, मानसिक और सामाजिक कल्याण की स्थिति है, न कि केवल बीमारी या दुर्बलता का अभाव। — विश्व स्वास्थ्य संगठन का संविधान, सिद्धांत।
+
+**यह कहाँ से आया**
+22 जुलाई 1946 को, द्वितीय विश्व युद्ध के बाद अपनाया गया; 7 अप्रैल 1948 से प्रभावी हुआ, जिससे विश्व स्वास्थ्य संगठन की स्थापना हुई। जानबूझकर व्यापक रखा गया — केवल बीमारी का अभाव नहीं, बल्कि तीन क्षेत्रों में एक सकारात्मक स्थिति — शारीरिक, मानसिक, सामाजिक। वही संविधान स्वास्थ्य के उच्चतम संभव स्तर को हर मनुष्य का मौलिक अधिकार बताता है, और सभी लोगों के स्वास्थ्य को शांति व सुरक्षा से जोड़ता है।
+
+**यह आज भी क्यों मायने रखता है**
+इसने लोक स्वास्थ्य के काम को केवल बीमारी के इलाज से आगे बढ़ाकर मानसिक कल्याण और सामाजिक परिस्थितियों तक पहुँचाया — एक समग्र दृष्टिकोण। इसी पर आधारित हैं बाद के मील के पत्थर, जैसे विश्व स्वास्थ्य संगठन का 1986 का ओटावा चार्टर, और आज का स्वास्थ्य के सामाजिक निर्धारकों पर ज़ोर — आवास, आय, शिक्षा, समुदाय — न कि केवल चिकित्सा देखभाल। व्यवहार में, इसीलिए आज की अच्छी चिकित्सा परामर्श में तनाव, रिश्तों, और दिनचर्या के बारे में भी पूछा जाता है, न कि केवल शारीरिक लक्षणों के बारे में।
+
+**एक जानी-मानी आलोचना**
+कुछ विद्वानों का तर्क है कि पूर्ण कल्याण एक अप्राप्य, आदर्शवादी मानक है। अन्य श्रामे 2023 पूर्ण को संपूर्ण, यानी तीनों क्षेत्रों को शामिल करने वाला, मानते हैं, सम्पूर्णतः निर्दोष नहीं। बहस जारी है, लेकिन इस परिभाषा में औपचारिक रूप से कभी संशोधन नहीं हुआ और यह आज भी विश्व स्वास्थ्य संगठन का आधिकारिक प्रारंभिक बिंदु है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Constitution — Principles.* <https://www.who.int/about/governance/constitution>
+- WHO. *Ottawa Charter for Health Promotion (1986).* <https://www.who.int/teams/health-promotion/enhanced-wellbeing/first-global-conference>
+- Schramme, T. (2023). *Health as Complete Well-Being: The WHO Definition and Beyond.* Public Health Ethics, 16(3), 210–218. <https://doi.org/10.1093/phe/phad017>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice.*

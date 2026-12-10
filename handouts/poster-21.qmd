@@ -1,0 +1,68 @@
+---
+title: "Poster 21 — Keep Your Child's Smile Healthy"
+subtitle: "Early Childhood Caries — Prevention & First Dental Visit"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+Early childhood caries (ECC) — cavities in the teeth of children under 6 — is one of the most common chronic diseases of childhood worldwide. WHO estimates 520 million children globally have caries affecting their primary (baby) teeth. A 2025 CDC report finds nearly 1 in 4 US children aged 2-5 have had a cavity in a baby tooth, and about 1 in 10 have an untreated one — rates are roughly double among low-income children. Untreated, ECC can cause pain, infection, and can damage the permanent teeth developing beneath the baby teeth.
+
+**Epidemiological Triad / Web of Causation**
+Agent: acid produced when mouth bacteria (chiefly Streptococcus mutans) metabolise sugars from food and drink. Host: young children — enamel on baby teeth is thinner, and repeated early sugar exposure (including prolonged bottle/sippy-cup use) raises risk fastest in this age group. Environment: frequency of sugary snacks/drinks ("grazing"), bottle-feeding habits (especially overnight), limited access to fluoride toothpaste or dental care, low caregiver awareness. Prevention needs to act on diet, hygiene, and timely professional care together.
+
+**Risk Factors & Outcomes**
+Risk factors: frequent sugary snacking/grazing, bottles with milk/juice at bedtime, sippy cups used past infancy, delayed start of toothbrushing, no first dental visit by age 1. Outcomes if untreated: progression from white spots to visible cavities to deep decay and infection; pain and difficulty eating; potential damage to the developing permanent tooth; and, in severe cases, the need for treatment under sedation or general anaesthesia.
+
+**Primary Prevention**
+Limit sugary foods to one sugar-free snack between meals rather than grazing; offer healthier snacks — cheese, crackers, fresh fruit, vegetables, plain cereal, pretzels. Bottles: hold your child while bottle-feeding; use only formula or breast milk in bottles; never put a child to bed with a bottle; stop bottle use by 12 months. Cups: introduce a cup at 6-9 months; don't let a child carry a bottle or sippy cup around; after age 1, offer only milk or water between meals. Toothbrushing: start as soon as the first tooth appears, with a small soft toothbrush. The CDC advises a rice-grain-size smear of fluoride toothpaste under age 3, moving to a pea-size amount from age 3-6; keep toothpaste out of a child's reach, and avoid food or drink after the bedtime brushing.
+
+**Early Diagnosis & Treatment**
+The American Academy of Pediatric Dentistry (AAPD) recommends a child's first dental visit by their first birthday, or within six months of the first tooth appearing — whichever comes first — so problems are caught at the white-spot stage, before cavities form. Regular dental check-ups allow early fluoride treatment or sealants rather than waiting for pain or visible decay. A child showing dark spots, visible holes, or complaining of tooth pain should be seen by a dentist promptly.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+बचपन की दांतों की सड़न 6 वर्ष से कम उम्र के बच्चों में दुनिया भर की सबसे आम दीर्घकालिक बीमारियों में से एक है। विश्व स्वास्थ्य संगठन के अनुसार दुनिया भर में लगभग 52 करोड़ बच्चों के दूध के दांतों में कैविटी है। अमेरिकी रोग नियंत्रण केंद्र की 2025 की रिपोर्ट के अनुसार 2-5 वर्ष के लगभग हर 4 में से 1 अमेरिकी बच्चे को दूध के दांत में कैविटी हो चुकी है, और लगभग हर 10 में से 1 का इलाज नहीं हुआ है। बिना इलाज के, कैविटी दर्द व संक्रमण दे सकती है और नीचे बन रहे स्थायी दांत को भी नुकसान पहुंचा सकती है।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+एजेंट: मुंह के बैक्टीरिया द्वारा भोजन व पेय की चीनी से बनाया गया एसिड। होस्ट: छोटे बच्चे — दूध के दांतों की सतह पतली होती है, और बार-बार चीनी के संपर्क से जोखिम सबसे तेज़ी से बढ़ता है। वातावरण: मीठे नाश्ते की बारंबारता, बोतल-पिलाने की आदतें, फ्लोराइड टूथपेस्ट या दंत चिकित्सा तक सीमित पहुंच, अभिभावकों में कम जागरूकता। रोकथाम को आहार, स्वच्छता, और समय पर पेशेवर देखभाल — तीनों स्तरों पर एक साथ काम करना चाहिए।
+
+**जोखिम कारक एवं परिणाम**
+जोखिम कारक: बार-बार मीठा खाना, सोते समय बोतल में दूध देना, शिशु अवस्था के बाद भी सिप्पी-कप का उपयोग, दांत साफ करना देर से शुरू करना, पहले जन्मदिन तक दंत चिकित्सक के पास न जाना। बिना इलाज के परिणाम: सफेद धब्बे से कैविटी और फिर गहरी सड़न व संक्रमण तक बढ़ना; दर्द व खाने में कठिनाई; नीचे बन रहे स्थायी दांत को नुकसान; गंभीर मामलों में बेहोशी देकर इलाज की आवश्यकता।
+
+**प्राथमिक रोकथाम**
+मीठे खाद्य पदार्थों को सीमित करें — भोजन के बीच एक बिना-चीनी वाला नाश्ता, न कि दिनभर कुछ न कुछ खाते रहना; पनीर, क्रैकर, ताज़ा फल, सब्ज़ियां, सादा अनाज जैसे स्वस्थ विकल्प चुनें। बोतल: बोतल पिलाते समय बच्चे को गोद में लें; बोतल में केवल फॉर्मूला या स्तन का दूध दें; बच्चे को बोतल देकर सुलाएं नहीं; 12 महीने तक बोतल का उपयोग बंद करें। कप: 6-9 महीने की उम्र में कप देना शुरू करें; 1 वर्ष के बाद भोजन के बीच केवल दूध या पानी दें। दांत साफ करना: पहला दांत आते ही एक छोटे नरम ब्रश से शुरू करें। अमेरिकी रोग नियंत्रण केंद्र 3 वर्ष से कम उम्र के लिए चावल के दाने जितना और 3-6 वर्ष के लिए मटर के दाने जितना फ्लोराइड टूथपेस्ट सुझाता है।
+
+**समय रहते पहचान एवं उपचार**
+अमेरिकन एकेडमी ऑफ पीडियाट्रिक डेंटिस्ट्री पहले जन्मदिन तक, या पहला दांत आने के छह महीने के भीतर — जो भी पहले हो — पहली दंत जांच की सलाह देती है। नियमित जांच से दर्द या दिखाई देने वाली सड़न का इंतज़ार किए बिना फ्लोराइड उपचार या सीलेंट लगाया जा सकता है। दांत में काले धब्बे, दिखाई देने वाला छेद, या दर्द की शिकायत होने पर तुरंत दंत चिकित्सक को दिखाएं।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Oral health* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/oral-health>
+- WHO. *Sugars and dental caries* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries>
+- CDC. *About Fluoride.* <https://www.cdc.gov/oral-health/prevention/about-fluoride.html>
+- CDC. *Chronic Disease Management of Early Childhood Dental Caries*, Preventing Chronic Disease (2025). <https://www.cdc.gov/pcd/issues/2025/24_0151.htm>
+- AAPD. *Parent FAQ.* <https://www.aapd.org/resources/parent/faq/>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice.*

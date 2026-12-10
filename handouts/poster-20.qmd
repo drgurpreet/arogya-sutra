@@ -1,0 +1,68 @@
+---
+title: "Poster 20 — High Blood Pressure"
+subtitle: "Hypertension — Causes, Risks & Prevention"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+Hypertension (high blood pressure) is one of the world's leading causes of premature death and disability, and is often called the silent killer because most people feel no symptoms. WHO estimates 1.4 billion adults aged 30-79 had hypertension in 2024, about one in three adults in that age group; 44% of people with hypertension do not know they have it, and only 23% have it under control (WHO, 2025). Two-thirds of adults with hypertension live in low- and middle-income countries. Independent analyses of India's NFHS-5 (2019-21) survey found hypertension in about 24% of men and 21% of women aged 15+, up from 19% and 17% respectively in NFHS-4 (2015-16).
+
+**Epidemiological Triad / Web of Causation**
+Agent: sustained elevated arterial pressure, often with no single identifiable cause (primary/essential hypertension), sometimes secondary to another condition such as kidney disease. Host: family history of hypertension, overweight/obesity, older age. Environment/behaviour: high dietary salt intake, excess alcohol, physical inactivity, unhealthy diet, tobacco use, and prolonged air-pollution exposure (WHO). This poster's own listed causes - family history, obesity, excess alcohol, high salt intake, kidney disease - match WHO's modifiable and non-modifiable risk categories.
+
+**Risk Factors & Outcomes**
+Risk factors: family history, obesity, high-salt diet, heavy alcohol use, kidney disease, tobacco use, physical inactivity. Outcomes if uncontrolled: stroke, heart attack, heart failure, kidney failure, vision loss - WHO names hypertension among the leading causes of premature death worldwide. Because it is usually symptomless, organ damage often occurs before it is noticed, which is why routine screening matters even without symptoms.
+
+**Primary Prevention**
+Maintain a healthy body weight. Increase physical activity. Eat a diet low in salt and fat and high in vegetables and fruit (WHO recommends under 5g salt per day). Avoid tobacco; limit alcohol. These match both the poster's own advice and WHO's prevention guidance.
+
+**Early Diagnosis & Treatment**
+Have blood pressure checked regularly - hypertension usually has no symptoms, so a check is the only reliable way to know. India's Hypertension Control Initiative (IHCI), launched in 2017, strengthens blood-pressure screening and treatment at primary health and wellness centres across several states, with a national target of a 25% relative reduction in hypertension prevalence. If diagnosed, lifestyle change plus prescribed medicine controls blood pressure for most people; stopping medicine without medical advice can be dangerous. Service personnel can have their blood pressure checked and discussed confidentially at the Station Health Organization.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+उच्च रक्तचाप विश्व में असमय मृत्यु और विकलांगता के प्रमुख कारणों में से एक है, इसे अक्सर साइलेंट किलर कहा जाता है क्योंकि अधिकांश लोगों में कोई लक्षण नहीं दिखते। विश्व स्वास्थ्य संगठन के अनुसार 2024 में 30-79 वर्ष के लगभग 140 करोड़ वयस्कों को उच्च रक्तचाप था, यानी इस आयु वर्ग का लगभग हर तीसरा व्यक्ति; 44 प्रतिशत लोगों को पता ही नहीं कि उन्हें यह बीमारी है, और केवल 23 प्रतिशत का रक्तचाप नियंत्रण में है (विश्व स्वास्थ्य संगठन, 2025)। उच्च रक्तचाप से ग्रस्त दो-तिहाई वयस्क निम्न व मध्यम आय वाले देशों में रहते हैं। भारत के एनएफएचएस-5 सर्वेक्षण (2019-21) के स्वतंत्र विश्लेषणों के अनुसार लगभग 24 प्रतिशत पुरुषों और 21 प्रतिशत महिलाओं को उच्च रक्तचाप था, जो एनएफएचएस-4 (2015-16) के 19 और 17 प्रतिशत से अधिक है।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+एजेंट: लगातार बढ़ा हुआ धमनी रक्तचाप, अक्सर कोई एक कारण नहीं होता, कभी-कभी यह गुर्दे की बीमारी जैसी किसी अन्य समस्या के कारण होता है। होस्ट: उच्च रक्तचाप का पारिवारिक इतिहास, अधिक वजन या मोटापा, बढ़ती उम्र। वातावरण/व्यवहार: अधिक नमक का सेवन, अत्यधिक शराब, शारीरिक निष्क्रियता, असंतुलित आहार, तंबाकू का सेवन, तथा लंबे समय तक वायु प्रदूषण के संपर्क में रहना। यह पोस्टर जिन कारणों को सूचीबद्ध करता है, वे विश्व स्वास्थ्य संगठन के जोखिम-कारकों से मेल खाते हैं।
+
+**जोखिम कारक एवं परिणाम**
+जोखिम कारक: पारिवारिक इतिहास, मोटापा, अधिक नमक वाला आहार, अत्यधिक शराब, गुर्दे की बीमारी, तंबाकू का सेवन, शारीरिक निष्क्रियता। अनियंत्रित रहने पर परिणाम: पक्षाघात, दिल का दौरा, हृदय विफलता, गुर्दे की विफलता, दृष्टि हानि। चूंकि आमतौर पर कोई लक्षण नहीं होते, अंग को नुकसान होने के बाद ही परिणाम दिखते हैं, इसलिए बिना लक्षण के भी जांच कराना ज़रूरी है।
+
+**प्राथमिक रोकथाम**
+स्वस्थ शरीर का वजन बनाए रखें। शारीरिक गतिविधि बढ़ाएं। कम नमक व कम वसा वाला, सब्ज़ियों व फलों से भरपूर आहार लें। तंबाकू से बचें; शराब सीमित करें। ये ठीक वही कदम हैं जो यह पोस्टर स्वयं सुझाता है।
+
+**समय रहते पहचान एवं उपचार**
+नियमित रूप से रक्तचाप जंचवाएं, क्योंकि उच्च रक्तचाप में आमतौर पर कोई लक्षण नहीं होते। भारत की उच्च रक्तचाप नियंत्रण पहल, जो 2017 में शुरू हुई, कई राज्यों के प्राथमिक स्वास्थ्य केंद्रों पर रक्तचाप जांच व उपचार मज़बूत करती है। निदान होने पर, जीवनशैली में बदलाव और डॉक्टर द्वारा बताई दवा अधिकांश लोगों में रक्तचाप नियंत्रित करती है, स्वयं दवा बंद करना खतरनाक हो सकता है। सेवा-कर्मी स्टेशन स्वास्थ्य संगठन में गोपनीय रूप से अपना रक्तचाप जंचवा सकते हैं।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Hypertension* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/hypertension>
+- WHO (23 Sep 2025). *Uncontrolled high blood pressure puts over a billion people at risk.* <https://www.who.int/news/item/23-09-2025-uncontrolled-high-blood-pressure-puts-over-a-billion-people-at-risk>
+- WHO. *Global report on hypertension 2025.* <https://www.who.int/publications/i/item/9789240115569>
+- WHO India (2 Jun 2022). *India Hypertension Control Initiative — a high impact and low cost solution.* <https://www.who.int/india/news/detail/02-06-2022-india-hypertension-control-initiative--a-high-impact-and-low-cost-solution>
+- Hypertension in India: a gender-based study of prevalence and associated risk factors, *International Journal of Public Health* (2024), citing NFHS-5 (2019-21) data. <https://pmc.ncbi.nlm.nih.gov/articles/PMC11443669/>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice.*

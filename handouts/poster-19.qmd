@@ -1,0 +1,60 @@
+---
+title: "Poster 19 — Distributing Your Exercise Throughout the Day"
+subtitle: "Everyday activity that counts toward your weekly target"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**The Poster's Everyday Tips**
+Climb stairs instead of taking the escalator. Park the vehicle further away and walk the rest of the distance. Play with your children. Join in household work — washing, cleaning, and gardening.
+
+**Why "Spreading It Through the Day" Actually Works**
+WHO's 2020 guidelines on physical activity and sedentary behaviour dropped the older rule that moderate activity only "counted" in bouts of at least 10 minutes — activity of any length now counts toward the weekly target, based on evidence that even short bouts are linked to better health outcomes. The adult target is 150–300 minutes a week of moderate activity (or 75–150 minutes vigorous) — however it's split across the day. This matters most for people who feel they "don't have time to exercise": a few minutes here and there genuinely adds up.
+
+**Everyday Activities That Count (CDC)**
+CDC specifically lists taking the stairs instead of the elevator, parking farther from a destination, and housework such as vacuuming, sweeping, and cleaning as physical activity that counts toward weekly goals. Family activity counts too — CDC recommends making movement part of a family's daily routine through walks or active games with children. None of this needs special equipment or a gym — it reuses time already spent on daily tasks.
+
+**Keep It In Perspective**
+Incidental activity like this is a genuine supplement to a weekly activity target, not usually enough on its own to replace structured exercise for most adults. It's a realistic first step for someone starting from very low activity levels, and a useful top-up for everyone else.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**पोस्टर के रोज़मर्रा के सुझाव**
+एस्केलेटर की बजाय सीढ़ियाँ चढ़ें। वाहन थोड़ी दूर पार्क करें और बाकी दूरी पैदल चलें। अपने बच्चों के साथ खेलें। घर के काम में साथ दें — कपड़े धोना, सफ़ाई करना, और बागवानी।
+
+**दिन भर में बाँटना असल में क्यों काम करता है**
+विश्व स्वास्थ्य संगठन के 2020 दिशा-निर्देशों ने वह पुराना नियम हटा दिया कि गतिविधि कम से कम 10 मिनट के हिस्सों में ही गिनी जाएगी — अब किसी भी अवधि की गतिविधि साप्ताहिक लक्ष्य में गिनी जाती है। वयस्कों के लिए लक्ष्य है सप्ताह में 150 से 300 मिनट मध्यम गतिविधि (या 75 से 150 मिनट तीव्र गतिविधि), चाहे दिन भर में जैसे भी बाँटी जाए। यह उन लोगों के लिए सबसे ज़्यादा मायने रखता है जिन्हें लगता है कि उनके पास व्यायाम के लिए समय नहीं है।
+
+**रोज़मर्रा की गतिविधियाँ जो गिनी जाती हैं (सीडीसी)**
+अमेरिकी रोग नियंत्रण केंद्र के अनुसार लिफ़्ट की बजाय सीढ़ियाँ लेना, गंतव्य से दूर गाड़ी पार्क करना, और घर के काम जैसे झाड़ू लगाना, पोंछा लगाना और सफ़ाई करना — ये सभी साप्ताहिक लक्ष्यों में गिने जाते हैं। पारिवारिक गतिविधि भी गिनी जाती है — बच्चों के साथ टहलना या सक्रिय खेल खेलना शामिल है। इनमें से किसी के लिए भी विशेष उपकरण या जिम की ज़रूरत नहीं।
+
+**इसे सही नज़रिए से देखें**
+इस तरह की रोज़मर्रा की गतिविधि साप्ताहिक लक्ष्य के लिए एक सच्ची पूरक है, पर अधिकतर वयस्कों के लिए यह अकेले संरचित व्यायाम की जगह पूरी तरह नहीं ले सकती। जो लोग बहुत कम सक्रिय जीवनशैली से शुरुआत कर रहे हैं उनके लिए यह एक यथार्थवादी पहला कदम है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Guidelines on physical activity and sedentary behaviour* (2020). <https://www.who.int/publications/i/item/9789240015128>
+- CDC. *Steps for Getting Started With Physical Activity.* <https://www.cdc.gov/healthy-weight-growth/physical-activity/getting-started.html>
+- CDC. *Making Physical Activity Part of a Child's Life.* <https://www.cdc.gov/physical-activity-basics/adding-children-adolescents/index.html>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice.*

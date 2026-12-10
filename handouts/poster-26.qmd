@@ -1,0 +1,68 @@
+---
+title: "Poster 26 — Know the Facts About Gynecologic Cancer"
+subtitle: "CDC's \"Inside Knowledge\" campaign"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+This poster reproduces a real CDC public-awareness ad from its *Inside Knowledge: Get the Facts About Gynecologic Cancer* campaign, featuring actress Cote de Pablo's testimonial about her own cervical cancer screening scare. The campaign covers the five main gynecologic cancers: cervical, ovarian, uterine, vaginal, and vulvar. Of these, only cervical cancer has a routine screening test (Pap test and/or HPV test) that can catch pre-cancerous changes early or help prevent the cancer outright; the other four are usually found only once symptoms appear. In India, cervical cancer remains one of the most common cancers in women, yet NFHS-5 found only about 2% of women aged 30-49 had ever been screened.
+
+**Epidemiological Triad / Web of Causation**
+Agent: persistent infection with high-risk strains of human papillomavirus (HPV) is the near-universal cause of cervical cancer; the other four gynecologic cancers don't share one single cause. Host: risk rises with age for most gynecologic cancers; an inherited BRCA1/BRCA2 mutation or strong family history raises ovarian-cancer risk specifically. Environment: low awareness of "silent" symptoms, limited access to HPV vaccination and screening, and social reluctance to discuss gynecologic symptoms all delay diagnosis.
+
+**Risk Factors & Outcomes**
+Cervical cancer: HPV infection, smoking, long-term oral-contraceptive use, multiple pregnancies, weakened immune system. Ovarian/uterine cancer: age, obesity, never having been pregnant, and (for ovarian cancer) an inherited BRCA1/2 mutation or family history. Warning symptoms worth acting on if they last two weeks or more: abnormal vaginal bleeding or discharge, pelvic pain or pressure, bloating, changes in vulvar skin, or unexplained weight loss. Outcome if ignored: later-stage diagnosis, harder treatment, poorer prognosis.
+
+**Primary Prevention**
+HPV vaccination before likely exposure is the single most powerful cervical-cancer prevention tool; India's own indigenous vaccine, Cervavac, was developed by the Serum Institute of India. Regular cervical-cancer screening with a Pap test and/or HPV test. Avoiding tobacco use and maintaining a healthy weight lowers risk for several gynecologic cancers. India's National Programme for Prevention & Control of NCDs (NP-NCD, earlier NPCDCS) recommends VIA (visual inspection with acetic acid) screening for women aged 30-65, every 5 years, where Pap/HPV testing isn't locally available.
+
+**Early Diagnosis & Treatment**
+CDC's current cervical-screening schedule: a Pap test alone from age 21-29 (repeat in 3 years if normal); from 30-65, a choice of primary HPV testing alone, co-testing (HPV + Pap), or Pap alone, each with its own normal-result interval (5 years for HPV-based options, 3 years for Pap alone). For the four gynecologic cancers without a screening test, early diagnosis means acting on symptoms promptly. Service personnel and their families can approach the Station Health Organisation for screening referral and follow-up care.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+यह पोस्टर सीडीसी के असली जन-जागरूकता अभियान इनसाइड नॉलेज का एक विज्ञापन दोहराता है, जिसमें अभिनेत्री कोटे डी पाब्लो अपनी सर्वाइकल कैंसर जांच की कहानी बताती हैं। यह अभियान पांच मुख्य स्त्री-कैंसर को कवर करता है: सर्वाइकल, ओवेरियन, यूटेराइन, वेजाइनल, और वल्वर। इन पांचों में से केवल सर्वाइकल कैंसर की ही नियमित जांच टेस्ट है; बाकी चार आमतौर पर लक्षण आने पर ही पकड़ में आते हैं। भारत में सर्वाइकल कैंसर महिलाओं में सबसे आम कैंसरों में से एक है, फिर भी एनएफएचएस-5 के अनुसार 30-49 वर्ष की लगभग केवल 2% महिलाओं की ही कभी जांच हुई थी।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+एजेंट: उच्च-जोखिम प्रकार के एचपीवी का लंबे समय तक संक्रमण लगभग हर सर्वाइकल कैंसर का कारण है; बाकी चार कैंसरों का कोई एक साझा कारण नहीं। होस्ट: अधिकतर स्त्री-कैंसरों में उम्र के साथ जोखिम बढ़ता है; वंशानुगत बीआरसीए-1/2 उत्परिवर्तन या पारिवारिक इतिहास विशेष रूप से ओवेरियन कैंसर का जोखिम बढ़ाता है। वातावरण: मूक लक्षणों की कम जानकारी, एचपीवी टीकाकरण व जांच सेवाओं तक सीमित पहुंच, तथा सामाजिक झिझक निदान में देरी करते हैं।
+
+**जोखिम कारक एवं परिणाम**
+सर्वाइकल कैंसर: एचपीवी संक्रमण, धूम्रपान, लंबे समय तक गर्भनिरोधक गोलियों का प्रयोग, कई गर्भधारण, कमज़ोर प्रतिरोधक क्षमता। ओवेरियन/यूटेराइन कैंसर: बढ़ती उम्र, मोटापा, कभी गर्भधारण न होना, और वंशानुगत बीआरसीए-1/2 उत्परिवर्तन या पारिवारिक इतिहास। दो हफ्ते या अधिक रहने वाले चेतावनी संकेत: असामान्य योनि रक्तस्राव या स्राव, पेल्विक दर्द या दबाव, सूजन, वल्वा की त्वचा में बदलाव, या अस्पष्टीकृत वज़न कम होना। नज़रअंदाज़ करने का परिणाम: देर से निदान, कठिन उपचार, कमज़ोर पूर्वानुमान।
+
+**प्राथमिक रोकथाम**
+संभावित संक्रमण से पहले एचपीवी टीकाकरण सर्वाइकल कैंसर रोकने का सबसे प्रभावी तरीका है; भारत की अपनी स्वदेशी वैक्सीन, सर्वावैक, सीरम इंस्टिट्यूट ऑफ इंडिया द्वारा विकसित की गई है। नियमित सर्वाइकल कैंसर जांच। तंबाकू से परहेज़ और स्वस्थ वज़न बनाए रखना कई स्त्री-कैंसरों का जोखिम घटाता है। भारत का एनपी-एनसीडी कार्यक्रम (पूर्व में एनपीसीडीसीएस) 30-65 वर्ष की महिलाओं के लिए हर 5 साल में वीआईए जांच की सलाह देता है।
+
+**समय रहते पहचान एवं उपचार**
+सीडीसी की वर्तमान सर्वाइकल जांच समय-सारणी: 21-29 वर्ष में केवल पैप टेस्ट; 30-65 वर्ष में एचपीवी टेस्ट अकेले, सह-जांच, या केवल पैप में से कोई एक विकल्प। जिन चार स्त्री-कैंसरों की कोई जांच टेस्ट नहीं है, उनके लिए समय रहते पहचान का अर्थ है लक्षणों पर तुरंत ध्यान देना। सेवा-कर्मी व उनके परिवार स्टेशन स्वास्थ्य संगठन से सम्पर्क कर सकते हैं।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- CDC. *Cote de Pablo: "I Was Lucky"* (Inside Knowledge campaign poster). <https://www.cdc.gov/gynecologic-cancer/media/pdf/cotedepablo-poster-english-11x17.pdf>
+- CDC. *About the Inside Knowledge Campaign.* <https://www.cdc.gov/gynecologic-cancer/inside-knowledge/index.html>
+- CDC. *Screening for Cervical Cancer.* <https://www.cdc.gov/cervical-cancer/screening/index.html>
+- PIB, GoI. *Union Minister Dr Jitendra Singh announces India's first indigenously developed vaccine, "CERVAVAC."* <https://www.pib.gov.in/PressReleasePage.aspx?PRID=1856034&reg=3&lang=2>
+- NHSRC / MoHFW. *Operational Framework — Management of Common Cancers* (VIA screening). <https://nhsrcindia.org/sites/default/files/2021-03/Operational%20Framework%20Management%20of%20Common%20Cancers.pdf>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice.*

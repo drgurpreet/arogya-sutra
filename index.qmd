@@ -1,11 +1,72 @@
 ---
-title: "arogya_website"
+title: "Preface"
+subtitle: "Station Health Organization Museum — Health Education Resource"
 ---
 
-This is a Quarto website.
+Welcome. This site walks through the health-education posters on display at
+the Station Health Organization museum, SMC 2 Wing, Air Force, one page per
+poster, in both English and हिन्दी.
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+*स्वागत है। यह वेबसाइट स्टेशन स्वास्थ्य संगठन, एसएमसी 2 विंग, वायु सेना के
+संग्रहालय में प्रदर्शित स्वास्थ्य-शिक्षा पोस्टरों की जानकारी, प्रति पोस्टर एक
+पृष्ठ के रूप में, अंग्रेज़ी और हिन्दी दोनों में प्रस्तुत करती है।*
 
-```{r}
-1 + 1
-```
+### What's on each poster's page
+
+- **A short podcast** — a curious student asking an expert simple questions
+  about the poster's topic, in English and Hindi, with a readable transcript.
+- **A short official video**, where a reliable one exists.
+- **A printable PDF handout** — a bilingual one-pager to download.
+- **The detailed explanation** — the poster image itself, followed by its
+  problem statement/epidemiology, causative factors, risk factors and
+  outcomes, prevention, and treatment, each sourced and cited.
+
+### How content is sourced
+
+Every claim is drawn only from WHO, CDC, and Government of India program
+sources (MoHFW, NVBDCP, NTEP/Ni-kshay, NACO, ICMR, PIB, AIIMS centres, and
+similar), and every entry is checked against its sources before publication.
+Nothing is invented — if a claim can't be sourced, it's softened or dropped.
+
+### Browse the posters
+
+Use the **Posters** menu in the navigation bar above to open any poster's
+page, or pick one directly from the full list below:
+
+1. [Say No to Drugs](poster-01.qmd)
+2. [What Is Health?](poster-02.qmd)
+3. [Suicide Prevention](poster-03.qmd)
+4. [Physical Activity](poster-04.qmd)
+5. [Components of Physical Fitness](poster-05.qmd)
+6. [Invisible Fat in Food](poster-06.qmd)
+7. [Vegetarian Balanced Diet for Women](poster-07.qmd)
+8. [Dengue — Information for Travellers](poster-08.qmd)
+9. [Biomedical Waste Segregation](poster-09.qmd)
+10. [Know The Risks](poster-10.qmd)
+11. [Alcohol Consumption & NCDs](poster-11.qmd)
+12. [Tobacco Use & NCDs](poster-12.qmd)
+13. [Non-Communicable Diseases (NCDs)](poster-13.qmd)
+14. [Rational Antibiotic Use](poster-14.qmd)
+15. [Patient Safety](poster-15.qmd)
+16. [Antibiotics & the Microbiome](poster-16.qmd)
+17. [Waist Circumference Matters](poster-17.qmd)
+18. [Ideal Body Weight](poster-18.qmd)
+19. [Distributing Your Exercise Throughout the Day](poster-19.qmd)
+20. [High Blood Pressure](poster-20.qmd)
+21. [Keep Your Child's Smile Healthy](poster-21.qmd)
+22. [How to Hand Wash](poster-22.qmd)
+23. [Myths and Facts on Menstruation](poster-23.qmd)
+24. [Breast Health Awareness](poster-24.qmd)
+25. [Breastfeeding](poster-25.qmd)
+26. [Know the Facts About Gynecologic Cancer](poster-26.qmd)
+27. [Small Tricks, Freedom from Malaria and Dengue](poster-27.qmd)
+28. [Where Water Collects, Mosquitoes Will Breed](poster-28.qmd)
+29. [Use an Insecticide-Treated Mosquito Net](poster-29.qmd)
+30. [Dengue and Severe Dengue](poster-30.qmd)
+31. [Where Water Stays, Mosquitoes Breed](poster-31.qmd)
+32. [Influenza A (H1N1)](poster-32.qmd)
+33. [TB Harega, Desh Jeetega](poster-33.qmd)
+34. [Nipah Virus Disease](poster-34.qmd)
+35. [Could It Be Scrub Typhus?](poster-35.qmd)
+36. [Protection from Kala-azar](poster-36.qmd)
+37. [Rabies](poster-37.qmd)

@@ -1,0 +1,68 @@
+---
+title: "Poster 32 — Influenza A (H1N1)"
+subtitle: "Common Symptoms"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+Influenza A(H1N1)pdm09 caused the 2009 global pandemic (27,236 reported cases and 981 deaths in India — National Medical Journal of India, 2019). Since 2010 it circulates as one of the regular seasonal influenza A subtypes alongside A(H3N2) and influenza B (WHO). India tracks influenza year-round through NCDC's Integrated Disease Surveillance Programme (IDSP); activity typically peaks around the monsoon (June-September) with a secondary winter peak.
+
+**Epidemiological Triad / Web of Causation**
+Agent: the influenza A(H1N1) virus, spread via respiratory droplets, aerosols, and contaminated surfaces. Host: anyone can be infected; severity depends on age, pregnancy, immune status, and chronic illness. Environment: crowding, poor ventilation, seasonal patterns, and gaps in vaccination coverage.
+
+**Risk Factors & Outcomes**
+WHO names pregnant women (any stage), children under 5, and adults over 65 as highest-risk. India's health ministry adds COPD, asthma, heart/liver/kidney disease, diabetes, cancer, and immunocompromised status, plus exposed healthcare workers. Most recover within about a week; high-risk groups can progress to pneumonia, respiratory failure, or hospitalization.
+
+**Primary Prevention**
+Annual influenza vaccination is recommended for high-risk groups (healthcare workers, pregnant women, chronic-illness patients) though not yet part of India's free routine immunization schedule. Hand hygiene, covering coughs/sneezes, avoiding close contact with sick people, and good ventilation all reduce spread.
+
+**Early Diagnosis & Treatment**
+This poster's own symptoms (lethargy/appetite loss, cough/sore throat, nausea/vomiting, joint/muscle pain, runny nose, fever, headache, diarrhea) match WHO/CDC's general flu pattern; the gastrointestinal symptoms are noted more often with H1N1 specifically. Diagnosis combines clinical symptoms with RT-PCR confirmation via IDSP. Most cases need only rest and fluids; antivirals (e.g. oseltamivir) are recommended for high-risk/hospitalized patients and work best within 48 hours of symptom onset. As the poster advises: see your doctor right away.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+इन्फ्लुएंजा ए (एच1एन1) पीडीएम09 ने 2009 में वैश्विक महामारी फैलाई थी (भारत में 27,236 दर्ज मामले और 981 मौतें — नेशनल मेडिकल जर्नल ऑफ इंडिया, 2019)। 2010 के बाद से यह सामान्य मौसमी इन्फ्लुएंजा ए के एक प्रकार के रूप में फैलता है, एच3एन2 और इन्फ्लुएंजा बी के साथ (विश्व स्वास्थ्य संगठन)। भारत एकीकृत रोग निगरानी कार्यक्रम के माध्यम से पूरे वर्ष निगरानी करता है; मामले मानसून (जून-सितंबर) में और सर्दियों में बढ़ते हैं।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+एजेंट: इन्फ्लुएंजा ए (एच1एन1) वायरस, खांसी, छींक, और छुई हुई सतहों से फैलता है। होस्ट: कोई भी संक्रमित हो सकता है; गंभीरता आयु, गर्भावस्था, प्रतिरोधक क्षमता, और पुरानी बीमारियों पर निर्भर करती है। वातावरण: भीड़भाड़, कम हवादार जगहें, मौसमी बदलाव, और टीकाकरण में कमी।
+
+**जोखिम कारक एवं परिणाम**
+विश्व स्वास्थ्य संगठन के अनुसार सबसे अधिक खतरा गर्भवती महिलाओं, पांच वर्ष से कम उम्र के बच्चों, और पैंसठ वर्ष से अधिक उम्र के लोगों को है। भारत का स्वास्थ्य मंत्रालय सांस की पुरानी बीमारी, दमा, हृदय, यकृत व गुर्दे की बीमारी, मधुमेह, कैंसर, और कमज़ोर प्रतिरोधक क्षमता वाले लोगों को भी जोड़ता है। अधिकांश लोग एक सप्ताह में ठीक हो जाते हैं; अधिक जोखिम वाले समूहों में यह निमोनिया, सांस की विफलता, या अस्पताल भर्ती तक बढ़ सकता है।
+
+**प्राथमिक रोकथाम**
+अधिक जोखिम वाले समूहों के लिए हर साल फ्लू का टीका सुझाया जाता है, हालांकि यह अभी मुफ़्त सार्वजनिक टीकाकरण कार्यक्रम का हिस्सा नहीं है। नियमित हाथ धोना, खांसते-छींकते समय मुँह ढकना, बीमार व्यक्ति से दूरी, और अच्छा हवादार वातावरण फैलाव कम करते हैं।
+
+**समय रहते पहचान एवं उपचार**
+पोस्टर के लक्षण — सुस्ती, भूख न लगना, खांसी, गले में खराश, जी मिचलाना, उल्टी, जोड़ों व मांसपेशियों में दर्द, नाक बहना, बुखार, सिरदर्द, और दस्त — सामान्य फ्लू लक्षणों से मेल खाते हैं; पेट से जुड़े लक्षण एच1एन1 में अधिक देखे जाते हैं। अधिकांश मामलों में आराम व तरल पदार्थ ही काफी होते हैं; अधिक जोखिम वाले मरीज़ों को एंटीवायरल दवा दी जाती है, जो 48 घंटे के भीतर सबसे असरदार होती है। पोस्टर की सलाह अनुसार जल्दी डॉक्टर को दिखाएं।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Influenza (seasonal)* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)>
+- WHO Western Pacific. *Influenza (seasonal).* <https://www.who.int/westernpacific/health-topics/influenza-seasonal>
+- NCDC, MoHFW, GoI. *Seasonal Influenza.* <https://ncdc.mohfw.gov.in/seasonal-influenza-2>
+- National Medical Journal of India (2019). 2009 H1N1 pandemic in India. <https://www.nmji.in/content/141/2019/32/2/Images/NatlMedJIndia_2019_32_2_107_253355.pdf>
+- MoHFW, GoI. *Guidelines for Vaccination with Influenza Vaccine.* <https://main.mohfw.gov.in/sites/default/files/Seasonal%20Influenza%20-%20Guidelines%20for%20vaccination%20with%20Influenza%20Vaccine%20%28updated%29.pdf>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice.*

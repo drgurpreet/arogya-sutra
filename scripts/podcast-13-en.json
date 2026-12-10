@@ -1,0 +1,98 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 205,
+    "text": "This poster has a wheel with lots of arrows. What's it showing?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 188,
+    "text": "It's the main risk factors that lead to four big disease groups, called NCDs."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 205,
+    "text": "What are NCDs exactly?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 188,
+    "text": "Non-communicable diseases: heart disease, cancer, diabetes, and chronic lung disease."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 205,
+    "text": "How big a problem are they really?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 188,
+    "text": "WHO says they cause about 43 million deaths a year, more than any other cause."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 205,
+    "text": "If they're not infections, what causes them?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 188,
+    "text": "A handful of shared risk factors: tobacco, alcohol, unhealthy diet, and inactivity."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 205,
+    "text": "And the poster's inner circle: blood pressure, glucose, cholesterol?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 188,
+    "text": "Those build up from those habits, then lead straight to heart attack or stroke."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 205,
+    "text": "Can any of this actually be prevented?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 188,
+    "text": "Most of it. Quitting tobacco, eating more vegetables, and staying active cut the risk a lot."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 205,
+    "text": "Does the Air Force do anything about this?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 188,
+    "text": "Yes, the Station Health Organisation screens for blood pressure, sugar, and some cancers."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 205,
+    "text": "Who should get screened?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 188,
+    "text": "Anyone over 30, ideally every year, even without symptoms."
+  }
+]

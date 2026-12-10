@@ -1,0 +1,74 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "This poster shows someone sleeping under a net. What's special about it?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "It's not just any net. It's treated with insecticide, which makes it far more protective."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "How does an insecticide-treated net actually work?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "It's a physical barrier, and the insecticide also kills or repels any mosquito that lands on it."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Why does night-time matter so much here?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "Malaria-carrying Anopheles mosquitoes mostly bite at night, unlike the dengue mosquito, which bites by day."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Do these nets need re-treating like older ones did?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "No. Long-lasting insecticidal nets keep working for years without any re-dipping."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Where can people get one?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "The government distributes them free in malaria-prone areas. Ask your local health worker."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "And if someone still gets a fever?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 170,
+    "text": "Get tested right away. Malaria testing and treatment are free too."
+  }
+]

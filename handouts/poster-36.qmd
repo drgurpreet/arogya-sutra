@@ -1,0 +1,70 @@
+---
+title: "Poster 36 — Protection from Kala-azar Is Essential"
+subtitle: "Kalazaar Se Bachav Hai Zaroori, Ghar Ka Keetnashak Se Chhidkav Karvayein Poori — Indoor Residual Spraying"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What's On This Poster**
+An NVBDCP (National Vector Borne Disease Control Programme, Ministry of Health & Family Welfare, Government of India) poster urging households in kala-azar-endemic areas to get their home completely sprayed with insecticide. It names the sandfly's favourite indoor hiding places — damp wall cracks, dark corners, rodent burrows, toilets, cattle sheds — and gives clear do's and don'ts for the spraying process itself.
+
+**Epidemiological Background**
+Kala-azar (visceral leishmaniasis) is fatal in over 95% of untreated cases (WHO). India carried about 18% of the global burden in 2020, concentrated in Bihar, Jharkhand, West Bengal, and Uttar Pradesh. National case counts fell from 77,102 (1992) to 599 (2023); India reached WHO's elimination incidence threshold (under 1 case per 10,000 population per block) by December 2023 and is now in the 3-year consolidation phase required before formal WHO validation — unlike Bangladesh, already validated in October 2023.
+
+**Agent, Vector, and Transmission**
+The parasite is *Leishmania donovani*. The sandfly *Phlebotomus argentipes* is India's only known vector. Transmission here is person-to-person via sandfly bite (no animal reservoir), peaking June-October when sandfly density is highest.
+
+**Why Indoor Spraying, and How to Do It Right**
+Indoor residual spraying remains India's most important kala-azar vector-control tool; the programme switched from DDT to alpha-cypermethrin 5% wettable powder after sandflies developed DDT resistance. Spray the inner walls of all rooms, the kitchen, prayer room, toilet, and cattle shed. Before spraying: clear out household items or cover anything too heavy to move, and cooperate fully with the spray team. After spraying: do not whitewash, paint, plaster, or lime-wash the walls for at least 2.5 months, or the insecticide is stripped off before it finishes working.
+
+**Diagnosis and Treatment**
+Diagnosis combines clinical signs (prolonged fever, enlarged spleen) with the rK39 rapid test. India's first-line treatment is a single intravenous dose of liposomal amphotericin B (10 mg/kg), a major simplification over older multi-day regimens; second-line options include miltefosine plus paromomycin. 5-10% of treated Indian patients develop post-kala-azar dermal leishmaniasis (PKDL), which needs its own treatment since it can itself sustain transmission.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**इस पोस्टर में क्या है**
+राष्ट्रीय कीट जनित रोग नियंत्रण कार्यक्रम, स्वास्थ्य एवं परिवार कल्याण मंत्रालय, भारत सरकार का एक पोस्टर, जो कालाज़ार-प्रभावित क्षेत्रों के घरों से घर में पूर्ण रूप से कीटनाशक छिड़कवाने का आग्रह करता है। इसमें बालू मक्खी के पसंदीदा छिपने के स्थान बताए गए हैं — नम दीवार की दरारें, अंधेरी जगहें, कृंतक बिल, शौचालय, गौशाला — तथा छिड़काव प्रक्रिया के लिए स्पष्ट करणीय व अकरणीय बातें दी गई हैं।
+
+**महामारी विज्ञान पृष्ठभूमि**
+कालाज़ार (विसरल लीशमैनियासिस) बिना इलाज के 95 प्रतिशत से अधिक मामलों में घातक होता है (विश्व स्वास्थ्य संगठन)। भारत में 2020 में वैश्विक बोझ का लगभग 18 प्रतिशत हिस्सा था, मुख्यतः बिहार, झारखंड, पश्चिम बंगाल, तथा उत्तर प्रदेश में केंद्रित। राष्ट्रीय मामलों की संख्या 1992 के 77,102 से घटकर 2023 में 599 रह गई; भारत ने दिसंबर 2023 तक विश्व स्वास्थ्य संगठन की उन्मूलन सीमा (प्रखंड स्तर पर प्रति 10,000 जनसंख्या पर 1 से कम मामला) प्राप्त कर ली, और अब औपचारिक मान्यता से पहले आवश्यक 3 वर्ष के समेकन चरण में है — जबकि बांग्लादेश को यह मान्यता अक्टूबर 2023 में ही मिल चुकी है।
+
+**एजेंट, वाहक, तथा संचरण**
+परजीवी लीशमैनिया डोनोवानी है। बालू मक्खी फ्लेबोटोमस आर्जेंटाइप्स भारत का एकमात्र ज्ञात वाहक है। यहां संचरण व्यक्ति-से-व्यक्ति, बालू मक्खी के काटने से होता है (कोई पशु-भंडार नहीं), और जून से अक्टूबर के बीच सबसे अधिक होता है, जब बालू मक्खी का घनत्व सबसे ऊंचा होता है।
+
+**घर के भीतर छिड़काव क्यों, और इसे सही तरीके से कैसे करें**
+घर के भीतर कीटनाशक का छिड़काव भारत के कालाज़ार वेक्टर-नियंत्रण का सबसे महत्वपूर्ण उपाय बना हुआ है; बालू मक्खियों में डीडीटी-प्रतिरोध विकसित होने के बाद कार्यक्रम ने अल्फा-साइपरमेथ्रिन 5 प्रतिशत वेटेबल पाउडर अपनाया। घर के सभी कमरों की भीतरी दीवारों, रसोई घर, पूजा घर, शौचालय, तथा गौशाला में छिड़काव करवाएं। छिड़काव से पहले: घर का सामान हटा दें या जो भारी सामान हटाया न जा सके उसे ढक दें, तथा छिड़काव दल का पूरा सहयोग करें। छिड़काव के बाद: कम से कम ढाई महीने तक दीवारों पर पुताई, पेंट, प्लास्टर, या चूना न करें, वरना कीटनाशक असर दिखाने से पहले ही हट जाता है।
+
+**निदान एवं उपचार**
+निदान में लंबे समय तक बुखार व तिल्ली बढ़ने जैसे नैदानिक लक्षणों के साथ-साथ आरके-39 रैपिड टेस्ट शामिल है। भारत का प्रथम-पंक्ति उपचार एक ही खुराक में शिरा के माध्यम से लिपोसोमल एम्फोटेरिसिन बी (10 मिलीग्राम प्रति किलोग्राम) है, जो पुराने कई-दिन वाले उपचार की तुलना में एक बड़ी सरलता है; द्वितीय-पंक्ति विकल्पों में मिल्टेफ़ोसीन व पैरोमोमाइसिन का संयोजन शामिल है। भारतीय उपमहाद्वीप में इलाज किए गए 5 से 10 प्रतिशत रोगियों में पोस्ट-कालाज़ार डर्मल लीशमैनियासिस विकसित होती है, जिसके लिए अलग उपचार ज़रूरी है क्योंकि यह स्वयं संचरण जारी रख सकती है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Leishmaniasis* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/leishmaniasis>
+- WHO (29 Jul 2021). *Visceral leishmaniasis elimination: India gears up to overcome last-mile challenges.* <https://www.who.int/news/item/29-07-2021-visceral-leishmaniasis-elimination-india-gears-up-to-overcome-last-mile-challenges>
+- NVBDCP, MoHFW, GoI. *National Road Map for Kala-azar Elimination* (2014). <https://ncvbdc.mohfw.gov.in/Doc/Road-map-KA_2014.pdf>
+- NVBDCP, MoHFW, GoI. *Operational Guidelines on Kala-azar Elimination* (2015). <https://ncvbdc.mohfw.gov.in/Doc/opertional-guideline-KA-2015.pdf>
+- NVBDCP, MoHFW, GoI. *Guidelines on Vector Control in Kala-azar Elimination.* <https://nvbdcp.gov.in/Doc/Guidelines-Vector-Control-KA-Elimination-FINAL.pdf>
+
+**Fact-check note:** India reached WHO's kala-azar elimination incidence threshold in December 2023, but had not yet completed the required 3-year consolidation phase for formal WHO validation as of the sources checked (unlike Bangladesh, validated October 2023) — this distinction is kept explicit here rather than claiming India has already been validated. The poster's own campaign content (spraying do's and don'ts) is presented as NVBDCP's own guidance; the single-dose liposomal amphotericin B first-line regimen is confirmed against NVBDCP's 2015 operational guideline, which may since have been updated.
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical or official vector-control guidance.*

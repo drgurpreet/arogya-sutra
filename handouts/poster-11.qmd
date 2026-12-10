@@ -1,0 +1,70 @@
+---
+title: "Poster 11 — Alcohol Consumption & NCDs"
+subtitle: "Risks, Prevention, and Where to Get Help"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+Harmful alcohol use is a major global public-health problem, not just a personal habit. WHO estimates about 2.6 million deaths a year are attributable to alcohol (4.7% of all deaths, 2019 data), and about 400 million people aged 15 and over live with an alcohol use disorder. In the United States, CDC estimates excessive alcohol use causes roughly 178,000 deaths a year. There is no amount of alcohol confirmed to be fully free of risk.
+
+**Epidemiological Triad / Web of Causation**
+Agent: ethanol itself — a toxin and a confirmed carcinogen that affects nearly every organ system. Host: age, body weight, pregnancy status, pre-existing liver or mental-health conditions, and individual variation in alcohol metabolism. Environment: price and availability of alcohol, social and workplace drinking norms, advertising, and peer pressure. Harm scales with both how much is drunk per occasion (binge patterns) and total lifetime exposure.
+
+**Risk Factors & Outcomes** — mapped to this poster's listed risks
+Road accidents: alcohol is a leading contributor to road-traffic deaths worldwide (WHO). Depression: heavy drinking and depression commonly co-occur and can worsen each other (CDC). Cancer: alcohol is a confirmed carcinogen linked to cancers of the breast, liver, mouth/throat, oesophagus, and colorectum; alcohol-attributable cancers caused an estimated 401,000 deaths worldwide in 2019 (WHO). Brain damage: excessive drinking impairs memory and coordination and raises long-term risk of cognitive decline (CDC). Birth defects: no amount of alcohol is known to be safe in pregnancy — drinking during pregnancy can cause lifelong fetal alcohol spectrum disorders (CDC). Diabetes: this link is dose-dependent — sustained heavy drinking raises type 2 diabetes risk, though some studies find a different pattern at light intake; the poster's "excess" framing matches the heavy-drinking evidence. Liver cirrhosis: sustained heavy drinking can progress from fatty liver through hepatitis and fibrosis to cirrhosis (CDC).
+
+**Primary Prevention**
+As the poster states, the only fully protective step is to avoid alcohol. Where drinking occurs, never drink before driving or during pregnancy, and avoid binge-drinking patterns. Population-level measures that reduce harm include pricing and taxation policy, restricting availability and advertising, and routine alcohol screening with brief intervention in primary care (WHO, CDC).
+
+**Early Diagnosis & Treatment**
+Warning signs of harmful use include craving, loss of control over drinking, withdrawal symptoms, and continuing to drink despite clear harm. Simple screening tools used in primary care (such as the AUDIT questionnaire) help catch harmful drinking early. Counselling, peer-support groups, and de-addiction services are available — concerned personnel or family can approach the Station Health Organisation or a de-addiction centre for help.
+
+**Sources:** full citation list in the Hindi section below applies here too; see the Detailed Explanation page on the website for clickable links.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+हानिकारक शराब सेवन केवल व्यक्तिगत आदत नहीं, एक बड़ी वैश्विक सार्वजनिक स्वास्थ्य समस्या है। विश्व स्वास्थ्य संगठन के अनुसार हर साल लगभग 2.6 करोड़ मौतें शराब से जुड़ी हैं (सभी मौतों का 4.7%, 2019 आंकड़े), और 15 वर्ष से अधिक आयु के लगभग 40 करोड़ लोग शराब उपयोग विकार से ग्रस्त हैं। अमेरिका में सीडीसी के अनुसार अत्यधिक शराब सेवन से हर साल लगभग 1,78,000 मौतें होती हैं। शराब की कोई भी मात्रा पूरी तरह जोखिम-मुक्त नहीं मानी जाती।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+एजेंट: एथनॉल स्वयं — एक विष और सिद्ध कैंसरकारी तत्व जो लगभग हर अंग प्रणाली को प्रभावित करता है। होस्ट: आयु, शरीर का वज़न, गर्भावस्था, पहले से मौजूद लिवर या मानसिक स्वास्थ्य समस्याएं, और शराब चयापचय में व्यक्तिगत अंतर। वातावरण: शराब की कीमत व उपलब्धता, सामाजिक व कार्यस्थल की पीने की आदतें, विज्ञापन, और साथियों का दबाव। नुकसान दोनों पर निर्भर करता है — एक बार में पी गई मात्रा और जीवनभर का कुल सेवन।
+
+**जोखिम कारक एवं परिणाम**
+सड़क दुर्घटनाएं: शराब दुनिया भर में सड़क हादसों से होने वाली मौतों का प्रमुख कारण है (विश्व स्वास्थ्य संगठन)। अवसाद: अत्यधिक शराब सेवन और अवसाद अक्सर साथ होते हैं और एक-दूसरे को बढ़ाते हैं (सीडीसी)। कैंसर: शराब एक सिद्ध कैंसरकारी तत्व है जो स्तन, लिवर, मुख/गले, भोजन-नली और बड़ी आंत के कैंसर से जुड़ा है; 2019 में विश्व भर में शराब-संबंधी कैंसर से अनुमानित 4,01,000 मौतें हुईं (विश्व स्वास्थ्य संगठन)। दिमागी नुकसान: अत्यधिक शराब स्मरण-शक्ति व समन्वय को प्रभावित करती है और दीर्घकालिक मानसिक गिरावट का खतरा बढ़ाती है (सीडीसी)। जन्म-विकार: गर्भावस्था में कोई भी मात्रा सुरक्षित नहीं — इससे बच्चे में स्थायी भ्रूण-अल्कोहल विकार हो सकते हैं (सीडीसी)। मधुमेह: यह संबंध मात्रा पर निर्भर है — लंबे समय तक अत्यधिक सेवन टाइप-2 मधुमेह का खतरा बढ़ाता है, पोस्टर का अत्यधिक सेवन वाला कथन इसी प्रमाण से मेल खाता है। लिवर सिरोसिस: लंबे समय तक अत्यधिक सेवन फैटी लिवर से होते हुए हेपेटाइटिस, फाइब्रोसिस और सिरोसिस तक पहुंच सकता है (सीडीसी)।
+
+**प्राथमिक रोकथाम**
+जैसा पोस्टर कहता है, सबसे सुरक्षित उपाय शराब से पूरी तरह दूर रहना है। यदि सेवन हो भी, तो गाड़ी चलाने से पहले या गर्भावस्था में कभी न पिएं, और अधिक मात्रा में एक साथ पीने से बचें। सामुदायिक स्तर पर कर-नीति, उपलब्धता व विज्ञापन पर रोक, तथा प्राथमिक स्वास्थ्य केंद्रों में नियमित जांच व संक्षिप्त परामर्श नुकसान कम करते हैं।
+
+**समय रहते पहचान एवं उपचार**
+हानिकारक सेवन के संकेत: तीव्र इच्छा, पीने पर नियंत्रण खोना, छोड़ने पर बेचैनी के लक्षण, और स्पष्ट नुकसान के बावजूद पीना जारी रखना। प्राथमिक स्वास्थ्य केंद्रों में सरल जांच (जैसे ऑडिट प्रश्नावली) हानिकारक सेवन को समय रहते पकड़ने में मदद करती है। परामर्श, सहायता समूह, और नशा-मुक्ति सेवाएं उपलब्ध हैं — चिंतित कार्मिक या परिवार स्टेशन स्वास्थ्य संगठन या नशा-मुक्ति केंद्र से सहायता ले सकते हैं।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Alcohol* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/alcohol>
+- WHO. *Global status report on alcohol and health and treatment of substance use disorders* (2024). <https://www.who.int/publications/i/item/9789240096745>
+- CDC. *Alcohol Use and Your Health.* <https://www.cdc.gov/alcohol/about-alcohol-use/index.html>
+- CDC. *Facts About Excessive Drinking.* <https://www.cdc.gov/drink-less-be-your-best/facts-about-excessive-drinking/>
+- CDC. *About Alcohol Use During Pregnancy.* <https://www.cdc.gov/alcohol-pregnancy/about/>
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice.*

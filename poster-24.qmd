@@ -1,0 +1,186 @@
+---
+title: "Breast Health Awareness"
+subtitle: "Myths and Facts — Know the Warning Signs"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-ribbon"></i>
+<span class="icon-caption">Breast cancer awareness</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-24.png){fig-alt="Poster: Breast Health Awareness Message — identify the symptoms of breast cancer — Ministry of Health and Family Welfare, Government of India, scans/museum.pdf, page 24 — Station Health Organization, SMC 2 Wing Air Force" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-24-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-24-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** This poster has a whole wheel of breast-cancer warning signs. Why so many?
+
+**Expert:** Because breast cancer can show up in very different ways, not just as a lump.
+
+**Student:** What changes should actually worry someone?
+
+**Expert:** A new lump, skin dimpling, a nipple pulling inward, or unusual discharge.
+
+**Student:** What about pain?
+
+**Expert:** Pain alone is less common, but one spot that hurts and doesn't settle shouldn't be ignored.
+
+**Student:** What does the poster mean by skin like orange peel?
+
+**Expert:** When breast skin turns thick and pitted, like an orange's surface, that's a warning sign too.
+
+**Student:** What should someone do if they notice any of this?
+
+**Expert:** See a doctor right away for a clinical breast exam. Don't wait it out.
+
+**Student:** Is there a routine check-up schedule too, even without symptoms?
+
+**Expert:** This poster recommends periodic clinical exams from age thirty, plus checking your own breasts every month.
+
+**Student:** So what's the one big takeaway?
+
+**Expert:** Early detection saves lives. Don't ignore what your body is telling you.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-24-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-24-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** इस पोस्टर में स्तन कैंसर के इतने सारे चेतावनी संकेत क्यों दिखाए गए हैं?
+
+**विशेषज्ञ:** क्योंकि स्तन कैंसर कई अलग-अलग तरीकों से दिख सकता है, सिर्फ गांठ से नहीं।
+
+**छात्रा:** किन बदलावों पर असल में ध्यान देना चाहिए?
+
+**विशेषज्ञ:** नई गांठ, चमड़ी का सिकुड़ना, निप्पल का अंदर खिंचना, या असामान्य स्राव।
+
+**छात्रा:** संतरे के छिलके जैसी चमड़ी का क्या मतलब है?
+
+**विशेषज्ञ:** जब स्तन की चमड़ी मोटी और गड्ढेदार हो जाए, संतरे की सतह जैसी, यह भी एक चेतावनी संकेत है।
+
+**छात्रा:** अगर कोई यह लक्षण देखे तो क्या करे?
+
+**विशेषज्ञ:** तुरंत डॉक्टर से मिलें और क्लिनिकल स्तन जांच करवाएं, इंतज़ार न करें।
+
+**छात्रा:** क्या बिना लक्षण के भी कोई नियमित जांच की सलाह है?
+
+**विशेषज्ञ:** यह पोस्टर तीस वर्ष की उम्र से समय-समय पर क्लिनिकल जांच और हर महीने खुद जांच की सलाह देता है।
+
+**छात्रा:** तो सबसे बड़ी सीख क्या है?
+
+**विशेषज्ञ:** जल्दी पहचान जान बचाती है। अपने शरीर के संकेतों को नज़रअंदाज़ न करें।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-24.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- Breast cancer is the **most common cancer in women** in most countries worldwide.
+- WHO estimates about **2.4 million women** were diagnosed and **694,000 died** from breast cancer globally in **2024**.
+- About **80%** of cases occur in women with no modifiable risk factor other than being female and over 40.
+- In India, breast cancer is now the leading cancer among women, and late-stage detection remains a major driver of poor outcomes.
+
+**Epidemiological Triad / Web of Causation**
+
+- **Agent:** abnormal cell growth in breast tissue, driven by genetic (e.g. *BRCA1/BRCA2/PALB2* mutations), hormonal, and lifestyle factors.
+- **Host:** age (risk rises sharply over 40), reproductive history, family history.
+- **Environment:** obesity, harmful alcohol use, tobacco use, postmenopausal hormone therapy, and low awareness/limited screening access in some settings — all raise population-level risk or delay detection.
+
+**Risk Factors & Outcomes**
+
+- **Non-modifiable:** being female, increasing age, family history, inherited gene mutations.
+- **Modifiable:** obesity, alcohol use, tobacco use, physical inactivity, certain hormone therapies.
+- **Untreated/late-detected outcomes:** local spread to skin and underarm lymph nodes; distant spread to lungs, liver, bones, or brain — both linked to lower survival than early-stage disease.
+
+**Primary Prevention**
+
+- Maintain a healthy body weight and stay physically active.
+- Limit alcohol; avoid tobacco.
+- Discuss personal risk (including family history) with a doctor.
+- *Most risk factors aren't fully avoidable* — which is why awareness of warning signs and prompt care-seeking matter as much as prevention itself (WHO).
+
+**Early Diagnosis & Treatment**
+
+- **Know the warning signs** this poster lists: a new lump, change in breast size/shape, skin dimpling or puckering, skin like orange peel, nipple pulling inward, red scaly patches on the nipple, nipple discharge (yellow or bloody), unusual thickening, or persistent localized pain.
+- This poster recommends an **immediate clinical breast exam** if any of these appear, a **periodic clinical exam from age 30** onward, and a **monthly self-exam**.
+- WHO's global guidance stresses that **early diagnosis** — recognizing symptoms and seeking care promptly — saves lives even where mammographic screening isn't widely available.
+
+**Sources:** [WHO — Breast cancer (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/breast-cancer) · [National Health Mission, GoI — NPCDCS](https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1048&lid=604)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- स्तन कैंसर अधिकतर देशों में महिलाओं में **सबसे आम कैंसर** है।
+- विश्व स्वास्थ्य संगठन के अनुसार **2024** में विश्व भर में लगभग **24 लाख** महिलाओं में स्तन कैंसर पाया गया और **6.94 लाख** महिलाओं की मृत्यु हुई।
+- लगभग **80 प्रतिशत** मामलों में महिला होने और 40 वर्ष से अधिक उम्र के अलावा कोई अन्य जोखिम कारक नहीं पाया जाता।
+- भारत में स्तन कैंसर अब महिलाओं में सबसे आम कैंसर बन चुका है, और देर से पहचान होना खराब परिणाम का मुख्य कारण है।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- **एजेंट:** स्तन ऊतक में असामान्य कोशिका वृद्धि, जो आनुवंशिक (जैसे *बीआरसीए1/बीआरसीए2/पीएएलबी2* उत्परिवर्तन), हार्मोनल, और जीवनशैली कारकों से प्रभावित होती है।
+- **होस्ट:** आयु (40 के बाद जोखिम तेज़ी से बढ़ता है), प्रजनन इतिहास, पारिवारिक इतिहास।
+- **वातावरण:** मोटापा, अत्यधिक शराब सेवन, तंबाकू सेवन, रजोनिवृत्ति के बाद हार्मोन चिकित्सा, और कुछ स्थानों पर कम जागरूकता व सीमित जांच सुविधा।
+
+**जोखिम कारक एवं परिणाम**
+
+- **अपरिवर्तनीय:** महिला होना, बढ़ती उम्र, पारिवारिक इतिहास, आनुवंशिक उत्परिवर्तन।
+- **परिवर्तनीय:** मोटापा, शराब सेवन, तंबाकू सेवन, शारीरिक निष्क्रियता, कुछ हार्मोन चिकित्साएं।
+- **अनुपचारित/देर से पहचाने गए परिणाम:** चमड़ी और बगल की लसीका ग्रंथियों तक स्थानीय फैलाव; फेफड़ों, यकृत, हड्डियों या मस्तिष्क तक दूर का फैलाव — दोनों ही प्रारंभिक अवस्था की तुलना में कम जीवित रहने की दर से जुड़े हैं।
+
+**प्राथमिक रोकथाम**
+
+- स्वस्थ शारीरिक वज़न बनाए रखें और शारीरिक रूप से सक्रिय रहें।
+- शराब सीमित करें; तंबाकू से बचें।
+- अपने व्यक्तिगत जोखिम (पारिवारिक इतिहास सहित) पर डॉक्टर से चर्चा करें।
+- *अधिकतर जोखिम कारकों से पूरी तरह बचना संभव नहीं है* — इसलिए चेतावनी संकेतों की जागरूकता और समय पर इलाज कराना रोकथाम जितना ही महत्वपूर्ण है (विश्व स्वास्थ्य संगठन)।
+
+**समय रहते पहचान एवं उपचार**
+
+- इस पोस्टर में बताए गए **चेतावनी संकेत** पहचानें: नई गांठ, स्तन के आकार में बदलाव, चमड़ी का सिकुड़ना, संतरे के छिलके जैसी चमड़ी, निप्पल का अंदर खिंचना, निप्पल पर लाल पपड़ीदार चकत्ते, निप्पल से स्राव (पीला या खूनी), असामान्य मोटापन, या एक ही जगह लगातार दर्द।
+- यह पोस्टर सुझाव देता है कि इनमें से कोई भी संकेत दिखे तो **तुरंत क्लिनिकल स्तन जांच** करवाएं, **तीस वर्ष की उम्र से समय-समय पर क्लिनिकल जांच** करवाएं, और **हर महीने स्वयं जांच** करें।
+- विश्व स्वास्थ्य संगठन का वैश्विक मार्गदर्शन बताता है कि लक्षणों को पहचानना और समय पर इलाज कराना जान बचाता है, भले ही मैमोग्राफी जांच हर जगह उपलब्ध न हो।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन का स्तन कैंसर तथ्य पत्रक, राष्ट्रीय स्वास्थ्य मिशन (एनपीसीडीसीएस) — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::
+
+::: {.callout-caution collapse="true" title="Note on sourcing"}
+This poster's recommended clinical-breast-exam interval (every 5 years from
+age 30) is presented here as the poster's own content. It could not be
+independently traced to a specific public Government of India screening
+guideline document during fact-checking — WHO's own breast cancer fact sheet
+does not give a specific CBE interval, emphasizing early *diagnosis*
+(symptom awareness + prompt care-seeking) over scheduled screening in
+settings where mammography isn't widely available. The podcast audio is
+synthesized speech (macOS text-to-speech), not a studio recording. No
+official short video was found and verified for this specific topic, so
+none is linked here.
+:::

@@ -1,0 +1,69 @@
+---
+title: "Poster 27 — Small Tricks, Freedom from Malaria and Dengue"
+subtitle: "Chhoti-Chhoti Yukti, Malaria va Dengue se Mukti — Mosquito Breeding-Site Elimination"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What's On This Poster**
+An NVBDCP (National Vector Borne Disease Control Programme, Ministry of Health & Family Welfare, Government of India) "wrong vs. right" visual guide showing three everyday mosquito-breeding sites around the home, and how to fix each one: scattered tires collecting rainwater, standing water around a hand pump, and an uncovered water-storage pot.
+
+**Epidemiological Background**
+Both malaria (*Anopheles* mosquitoes) and dengue (*Aedes* mosquitoes) need standing water to breed — the aquatic larval stage cannot develop without it. NVBDCP's own guidance calls removing or permanently altering these breeding sites "source reduction," and flags household water-storage containers, scattered tires, and water pooling around hand pumps and other fittings as classic peri-domestic breeding habitats in both urban and rural India.
+
+**The Three Fixes Shown**
+*Tires:* loose, scattered tires collect rainwater and become a mosquito nursery — stack and store them under cover instead, so they can't hold water at all. *Hand pumps:* water pooling around the base breeds mosquitoes — building a proper cement platform and drain around it stops water from collecting. *Water pots:* an open storage pot is exactly where *Aedes* mosquitoes lay eggs — a tightly fitting lid, kept on at all times, removes the breeding site entirely.
+
+**Why Source Reduction Comes First**
+NVBDCP guidance treats breeding-site elimination as the first line of vector control, ahead of chemical methods — it is cheap, has a lasting effect once done, and needs little ongoing maintenance compared with repeated spraying. It works alongside (not instead of) other measures such as indoor residual spraying and insecticide-treated bed nets.
+
+**Primary Prevention & Programme Context**
+India's National Strategic Plan for Malaria Elimination targets zero indigenous malaria cases, with the government's stated goal of 2027; the campaign slogan on this poster, *"Hamne Thana Hai, Malaria Mitana Hai"* ("We have resolved to eliminate malaria"), is drawn from this NVBDCP elimination campaign. For more information or to report a suspected breeding site, the poster directs readers to their nearest health worker or health centre.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**इस पोस्टर में क्या है**
+राष्ट्रीय कीट जनित रोग नियंत्रण कार्यक्रम (एनवीबीडीसीपी), स्वास्थ्य एवं परिवार कल्याण मंत्रालय, भारत सरकार का एक गलत बनाम सही चित्र मार्गदर्शक, जो घर के आसपास मच्छर पनपने की तीन आम जगहें और उन्हें ठीक करने का तरीका दिखाता है: बारिश का पानी जमा करने वाले बिखरे टायर, हैंड पंप के आस-पास जमा पानी, और बिना ढका पानी का बर्तन।
+
+**महामारी विज्ञान पृष्ठभूमि**
+मलेरिया (एनोफ़िलीज़ मच्छर) और डेंगू (एडीज़ मच्छर) दोनों को पनपने के लिए ठहरा पानी चाहिए — बिना इसके इनका लार्वा चरण विकसित नहीं हो सकता। एनवीबीडीसीपी के अपने दिशा-निर्देश मच्छर पनपने की जगहों को हटाने या स्थायी रूप से बदलने को स्रोत न्यूनीकरण कहते हैं, और घरों में पानी के बर्तन, बिखरे टायर, तथा हैंड पंप व अन्य फिटिंग के आस-पास जमा पानी को शहरी व ग्रामीण भारत दोनों में घर के आस-पास मच्छर पनपने की आम जगहें बताते हैं।
+
+**दिखाए गए तीन समाधान**
+*टायर:* बिखरे पड़े टायरों में बारिश का पानी जमा होता है और वे मच्छरों की नर्सरी बन जाते हैं — इसके बजाय इन्हें ढककर इस तरह जमा करें कि पानी बिल्कुल न ठहर सके। *हैंड पंप:* इसके आधार के आसपास पानी जमा होने से मच्छर पनपते हैं — वहां पक्का फ़र्श व नाली बनाने से पानी जमा होना रुक जाता है। *पानी के बर्तन:* खुला बर्तन ठीक वही जगह है जहां एडीज़ मच्छर अंडे देते हैं — बर्तन को हमेशा कसकर ढककर रखने से यह जगह पूरी तरह समाप्त हो जाती है।
+
+**स्रोत न्यूनीकरण को प्राथमिकता क्यों**
+एनवीबीडीसीपी के दिशा-निर्देश मच्छर पनपने की जगहें हटाने को रासायनिक तरीकों से पहले, वेक्टर नियंत्रण की पहली कड़ी मानते हैं — यह सस्ता है, एक बार करने पर इसका असर लंबे समय तक रहता है, और बार-बार छिड़काव की तुलना में इसमें बहुत कम रखरखाव चाहिए। यह अन्य उपायों जैसे घर के भीतर कीटनाशक छिड़काव और कीटनाशक-युक्त मच्छरदानी के साथ मिलकर काम करता है, उनकी जगह नहीं लेता।
+
+**प्राथमिक रोकथाम एवं कार्यक्रम संदर्भ**
+भारत की राष्ट्रीय मलेरिया उन्मूलन रणनीतिक योजना का लक्ष्य शून्य स्वदेशी मलेरिया मामले हैं, सरकार द्वारा घोषित 2027 तक के लक्ष्य के साथ; इस पोस्टर का नारा, हमने ठाना है, मलेरिया मिटाना है, इसी एनवीबीडीसीपी उन्मूलन अभियान से लिया गया है। अधिक जानकारी के लिए, या मच्छर पनपने की किसी संभावित जगह की सूचना देने के लिए, पोस्टर पाठकों को अपने नज़दीकी स्वास्थ्यकर्मी या स्वास्थ्य केंद्र से संपर्क करने को कहता है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- National Centre for Vector Borne Diseases Control (NCVBDC/NVBDCP), MoHFW, GoI. *Guidelines for Source Reduction.* <https://ncvbdc.mohfw.gov.in/Doc/Guidelines%20for%20source%20reduction.pdf>
+- NCVBDC/NVBDCP, MoHFW, GoI. *National Strategic Plan for Malaria Elimination 2023-27.* <https://ncvbdc.mohfw.gov.in/Doc/National-Strategic-Plan-Malaria-2023-27.pdf>
+- WHO. *Promoting dengue vector surveillance and control.* <https://www.who.int/activities/promoting-dengue-vector-surveillance-and-control>
+- WHO India. *National Strategic Plan for Malaria Elimination (2017-22) launched.* <https://www.who.int/india/news/detail/11-07-2017-national-strategic-plan-for-malaria-elimination-(2017-22)-launched>
+
+**Fact-check note:** the campaign's stated malaria-elimination target year is reported differently across sources — the official National Strategic Plan text covers 2017-22 (eliminating Category 1 districts by 2020, Category 2 by 2022), while a 2027 target comes from a ministerial statement at the plan's 2017 launch and is reaffirmed in programme materials through the National Strategic Plan for Malaria Elimination 2023-27. Both figures are presented above with their distinct origin rather than merged into a single unverified number.
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for official vector-control guidance.*

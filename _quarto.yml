@@ -3,20 +3,92 @@ project:
   output-dir: .
 
 website:
-  title: "arogya_website"
+  title: "SHO Health Museum"
   navbar:
     left:
       - href: index.qmd
-        text: Home
-      - about.qmd
+        text: Preface
+      - href: about.qmd
+        text: About
+      - text: Posters
+        menu:
+          - href: poster-01.qmd
+            text: "Say No to Drugs"
+          - href: poster-02.qmd
+            text: "What Is Health?"
+          - href: poster-03.qmd
+            text: "Suicide Prevention"
+          - href: poster-04.qmd
+            text: "Physical Activity"
+          - href: poster-05.qmd
+            text: "Components of Physical Fitness"
+          - href: poster-06.qmd
+            text: "Invisible Fat in Food"
+          - href: poster-07.qmd
+            text: "Vegetarian Balanced Diet for Women"
+          - href: poster-08.qmd
+            text: "Dengue — Information for Travellers"
+          - href: poster-09.qmd
+            text: "Biomedical Waste Segregation"
+          - href: poster-10.qmd
+            text: "Know The Risks"
+          - href: poster-11.qmd
+            text: "Alcohol Consumption & NCDs"
+          - href: poster-12.qmd
+            text: "Tobacco Use & NCDs"
+          - href: poster-13.qmd
+            text: "Non-Communicable Diseases (NCDs)"
+          - href: poster-14.qmd
+            text: "Rational Antibiotic Use"
+          - href: poster-15.qmd
+            text: "Patient Safety"
+          - href: poster-16.qmd
+            text: "Antibiotics & the Microbiome"
+          - href: poster-17.qmd
+            text: "Waist Circumference Matters"
+          - href: poster-18.qmd
+            text: "Ideal Body Weight"
+          - href: poster-19.qmd
+            text: "Distributing Your Exercise Throughout the Day"
+          - href: poster-20.qmd
+            text: "High Blood Pressure"
+          - href: poster-21.qmd
+            text: "Keep Your Child's Smile Healthy"
+          - href: poster-22.qmd
+            text: "How to Hand Wash"
+          - href: poster-23.qmd
+            text: "Myths and Facts on Menstruation"
+          - href: poster-24.qmd
+            text: "Breast Health Awareness"
+          - href: poster-25.qmd
+            text: "Breastfeeding"
+          - href: poster-26.qmd
+            text: "Know the Facts About Gynecologic Cancer"
+          - href: poster-27.qmd
+            text: "Small Tricks, Freedom from Malaria and Dengue"
+          - href: poster-28.qmd
+            text: "Where Water Collects, Mosquitoes Will Breed"
+          - href: poster-29.qmd
+            text: "Use an Insecticide-Treated Mosquito Net"
+          - href: poster-30.qmd
+            text: "Dengue and Severe Dengue"
+          - href: poster-31.qmd
+            text: "Where Water Stays, Mosquitoes Breed"
+          - href: poster-32.qmd
+            text: "Influenza A (H1N1)"
+          - href: poster-33.qmd
+            text: "TB Harega, Desh Jeetega"
+          - href: poster-34.qmd
+            text: "Nipah Virus Disease"
+          - href: poster-35.qmd
+            text: "Could It Be Scrub Typhus?"
+          - href: poster-36.qmd
+            text: "Protection from Kala-azar"
+          - href: poster-37.qmd
+            text: "Rabies"
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: cosmo
     css: styles.css
     toc: true
-
-
-

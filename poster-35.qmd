@@ -1,0 +1,199 @@
+---
+title: "Acute Febrile Illness? Could It Be Scrub Typhus?"
+subtitle: "Recognition, Diagnosis & Treatment of a Common Indian Rickettsial Fever"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-bug"></i>
+<span class="icon-caption">Mite-borne rickettsial fever</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-35.png){fig-alt="Poster: Acute febrile illness? Could it be Scrub Typhus? — scans/museum.pdf, page 35 — Ministry of Health & Family Welfare, Government of India" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-35-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-35-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** What is scrub typhus?
+
+**Expert:** It's an infection from a bacterium called Orientia tsutsugamushi, spread by the bite of a tiny mite larva.
+
+**Student:** How common is it in India?
+
+**Expert:** Quite common. In some regions it causes up to half of all unexplained fevers reaching hospitals.
+
+**Student:** Who's most at risk?
+
+**Expert:** Farmers, orchard workers, and anyone visiting bushy or grassy mite habitats.
+
+**Student:** How would I know if I have it?
+
+**Expert:** Fever lasting more than five days, plus a dark scab called an eschar at the bite site.
+
+**Student:** Is it serious if untreated?
+
+**Expert:** Yes, it can damage the lungs, brain, or heart without treatment.
+
+**Student:** How is it treated?
+
+**Expert:** Doxycycline or azithromycin, with the exact dose set by age, weight, and pregnancy.
+
+**Student:** How can I protect myself?
+
+**Expert:** Cover up in bushy areas, use a mite repellent, and avoid sleeping on the ground outdoors.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-35-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-35-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** स्क्रब टाइफस क्या है?
+
+**विशेषज्ञ:** यह ओरिएंशिया त्सुत्सुगामुशी नामक जीवाणु से होने वाला संक्रमण है, जो एक छोटे माइट लार्वा के काटने से फैलता है।
+
+**छात्रा:** भारत में यह कितना आम है?
+
+**विशेषज्ञ:** काफी आम है। कुछ क्षेत्रों में अस्पताल पहुंचने वाले आधे तक अस्पष्ट बुखार इसी के कारण होते हैं।
+
+**छात्रा:** किसे सबसे ज़्यादा खतरा है?
+
+**विशेषज्ञ:** किसानों, बाग-बगीचों में काम करने वालों, और झाड़ीदार या घास वाली जगहों पर जाने वालों को।
+
+**छात्रा:** मुझे कैसे पता चलेगा कि मुझे यह है?
+
+**विशेषज्ञ:** पांच दिन से ज़्यादा बुखार, और काटने की जगह पर एक काला पपड़ीदार घाव जिसे एस्कर कहते हैं।
+
+**छात्रा:** अगर इलाज न हो तो क्या यह गंभीर है?
+
+**विशेषज्ञ:** हाँ, बिना इलाज यह फेफड़ों, दिमाग़, या हृदय को नुकसान पहुंचा सकता है।
+
+**छात्रा:** इसका इलाज कैसे होता है?
+
+**विशेषज्ञ:** डॉक्सीसाइक्लिन या एज़िथ्रोमाइसिन से, खुराक उम्र, वज़न और गर्भावस्था के अनुसार तय होती है।
+
+**छात्रा:** मैं खुद को कैसे बचा सकता हूँ?
+
+**विशेषज्ञ:** झाड़ीदार इलाकों में पूरे कपड़े पहनें, माइट-रोधी दवा लगाएं, और बाहर ज़मीन पर सोने से बचें।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-35.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- Scrub typhus is caused by *Orientia tsutsugamushi*, an obligate intracellular bacterium, and is the **commonest rickettsial infection reported in India** (DHR-ICMR).
+- Reported from many Indian states — Jammu & Kashmir, Himachal Pradesh, Uttarakhand, Bihar, West Bengal, Meghalaya, Rajasthan, Maharashtra, Karnataka, Tamil Nadu, Kerala.
+- In some regions it accounts for **up to 50%** of undifferentiated fevers presenting to hospital.
+- Disease activity is seasonal, tracking mite activity, and is more common in rural populations.
+- Severe (organ-involvement) scrub typhus, if untreated, carries an average case-fatality of around **24%** (NCDC).
+
+**Epidemiological Triad / Web of Causation**
+
+- **Agent:** *Orientia tsutsugamushi*.
+- **Vector/reservoir chain:** infected larval mites ("chiggers", family *Trombiculidae*, e.g. *Leptotrombidium deliense*) feed on wild rodents, their natural reservoir; only the larval stage takes a blood meal, and humans are bitten accidentally while sharing the same habitat.
+- **Environment — "Mite Islands":** poorly maintained kitchen gardens, abandoned plantations, overgrown forest clearings, shrubby field/forest fringes, grassy fields, and river banks/sandy beaches — ecological patches that sustain the rodent-mite cycle. Mites are also found on the bodies of mice and rats.
+- **Host:** farmers, orchard/shrub-area workers, and anyone visiting these "mite island" habitats for work or recreation are most exposed.
+
+**Risk Factors & Outcomes**
+
+- Occupational exposure (farming, handling crops/straw, clearing vegetation) and recreational exposure (camping, hiking) in mite-infested terrain raise risk.
+- *Suspect scrub typhus* when acute undifferentiated fever lasts **5 days or more**, once malaria, dengue, and typhoid have been ruled out.
+- An **eschar** — a painless, dark scab-like lesion at the chigger-bite site — is seen in roughly 50-80% of patients, most often on the chest, abdomen, axilla, groin, or genitalia, and occasionally on the cheek, earlobe, or top of the foot; it is easily missed unless specifically looked for.
+- Other clinical clues: fever, chills, headache, body/muscle aches, enlarged lymph nodes, and a maculopapular rash.
+- Untreated disease can progress — usually in the second week — to interstitial pneumonia, meningoencephalitis, myocarditis, or other organ dysfunction.
+
+**Primary Prevention**
+
+- Wear fully covered clothing before visiting bushy or shrubby areas or undertaking farming work.
+- Apply a mite repellent such as **DEET** (diethyltoluamide) to exposed skin.
+- Apply a miticidal agent such as **benzyl benzoate** to clothing and bedding.
+- Avoid sleeping on the ground, and avoid going into mite-infested terrain where possible.
+- Treat the ground and vegetation around houses/hospitals with residual insecticides; remove shrubs and low vegetation around houses.
+- Control rodent populations and clean animal sheds regularly.
+- No vaccine exists — personal protection and environmental control remain the main defence.
+
+**Early Diagnosis & Treatment**
+
+- *Diagnosis:* the **Weil-Felix test** (a serological agglutination test) and **IgM ELISA** are used in India for presumptive/supportive diagnosis; **PCR** and isolation of *Orientia tsutsugamushi* provide molecular confirmation. (The CDC considers Weil-Felix insensitive and non-specific and does not recommend it — a notable difference from Indian primary-care practice.)
+- *Treatment* (DHR-ICMR national guideline, confirmed against the primary source) — start on clinical suspicion, without waiting for lab confirmation:
+  - **Adults above 45 kg:** doxycycline 200 mg/day in two divided doses for 7 days, **or** azithromycin 500 mg as a single daily dose for 5 days.
+  - **Children below 45 kg:** doxycycline 4.5 mg/kg body weight/day in two divided doses, **or** azithromycin 10 mg/kg as a single daily dose for 5 days.
+  - **Pregnant women:** azithromycin 500 mg as a single daily dose for 5 days — the drug of choice, since doxycycline is contraindicated in pregnancy (also avoided in children under 8 years).
+  - **Severe/complicated cases** (cardiac, pulmonary, renal, or central-nervous-system involvement): refer to a higher centre.
+- All presumptive and confirmed cases must be notified to the **District Surveillance Officer of IDSP** (India's Integrated Disease Surveillance Programme).
+
+**Sources:** [DHR-ICMR — Guidelines for Diagnosis & Management of Rickettsial Diseases in India, *Indian J Med Res* 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4510721/) · [NCDC, MoHFW — A Comprehensive Learning Guide: Scrub Typhus](https://ncdc.mohfw.gov.in/uploads/pdf/SCRUB%20TYPHUS_final%20LRP.pdf) · [CDC — Clinical Overview of Scrub Typhus](https://www.cdc.gov/typhus/hcp/clinical-overview/clinical-overview-of-scrub-typhus.html)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- स्क्रब टाइफस *ओरिएंशिया त्सुत्सुगामुशी* नामक जीवाणु से होता है, और भारत में **सबसे अधिक पाया जाने वाला रिकेट्सियल संक्रमण** है (डीएचआर-आईसीएमआर)।
+- जम्मू-कश्मीर, हिमाचल प्रदेश, उत्तराखंड, बिहार, पश्चिम बंगाल, मेघालय, राजस्थान, महाराष्ट्र, कर्नाटक, तमिलनाडु और केरल सहित कई राज्यों से रिपोर्ट किया गया है।
+- कुछ क्षेत्रों में अस्पताल पहुंचने वाले अस्पष्ट बुखार के मामलों में से **लगभग 50%** इसी के कारण होते हैं।
+- रोग का प्रकोप मौसमी होता है, माइट की सक्रियता पर निर्भर, और ग्रामीण आबादी में अधिक पाया जाता है।
+- बिना इलाज, अंग-प्रभावित गंभीर स्क्रब टाइफस में मृत्यु दर औसतन **लगभग 24%** है (एनसीडीसी)।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- **एजेंट:** ओरिएंशिया त्सुत्सुगामुशी।
+- **वाहक/आश्रय शृंखला:** संक्रमित माइट लार्वा ("चिगर", ट्रॉम्बिक्युलिडे कुल, जैसे लेप्टोट्रॉम्बिडियम डेलिएंस) जंगली चूहों को काटते हैं, जो इनके प्राकृतिक आश्रय हैं; केवल लार्वा अवस्था ही रक्त चूसती है, और मनुष्य उसी वातावरण में संयोगवश काटे जाते हैं।
+- **वातावरण — "माइट आइलैंड":** उपेक्षित किचन गार्डन, परती बागान, घने जंगल के साफ़ किए गए क्षेत्र, झाड़ीदार खेत/जंगल किनारे, घास के मैदान, और नदी तट/रेतीले समुद्र-तट — ऐसे पारिस्थितिक क्षेत्र जो चूहा-माइट चक्र को बनाए रखते हैं। माइट चूहों और चूहियों के शरीर पर भी पाए जाते हैं।
+- **होस्ट:** किसान, बाग-बगीचा/झाड़ी-सफाई करने वाले श्रमिक, और इन "माइट आइलैंड" क्षेत्रों में काम या भ्रमण हेतु जाने वाले सबसे अधिक जोखिम में हैं।
+
+**जोखिम कारक एवं परिणाम**
+
+- खेती, फसल/भूसा संभालने, झाड़ी-सफाई जैसे व्यावसायिक कार्य, और शिविर/पदयात्रा जैसी गतिविधियां माइट-ग्रस्त क्षेत्रों में जोखिम बढ़ाती हैं।
+- मलेरिया, डेंगू और टाइफाइड खारिज होने पर, **5 दिन या अधिक** बुखार बने रहने पर स्क्रब टाइफस का संदेह करें।
+- **एस्कर** — काटने की जगह पर एक दर्द-रहित काली पपड़ी जैसा घाव — लगभग 50-80% रोगियों में दिखता है, सबसे अधिक छाती, पेट, कांख, कमर, या जननांगों पर, और कभी-कभी गाल, कान की लोब, या पैर के ऊपरी हिस्से पर; ध्यान न दें तो आसानी से छूट जाता है।
+- अन्य संकेत: बुखार, ठंड लगना, सिरदर्द, बदन/मांसपेशियों में दर्द, सूजी हुई लसीका गांठें, और मैक्यूलोपैपुलर दाने।
+- बिना इलाज रोग सामान्यतः दूसरे सप्ताह में फेफड़ों की सूजन, मेनिंगोएन्सेफलाइटिस, मायोकार्डाइटिस, या अन्य अंग-विफलता तक बढ़ सकता है।
+
+**प्राथमिक रोकथाम**
+
+- झाड़ीदार क्षेत्रों में जाने या खेती का कार्य करने से पहले पूरी तरह ढके हुए कपड़े पहनें।
+- खुली त्वचा पर **डीईईटी** (डाइएथिलटॉलुएमाइड) जैसा माइट-रोधी रिपेलेंट लगाएं।
+- कपड़ों और बिस्तर पर **बेंज़िल बेंज़ोएट** जैसा एकारिसाइडल एजेंट लगाएं।
+- ज़मीन पर सोने से बचें, और जहां संभव हो माइट-ग्रस्त इलाकों में जाने से बचें।
+- घरों/अस्पतालों के आस-पास ज़मीन और वनस्पति पर अवशिष्ट कीटनाशक का उपयोग करें; घरों के आस-पास की झाड़ियां व निचली वनस्पति हटाएं।
+- कृंतक नियंत्रण करें और पशु-शालाओं की नियमित सफ़ाई करें।
+- कोई टीका उपलब्ध नहीं है — व्यक्तिगत सुरक्षा और वातावरण नियंत्रण ही मुख्य बचाव है।
+
+**समय रहते पहचान एवं उपचार**
+
+- *निदान:* भारत में अनुमानित/सहायक निदान हेतु **वील-फेलिक्स जांच** (एक सीरोलॉजिकल एग्लूटिनेशन जांच) और **आईजीएम एलिसा** उपयोग होती हैं; **पीसीआर** और जीवाणु का पृथक्करण आणविक पुष्टि देते हैं। (सीडीसी वील-फेलिक्स को असंवेदनशील व अविशिष्ट मानता है और इसकी सिफ़ारिश नहीं करता — भारतीय प्राथमिक देखभाल व्यवहार से एक उल्लेखनीय अंतर।)
+- *उपचार* (डीएचआर-आईसीएमआर राष्ट्रीय मार्गदर्शिका, मूल स्रोत से पुष्टि किया गया) — प्रयोगशाला पुष्टि की प्रतीक्षा किए बिना, नैदानिक संदेह होने पर ही उपचार शुरू करें:
+  - **45 किग्रा से अधिक वयस्क:** डॉक्सीसाइक्लिन 200 मि.ग्रा./दिन, दो बराबर खुराकों में, 7 दिन तक; **या** एज़िथ्रोमाइसिन 500 मि.ग्रा. एक बार प्रतिदिन, 5 दिन तक।
+  - **45 किग्रा से कम बच्चे:** डॉक्सीसाइक्लिन 4.5 मि.ग्रा./किग्रा शरीर भार/दिन, दो बराबर खुराकों में; **या** एज़िथ्रोमाइसिन 10 मि.ग्रा./किग्रा एक बार प्रतिदिन, 5 दिन तक।
+  - **गर्भवती महिलाएं:** एज़िथ्रोमाइसिन 500 मि.ग्रा. एक बार प्रतिदिन, 5 दिन तक — पसंदीदा औषधि, क्योंकि गर्भावस्था में डॉक्सीसाइक्लिन वर्जित है (8 वर्ष से कम बच्चों में भी वर्जित)।
+  - **गंभीर/जटिल मामले** (हृदय, फेफड़े, वृक्क, या तंत्रिका-तंत्र से जुड़ी जटिलताएं): उच्चतर केंद्र में रेफर करें।
+- सभी संदिग्ध और पुष्ट मामलों को भारत के एकीकृत रोग निगरानी कार्यक्रम (**आईडीएसपी**) के अंतर्गत जिला निगरानी अधिकारी को सूचित करना अनिवार्य है।
+
+**स्रोत:** डीएचआर-आईसीएमआर, एनसीडीसी (स्वास्थ्य एवं परिवार कल्याण मंत्रालय), अमेरिकी रोग नियंत्रण केंद्र (सीडीसी) — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

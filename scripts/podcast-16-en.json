@@ -1,0 +1,74 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "This poster talks about my gut bacteria. What does that have to do with antibiotics?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "Antibiotics kill harmful germs, but they can also kill the helpful bacteria living in your gut."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Is that actually risky, or just a minor side effect?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "It's real. While you're on an antibiotic, you're up to ten times more likely to get a gut infection called C. diff."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Does that risk go away once I stop the medicine?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "Not right away. The disruption can last for months, and longer courses raise the risk even more."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "So does that mean antibiotics are bad?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "No, they're often life-saving. The point is to use them only when truly needed, and finish the full course."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "What if I get diarrhea after taking antibiotics?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "Don't ignore it. Tell a healthcare professional right away, since that's when most of these infections happen."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Is this just a personal issue, or something bigger?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 166,
+    "text": "Much bigger. Misusing antibiotics is a top driver of antibiotic resistance, a major global health threat."
+  }
+]

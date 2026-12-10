@@ -1,0 +1,177 @@
+---
+title: "Rabies"
+subtitle: "A Fatal Disease That Is Completely Preventable"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-exclamation-octagon"></i>
+<span class="icon-caption">Fatal but preventable</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-37.png){fig-alt="Poster: Rabeez — Ek Jaanleva Beemari Hai Jiska Bachaav Poornatah Sambhav Hai (Rabies — a fatal disease that is completely preventable) — scans/museum.pdf, page 37 — Ministry of Health & Family Welfare, Government of India" width="55%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-37-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-37-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** Doctor, is rabies really still a big problem?
+
+**Expert:** Yes — worldwide it kills around forty-four thousand people a year, and India carries an outsized share of that.
+
+**Student:** How do people actually get it?
+
+**Expert:** Almost always from a dog bite or scratch — dogs cause about ninety-nine percent of human cases.
+
+**Student:** What should I do if a dog bites me?
+
+**Expert:** Wash the wound with soap and running water for several minutes, right away — that step alone saves lives.
+
+**Student:** What about putting chili or mustard oil on it, like people say?
+
+**Expert:** Never. That doesn't kill the virus, and it just wastes precious time.
+
+**Student:** Is rabies curable once someone gets sick?
+
+**Expert:** No. Once symptoms start, it's essentially always fatal — there's no cure at that stage.
+
+**Student:** That's a scary disease to be "completely preventable."
+
+**Expert:** A full vaccine course after a bite, plus vaccinated pets, is the prevention. Wash the wound, skip the superstitions, get to a clinic.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-37-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-37-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** डॉक्टर साहब, क्या रेबीज़ अब भी बड़ी समस्या है?
+
+**विशेषज्ञ:** हाँ। दुनिया भर में हर साल लगभग चौवालीस हज़ार मौतें होती हैं, और भारत का हिस्सा इसमें बहुत बड़ा है।
+
+**छात्रा:** लोगों को यह होता कैसे है?
+
+**विशेषज्ञ:** लगभग हमेशा कुत्ते के काटने या खरोंचने से — करीब निन्यानवे प्रतिशत मामले कुत्तों से होते हैं।
+
+**छात्रा:** अगर कुत्ता काट ले तो क्या करूं?
+
+**विशेषज्ञ:** तुरंत घाव को साबुन और बहते पानी से कई मिनट तक धोएं — यह एक कदम ही जान बचा देता है।
+
+**छात्रा:** और घाव पर मिर्च या सरसों का तेल लगाना, जैसा लोग कहते हैं?
+
+**विशेषज्ञ:** बिल्कुल नहीं। इससे विषाणु नहीं मरता, बस कीमती समय बर्बाद होता है।
+
+**छात्रा:** लक्षण आने के बाद क्या रेबीज़ ठीक हो सकता है?
+
+**विशेषज्ञ:** नहीं। लक्षण शुरू होने के बाद यह लगभग हमेशा जानलेवा होता है, उस चरण में कोई इलाज नहीं।
+
+**छात्रा:** "पूर्णतः बचाव योग्य" कहना भी डरावना लगता है।
+
+**विशेषज्ञ:** काटने के बाद जल्दी पूरा किया गया टीकाकरण और पालतू जानवरों का टीकाकरण ही बचाव है। घाव धोएं, अंधविश्वास छोड़ें, क्लिनिक जाएं।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-37.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- Rabies is a serious public health problem mainly in Asia and Africa — almost always fatal once symptoms begin, yet entirely preventable before that point.
+- WHO's 2021 Global Health Estimates put annual deaths at about **44,000 worldwide**, though the true figure is likely higher due to weak surveillance and under-diagnosis in many high-burden areas.
+- About **40% of rabies deaths are in children under 15**.
+- India accounts for an estimated **35% of the world's rabies deaths and nearly 60% of Asia's** (WHO South-East Asia Regional Office, 2022) — a disproportionate share of the global burden.
+- Over 29 million people worldwide receive rabies vaccination after a bite each year (WHO) — a measure of how common exposure is.
+
+**Epidemiological Triad / Web of Causation**
+
+- **Agent:** the rabies lyssavirus, present in the saliva of infected mammals.
+- **Host:** humans exposed through a bite, scratch, or saliva contact with a mucous membrane or broken skin; children are frequent victims, partly from more exposure and under-reporting of minor bites.
+- **Environment:** free-roaming, unvaccinated dog populations — dogs cause about **99% of human rabies cases** (WHO), making this overwhelmingly a dog-bite disease in India, unlike the wildlife-driven pattern seen in some Western countries.
+- Cats, monkeys, and other mammals (as shown on this poster) can also transmit rabies, though far less often than dogs.
+
+**Risk Factors & Outcomes**
+
+- *Risk factors:* living near or visiting areas with unvaccinated free-roaming dogs; childhood (more exposure, less reporting); not seeking care after a bite; stopping the vaccine course early; applying folk remedies to the wound instead of washing it.
+- *Outcome once symptoms appear:* WHO states rabies is **fatal in essentially 100% of clinically symptomatic cases** — there is no cure at that stage, only supportive/palliative care.
+- This is exactly why prevention and immediate post-bite action — not treatment after symptoms start — is where rabies is actually stopped.
+
+**Primary Prevention**
+
+- *Wash the wound immediately* — soap and running water for several minutes is the single most effective first-aid step, mechanically reducing the virus at the site; follow with an antiseptic such as povidone-iodine or alcohol if available.
+- *Never* apply chili, mustard oil, turmeric, or similar substances to the wound, and don't rely on superstition — none of this kills the virus, and it only delays real care.
+- Go to an anti-rabies clinic promptly and complete the **full** vaccination course exactly as advised — stopping early leaves no protection.
+- Get dogs, cats, and other pets vaccinated against rabies periodically — most human cases trace back to an unvaccinated dog.
+- India's **National Rabies Control Programme** and the 2021 **National Action Plan for Dog-Mediated Rabies Elimination** work on exactly this: dog vaccination/population management alongside human post-bite care, targeting zero human rabies deaths by 2030.
+
+**Early Diagnosis & Treatment**
+
+- There is no test or treatment that cures rabies once symptoms begin — **post-exposure prophylaxis (PEP) before symptoms appear is the only real treatment window**.
+- WHO groups exposure severity into three categories: touching or licks on intact skin need **no PEP**; minor nibbles/scratches without bleeding need **wound washing plus vaccination**; bites that break the skin, mucous-membrane contact, or any contact with bats need **wound washing, vaccination, and rabies immunoglobulin** (or monoclonal antibodies) at the wound site.
+- A **full vaccine course** — not a single dose — is required for a genuine bite or scratch exposure.
+- Contact your nearest health centre or anti-rabies clinic right after any animal bite or scratch; don't wait to see if symptoms appear.
+
+**Sources:** [WHO — Rabies (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/rabies) · [WHO South-East Asia Region (2022) — Achieving Zero Rabies Deaths through One Health Approach](https://www.who.int/srilanka/news/detail/28-09-2022-achieving-zero-rabies-deaths-through-one-health-approach) · [India National Rabies Control Programme (MoHFW)](https://rabiesfreeindia.mohfw.gov.in/about-nrcp)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- रेबीज़ मुख्यतः एशिया और अफ्रीका में एक गंभीर सार्वजनिक स्वास्थ्य समस्या है — लक्षण शुरू होने के बाद लगभग हमेशा जानलेवा, लेकिन उससे पहले पूरी तरह रोका जा सकने वाला।
+- विश्व स्वास्थ्य संगठन के 2021 के अनुमान के अनुसार दुनिया भर में हर साल लगभग **44,000 मौतें** होती हैं, जबकि कमज़ोर निगरानी व कम-पहचान के कारण असल संख्या इससे अधिक हो सकती है।
+- रेबीज़ से होने वाली लगभग **40% मौतें 15 वर्ष से कम उम्र के बच्चों** में होती हैं।
+- भारत विश्व की अनुमानित **35% रेबीज़ मौतों और एशिया की लगभग 60% मौतों** का कारण है (विश्व स्वास्थ्य संगठन दक्षिण-पूर्व एशिया क्षेत्रीय कार्यालय, 2022) — वैश्विक बोझ का असमान रूप से बड़ा हिस्सा।
+- विश्व भर में हर साल 2.9 करोड़ से अधिक लोग काटे जाने के बाद रेबीज़ का टीका लगवाते हैं (विश्व स्वास्थ्य संगठन) — यह दर्शाता है कि जोखिम कितना सामान्य है।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- **एजेंट:** रेबीज़ विषाणु, जो संक्रमित स्तनधारियों की लार में मौजूद होता है।
+- **होस्ट:** इंसान, जो काटने, खरोंचने, या लार के श्लेष्मा झिल्ली/घाव से संपर्क से संक्रमित होते हैं; बच्चे अधिक प्रभावित होते हैं — अधिक जोखिम और छोटी खरोंचों की कम रिपोर्टिंग के कारण।
+- **वातावरण:** आवारा, बिना टीकाकरण वाले कुत्ते — लगभग **99% मानव रेबीज़ मामले कुत्तों** से होते हैं (विश्व स्वास्थ्य संगठन), जिससे भारत में यह मुख्यतः कुत्ते से फैलने वाली बीमारी है, कुछ पश्चिमी देशों के वन्य-जीव पैटर्न से अलग।
+- बिल्ली, बंदर और अन्य स्तनधारी (जैसा इस पोस्टर में दिखाया गया है) भी रेबीज़ फैला सकते हैं, पर कुत्तों की तुलना में बहुत कम।
+
+**जोखिम कारक एवं परिणाम**
+
+- *जोखिम कारक:* आवारा, बिना टीकाकरण वाले कुत्तों वाले क्षेत्र में रहना या जाना; बचपन (अधिक जोखिम, कम रिपोर्टिंग); काटे जाने के बाद इलाज न करवाना; टीकाकरण का कोर्स बीच में छोड़ देना; घाव धोने की बजाय घरेलू नुस्खे अपनाना।
+- *लक्षण आने के बाद परिणाम:* विश्व स्वास्थ्य संगठन के अनुसार लक्षण शुरू होने पर रेबीज़ **लगभग 100% मामलों में जानलेवा** होता है — उस चरण में कोई इलाज नहीं, केवल सहायक देखभाल संभव है।
+- इसीलिए रोकथाम और काटे जाने के तुरंत बाद की कार्रवाई ही असली सुरक्षा है, लक्षण आने के बाद का इलाज नहीं।
+
+**प्राथमिक रोकथाम**
+
+- *घाव को तुरंत धोएं* — साबुन और बहते पानी से कई मिनट तक धोना सबसे प्रभावी प्राथमिक उपचार है, जो विषाणु की मात्रा घाव स्थल पर कम करता है; उपलब्ध हो तो पोविडोन-आयोडीन या अल्कोहल जैसा एंटीसेप्टिक भी लगाएं।
+- घाव पर मिर्च, सरसों का तेल, हल्दी, या इसी तरह की कोई वस्तु **कभी न लगाएं**, और अंधविश्वास पर भरोसा न करें — इनमें से कोई भी विषाणु को नहीं मारता, केवल असली इलाज में देरी करता है।
+- तुरंत एंटी-रेबीज़ क्लिनिक जाएं और चिकित्सक की सलाह अनुसार **पूरा** टीकाकरण कोर्स पूरा करें — बीच में छोड़ने से कोई सुरक्षा नहीं मिलती।
+- कुत्तों, बिल्लियों और अन्य पालतू जानवरों का समय-समय पर रेबीज़ टीकाकरण करवाएं — अधिकतर मानव मामले बिना टीकाकरण वाले कुत्ते से जुड़े होते हैं।
+- भारत का **राष्ट्रीय रेबीज़ नियंत्रण कार्यक्रम** और 2021 की **कुत्तों से फैलने वाली रेबीज़ उन्मूलन राष्ट्रीय कार्ययोजना** ठीक इसी दिशा में काम करते हैं — कुत्तों का टीकाकरण/जनसंख्या प्रबंधन और इंसानों की काटे जाने के बाद की देखभाल, 2030 तक शून्य मानव रेबीज़ मौतों के लक्ष्य के साथ।
+
+**समय रहते पहचान एवं उपचार**
+
+- लक्षण शुरू होने के बाद रेबीज़ को ठीक करने वाली कोई जांच या इलाज नहीं है — **लक्षण आने से पहले ही काटे जाने के बाद का उपचार (पीईपी) ही असली इलाज का अवसर है**।
+- विश्व स्वास्थ्य संगठन जोखिम को तीन श्रेणियों में बांटता है: बिना घाव के छूना या चाटा जाना — **कोई पीईपी नहीं**; बिना खून बहे हल्की खरोंच/कुतरन — **घाव धोना व टीकाकरण**; त्वचा भेदने वाला काटना, श्लेष्मा झिल्ली से संपर्क, या चमगादड़ से कोई भी संपर्क — **घाव धोना, टीकाकरण, और रेबीज़ इम्युनोग्लोबुलिन** (या मोनोक्लोनल एंटीबॉडी) घाव स्थल पर।
+- असली काटने/खरोंचने की स्थिति में **पूरा टीका कोर्स** चाहिए, केवल एक खुराक पर्याप्त नहीं।
+- किसी भी जानवर के काटने या खरोंचने के तुरंत बाद अपने नज़दीकी स्वास्थ्य केंद्र या एंटी-रेबीज़ क्लिनिक से संपर्क करें — लक्षण आने का इंतज़ार न करें।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन (रेबीज़ फैक्ट शीट), विश्व स्वास्थ्य संगठन दक्षिण-पूर्व एशिया क्षेत्रीय कार्यालय (2022), तथा भारत का राष्ट्रीय रेबीज़ नियंत्रण कार्यक्रम (स्वास्थ्य एवं परिवार कल्याण मंत्रालय) — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

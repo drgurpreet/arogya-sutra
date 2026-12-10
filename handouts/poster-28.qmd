@@ -1,0 +1,69 @@
+---
+title: "Poster 28 — Where Water Collects, Mosquitoes Will Breed"
+subtitle: "Paani Jama Hoga Jahaan, Machchar Panpenge Wahaan — Mosquito Breeding-Site Elimination"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What's On This Poster**
+An NVBDCP (National Vector Borne Disease Control Programme, Ministry of Health & Family Welfare, Government of India) "wrong vs. right" visual guide showing three everyday mosquito-breeding sites around the home, and how to fix each one: an open water-storage tank, scattered tires, and a roof cluttered with broken household items — plus a message that free malaria testing and treatment are available at the nearest health centre and fever treatment centre.
+
+**Epidemiological Background**
+Both malaria (*Anopheles* mosquitoes) and dengue (*Aedes* mosquitoes) need standing water to breed — the aquatic larval stage cannot develop without it. NVBDCP's own guidance calls removing or permanently altering these breeding sites "source reduction," and names uncovered water-storage containers, scattered tires, and debris-cluttered roofs as classic peri-domestic breeding habitats in both urban and rural India.
+
+**The Three Fixes Shown**
+*Storage tank:* an open tank collects still water, exactly where mosquitoes lay eggs — keep the lid tightly shut at all times. *Tires:* scattered tires collect rainwater and become a mosquito nursery — store them properly so they cannot hold water at all. *Roof:* broken or unused household items left on a roof trap water too — clearing the roof regularly removes a hidden breeding site.
+
+**Why Source Reduction Comes First**
+NVBDCP guidance treats breeding-site elimination as the first line of vector control, ahead of chemical methods — it is cheap, has a lasting effect once done, and needs little ongoing maintenance compared with repeated spraying. It works alongside (not instead of) other measures such as indoor residual spraying and insecticide-treated bed nets.
+
+**Primary Prevention & Access to Care**
+India's National Strategic Plan for Malaria Elimination targets zero indigenous malaria cases, with the government's stated goal of 2027; the campaign slogan on this poster, *"Hamne Thana Hai, Malaria Mitana Hai"* ("We have resolved to eliminate malaria"), is drawn from this NVBDCP elimination campaign. NVBDCP's national strategy describes universal access to malaria diagnosis (by microscopy or rapid diagnostic test) and complete treatment through government Fever Treatment Depots and Drug Distribution Centres; this poster states that service is free of charge at the nearest health centre.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**इस पोस्टर में क्या है**
+राष्ट्रीय कीट जनित रोग नियंत्रण कार्यक्रम (एनवीबीडीसीपी), स्वास्थ्य एवं परिवार कल्याण मंत्रालय, भारत सरकार का एक गलत बनाम सही चित्र मार्गदर्शक, जो घर के आसपास मच्छर पनपने की तीन आम जगहें और उन्हें ठीक करने का तरीका दिखाता है: खुली पानी की टंकी, बिखरे टायर, तथा टूटी-फूटी चीज़ों से भरी छत — साथ ही यह संदेश कि नज़दीकी स्वास्थ्य केंद्र व ज्वर उपचार केंद्र में मलेरिया की मुफ़्त जांच व उपचार उपलब्ध है।
+
+**महामारी विज्ञान पृष्ठभूमि**
+मलेरिया (एनोफ़िलीज़ मच्छर) और डेंगू (एडीज़ मच्छर) दोनों को पनपने के लिए ठहरा पानी चाहिए — बिना इसके इनका लार्वा चरण विकसित नहीं हो सकता। एनवीबीडीसीपी के अपने दिशा-निर्देश मच्छर पनपने की जगहों को हटाने या स्थायी रूप से बदलने को स्रोत न्यूनीकरण कहते हैं, और बिना ढकी पानी की टंकी, बिखरे टायर, तथा कचरे से भरी छतों को शहरी व ग्रामीण भारत दोनों में घर के आस-पास मच्छर पनपने की आम जगहें बताते हैं।
+
+**दिखाए गए तीन समाधान**
+*पानी की टंकी:* खुली टंकी में ठहरा पानी जमा होता है, ठीक वहीं जहां मच्छर अंडे देते हैं — ढक्कन हमेशा कसकर बंद रखें। *टायर:* बिखरे टायरों में बारिश का पानी जमा होता है और वे मच्छरों की नर्सरी बन जाते हैं — इन्हें ऐसे रखें कि पानी बिल्कुल न ठहर सके। *छत:* टूटी-फूटी या अनुपयोगी चीज़ें भी छत पर पानी रोक लेती हैं — छत को नियमित रूप से साफ़ करने से यह छिपी जगह समाप्त हो जाती है।
+
+**स्रोत न्यूनीकरण को प्राथमिकता क्यों**
+एनवीबीडीसीपी के दिशा-निर्देश मच्छर पनपने की जगहें हटाने को रासायनिक तरीकों से पहले, वेक्टर नियंत्रण की पहली कड़ी मानते हैं — यह सस्ता है, एक बार करने पर इसका असर लंबे समय तक रहता है, और बार-बार छिड़काव की तुलना में इसमें बहुत कम रखरखाव चाहिए। यह अन्य उपायों जैसे घर के भीतर कीटनाशक छिड़काव और कीटनाशक-युक्त मच्छरदानी के साथ मिलकर काम करता है, उनकी जगह नहीं लेता।
+
+**प्राथमिक रोकथाम एवं इलाज की पहुंच**
+भारत की राष्ट्रीय मलेरिया उन्मूलन रणनीतिक योजना का लक्ष्य शून्य स्वदेशी मलेरिया मामले हैं, सरकार द्वारा घोषित 2027 तक के लक्ष्य के साथ; इस पोस्टर का नारा, हमने ठाना है, मलेरिया मिटाना है, इसी एनवीबीडीसीपी उन्मूलन अभियान से लिया गया है। एनवीबीडीसीपी की राष्ट्रीय रणनीति माइक्रोस्कोपी या रैपिड डायग्नोस्टिक टेस्ट से मलेरिया जांच, तथा ज्वर उपचार डिपो व औषधि वितरण केंद्रों के माध्यम से पूरे उपचार की सार्वभौमिक पहुंच का वर्णन करती है; यह पोस्टर बताता है कि नज़दीकी स्वास्थ्य केंद्र में यह सेवा मुफ़्त है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- National Centre for Vector Borne Diseases Control (NCVBDC/NVBDCP), MoHFW, GoI. *Malaria Control Strategies.* <https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=421&lid=3707>
+- NCVBDC/NVBDCP, MoHFW, GoI. *Guidelines for Source Reduction.* <https://ncvbdc.mohfw.gov.in/Doc/Guidelines%20for%20source%20reduction.pdf>
+- NCVBDC/NVBDCP, MoHFW, GoI. *National Strategic Plan for Malaria Elimination 2023-27.* <https://ncvbdc.mohfw.gov.in/Doc/National-Strategic-Plan-Malaria-2023-27.pdf>
+- WHO. *Promoting dengue vector surveillance and control.* <https://www.who.int/activities/promoting-dengue-vector-surveillance-and-control>
+
+**Fact-check note:** NVBDCP's own published Malaria Control Strategies page describes "universal access to malaria diagnosis and treatment" through government Fever Treatment Depots and Drug Distribution Centres, but does not itself use the word "free." This poster's own claim of free testing and treatment is consistent with India's public health policy of providing these government services at no charge, and is presented here as the poster's own stated message rather than an exact NVBDCP quotation.
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for official vector-control guidance.*

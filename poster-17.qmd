@@ -1,0 +1,175 @@
+---
+title: "Waist Circumference Matters"
+subtitle: "A simple measure of abdominal obesity and cardiometabolic risk"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-rulers"></i>
+<span class="icon-caption">Measuring risk</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-17.png){fig-alt="Poster: Waist Circumference Matters — measure your waist, measure your risk for diabetes, hypertension, heart disease, stroke, abnormal cholesterol levels; normal waist circumference under 90cm (36in) for males, under 80cm (32in) for females — scans/museum.pdf, page 17 — Station Health Organization, SMC 2 Wing Air Force" width="42%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-17-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-17-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** Why does a poster talk about waist size instead of weight?
+
+**Expert:** Because waist size shows how much fat sits around your belly organs, which matters more for health than total weight.
+
+**Student:** So what's the actual number to watch?
+
+**Expert:** For India, that's 90 centimetres for men and 80 for women.
+
+**Student:** Why is India's cutoff lower than in other countries?
+
+**Expert:** South Asians tend to store more fat around the belly at the same body weight, so the risk starts earlier.
+
+**Student:** How common is this in India, really?
+
+**Expert:** A recent national study found almost 4 in 10 adults cross that line.
+
+**Student:** How do I measure it properly?
+
+**Expert:** Stand up, wrap the tape midway between your lowest rib and hip bone, and read it after breathing out normally.
+
+**Student:** What if mine is above the cutoff?
+
+**Expert:** Get your blood pressure, sugar, and cholesterol checked, and start with more activity and better food choices.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-17-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-17-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** यह पोस्टर वज़न की बजाय कमर के आकार की बात क्यों करता है?
+
+**विशेषज्ञ:** क्योंकि कमर का आकार बताता है कि पेट के अंगों के आसपास कितनी चर्बी है, जो कुल वज़न से ज़्यादा स्वास्थ्य के लिए मायने रखती है।
+
+**छात्रा:** तो असली आंकड़ा क्या देखना चाहिए?
+
+**विशेषज्ञ:** भारत में यह पुरुषों के लिए 90 सेंटीमीटर और महिलाओं के लिए 80 सेंटीमीटर है।
+
+**छात्रा:** भारत का कटऑफ़ दूसरे देशों से कम क्यों है?
+
+**विशेषज्ञ:** दक्षिण एशियाई लोगों में समान वज़न पर भी पेट के आसपास ज़्यादा चर्बी जमा होती है, इसलिए जोखिम जल्दी शुरू हो जाता है।
+
+**छात्रा:** भारत में यह वाकई कितना आम है?
+
+**विशेषज्ञ:** हाल के एक राष्ट्रीय सर्वेक्षण में लगभग हर 10 में से 4 वयस्क इस सीमा को पार करते पाए गए।
+
+**छात्रा:** इसे सही तरीके से कैसे मापें?
+
+**विशेषज्ञ:** खड़े होकर, टेप को निचली पसली और कूल्हे की हड्डी के बीच में रखें, और सामान्य सांस छोड़ने के बाद माप लें।
+
+**छात्रा:** अगर मेरी कमर कटऑफ़ से ज़्यादा हो तो?
+
+**विशेषज्ञ:** अपना रक्तचाप, शर्करा, और कोलेस्ट्रॉल जंचवाएं, और ज़्यादा गतिविधि व बेहतर भोजन से शुरुआत करें।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-17.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- Waist circumference (WC) is a simple, low-cost way to estimate abdominal (visceral) fat — a stronger predictor of cardiometabolic risk than body weight or BMI alone.
+- India's national **ICMR-INDIAB** survey (2023, *The Lancet Diabetes & Endocrinology*) found **abdominal obesity in 39.5% of adults** — roughly **351 million people** — compared with 28.6% for generalised (BMI-based) obesity, showing many people with a "normal" BMI still carry excess abdominal fat.
+- South Asians tend to store more visceral fat at a given body weight than Western populations (the so-called "thin-fat" phenotype) — one reason India uses lower WC cutoffs than Western guidelines.
+
+**Epidemiological Triad / Web of Causation**
+
+- Agent/Determinant: excess visceral (abdominal) adipose tissue.
+- Host: genetic predisposition toward central fat storage in South Asians, age, sedentary behaviour, dietary pattern.
+- Environment: urbanisation, calorie-dense/processed diets, desk-based work, reduced everyday physical activity.
+- These interact — the same calorie surplus tends to deposit more centrally in South Asian bodies than in many other populations, which is why WC adds information BMI alone misses.
+
+**Risk Factors & Outcomes**
+
+- Poster's own cutoffs: WC **≥ 90 cm in men** / **≥ 80 cm in women** signals abdominal obesity — India-specific thresholds from a **2009 Asian-Indian consensus statement**, now also used in **ICMR-NIN's 2024 Dietary Guidelines**. These are lower than generic Western cutoffs (e.g. ≥102 cm/≥88 cm), reflecting the higher risk at a given waist size in South Asian bodies.
+- Elevated WC is linked to higher risk of: **type 2 diabetes, hypertension, heart disease, stroke,** and **abnormal cholesterol (dyslipidaemia)** — exactly the risks the poster lists.
+- Left unaddressed, these risks cluster together as **metabolic syndrome**, raising overall cardiovascular risk beyond what any single factor would predict.
+
+**Primary Prevention**
+
+- Regular physical activity — WHO recommends at least 150 minutes/week of moderate activity — and reducing sedentary time.
+- A balanced diet per ICMR-NIN's dietary guidelines: more vegetables, fruit, and whole grains; less refined carbohydrate, added sugar, and saturated fat.
+- Routine self-monitoring of waist size, not just body weight, since WC can rise even when weight looks stable.
+
+**Early Diagnosis & Treatment**
+
+- *How to measure (WHO technique):* standing, tape at the midpoint between the lowest rib and the top of the hip bone (iliac crest), snug but not compressing the skin, read at the end of a normal breath out.
+- If WC is above the cutoff: screen for blood pressure, blood sugar, and lipids — even if weight or BMI look normal.
+- Management starts with lifestyle change (diet + activity); medicines or specialist referral are added if screening finds diabetes, hypertension, or dyslipidaemia.
+
+**Sources:** [Lancet Diabetes & Endocrinology (2023) — ICMR-INDIAB-17 national study](https://www.thelancet.com/journals/landia/article/PIIS2213-8587(23)00119-5/fulltext) · [ICMR-NIN — Dietary Guidelines for Indians 2024](https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf) · [WHO — Waist Circumference and Waist-Hip Ratio: Report of a WHO Expert Consultation (2008)](https://iris.who.int/server/api/core/bitstreams/ca408ade-05c9-4b7c-8967-6ee5b5e0ccd8/content) · [WHO — Physical activity (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/physical-activity)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- कमर की परिधि (waist circumference) पेट की चर्बी मापने का एक सरल, सस्ता तरीका है — यह शरीर के वज़न या बीएमआई से भी हृदय-चयापचय जोखिम का बेहतर संकेतक है।
+- भारत के राष्ट्रीय **आईसीएमआर-इंडियाब** सर्वेक्षण (2023, *लैंसेट डायबिटीज़ एंड एंडोक्राइनोलॉजी*) के अनुसार **39.5% वयस्कों — लगभग 35.1 करोड़ लोगों — में उदर मोटापा** पाया गया, जबकि सामान्य (बीएमआई-आधारित) मोटापा केवल 28.6% में था — यानी कई लोगों का बीएमआई सामान्य होते हुए भी पेट पर अतिरिक्त चर्बी हो सकती है।
+- दक्षिण एशियाई लोगों में समान शरीर-भार पर भी पश्चिमी आबादी की तुलना में अधिक पेट की चर्बी जमा होती है (तथाकथित "थिन-फैट" प्रकार) — इसी कारण भारत पश्चिमी दिशानिर्देशों से कम कटऑफ़ उपयोग करता है।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- एजेंट/निर्धारक: अतिरिक्त उदर (पेट की) वसा।
+- होस्ट: दक्षिण एशियाई लोगों में केंद्रीय वसा-संचय की आनुवंशिक प्रवृत्ति, आयु, गतिहीन जीवनशैली, आहार पैटर्न।
+- वातावरण: शहरीकरण, उच्च-कैलोरी/प्रसंस्कृत भोजन, डेस्क-आधारित काम, दैनिक शारीरिक गतिविधि में कमी।
+- ये सभी परस्पर जुड़े हैं — समान अतिरिक्त कैलोरी दक्षिण एशियाई शरीर में अन्य आबादी की तुलना में अधिक केंद्रीय रूप से जमा होती है, इसलिए कमर की परिधि बीएमआई से अलग जानकारी देती है।
+
+**जोखिम कारक एवं परिणाम**
+
+- पोस्टर के अनुसार: पुरुषों में कमर परिधि **≥ 90 सेमी** और महिलाओं में **≥ 80 सेमी** उदर मोटापे का संकेत है — यह भारत-विशिष्ट कटऑफ़ **2009 के एशियाई-भारतीय सहमति वक्तव्य** से है, जो अब **आईसीएमआर-एनआईएन के 2024 आहार दिशानिर्देशों** में भी उपयोग में है।
+- बढ़ी हुई कमर परिधि से जोखिम बढ़ता है: **मधुमेह, उच्च रक्तचाप, हृदय रोग, पक्षाघात (स्ट्रोक),** और **असामान्य कोलेस्ट्रॉल** — ठीक वही जोखिम जो पोस्टर में सूचीबद्ध हैं।
+- यदि अनदेखा किया जाए, तो ये जोखिम मिलकर **मेटाबॉलिक सिंड्रोम** बनाते हैं, जिससे समग्र हृदय-जोखिम किसी एक कारक से कहीं अधिक बढ़ जाता है।
+
+**प्राथमिक रोकथाम**
+
+- नियमित शारीरिक गतिविधि (विश्व स्वास्थ्य संगठन: सप्ताह में कम से कम 150 मिनट मध्यम गतिविधि) और गतिहीन समय घटाना।
+- आईसीएमआर-एनआईएन के आहार दिशानिर्देशों के अनुसार संतुलित भोजन — अधिक सब्ज़ियां/फल/साबुत अनाज, कम परिष्कृत कार्बोहाइड्रेट, अतिरिक्त शक्कर, और संतृप्त वसा।
+- केवल वज़न ही नहीं, नियमित रूप से कमर का आकार भी स्वयं मापें, क्योंकि वज़न स्थिर दिखते हुए भी कमर बढ़ सकती है।
+
+**समय रहते पहचान एवं उपचार**
+
+- *मापने की विधि (विश्व स्वास्थ्य संगठन):* खड़े होकर, निचली पसली और कूल्हे की हड्डी के मध्यबिंदु पर टेप रखें, त्वचा को दबाए बिना कसकर, और सामान्य सांस छोड़ने के अंत में माप लें।
+- यदि कमर परिधि कटऑफ़ से अधिक है: वज़न/बीएमआई सामान्य दिखने पर भी रक्तचाप, रक्त शर्करा, और लिपिड की जांच करवाएं।
+- उपचार जीवनशैली परिवर्तन (आहार व गतिविधि) से शुरू होता है; जांच में मधुमेह, उच्च रक्तचाप, या असामान्य कोलेस्ट्रॉल पाए जाने पर दवाएं या विशेषज्ञ परामर्श जोड़ा जाता है।
+
+**स्रोत:** लैंसेट डायबिटीज़ एंड एंडोक्राइनोलॉजी (आईसीएमआर-इंडियाब-17), आईसीएमआर-एनआईएन आहार दिशानिर्देश 2024, विश्व स्वास्थ्य संगठन कमर परिधि रिपोर्ट — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::
+
+::: {.callout-caution collapse="true" title="Note on this prototype"}
+No official short video specific to waist-circumference screening (as distinct
+from general obesity/physical-activity topics already covered on other
+posters) was found to meet this project's reliability bar, so no video
+section is included here. The podcast audio is synthesized speech (macOS
+text-to-speech), not a studio recording.
+:::

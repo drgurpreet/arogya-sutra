@@ -1,0 +1,180 @@
+---
+title: "Dengue and Severe Dengue"
+subtitle: "WHO global infographic — recognizing the danger signs"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-bug"></i>
+<span class="icon-caption">Mosquito-borne disease</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-30.png){fig-alt="Poster: Dengue and severe dengue — World Health Organization infographic, scans/museum.pdf, page 30 — Station Health Organization, SMC 2 Wing Air Force" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-30-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-30-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** What exactly is dengue, and how do people catch it?
+
+**Expert:** It's a virus spread by the bite of an infected Aedes mosquito, mostly during the day.
+
+**Student:** How common is it worldwide?
+
+**Expert:** WHO estimates up to a few hundred million infections a year, and about half the world's population is now at risk.
+
+**Student:** What does it actually feel like?
+
+**Expert:** High fever, a bad headache, pain behind the eyes, and aching muscles and joints.
+
+**Student:** Is there a cure for it?
+
+**Expert:** No specific treatment. Just paracetamol for pain, plenty of fluids, and rest.
+
+**Student:** When should someone worry more?
+
+**Expert:** If warning signs appear after the fever breaks, like severe belly pain, vomiting, or bleeding, that is severe dengue. It needs hospital care fast.
+
+**Student:** So how do we stop it from spreading?
+
+**Expert:** Mainly by removing standing water where mosquitoes breed, and protecting yourself with repellent and covering clothing.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-30-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-30-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** डेंगू असल में है क्या, और यह लोगों को कैसे होता है?
+
+**विशेषज्ञ:** यह एक वायरस है जो संक्रमित एडीज़ मच्छर के काटने से फैलता है, ज़्यादातर दिन में।
+
+**छात्रा:** यह दुनिया भर में कितना आम है?
+
+**विशेषज्ञ:** विश्व स्वास्थ्य संगठन के अनुसार हर साल लगभग कुछ सौ करोड़ संक्रमण होते हैं, और दुनिया की लगभग आधी आबादी अब खतरे में है।
+
+**छात्रा:** इसमें असल में कैसा महसूस होता है?
+
+**विशेषज्ञ:** तेज़ बुखार, तेज़ सिरदर्द, आंखों के पीछे दर्द, और मांसपेशियों व जोड़ों में दर्द।
+
+**छात्रा:** क्या इसका कोई इलाज है?
+
+**विशेषज्ञ:** कोई विशेष इलाज नहीं है। बस दर्द के लिए पैरासिटामोल, भरपूर तरल पदार्थ, और आराम।
+
+**छात्रा:** कब ज़्यादा चिंता करनी चाहिए?
+
+**विशेषज्ञ:** अगर बुखार उतरने के बाद पेट में तेज़ दर्द, उल्टी, या खून आए, तो यह गंभीर डेंगू है। तुरंत अस्पताल जाना चाहिए।
+
+**छात्रा:** तो इसे फैलने से कैसे रोकें?
+
+**विशेषज्ञ:** मुख्य रूप से रुके हुए पानी को हटाकर, जहां मच्छर पनपते हैं, और रेपेलेंट व पूरी बांह के कपड़ों से खुद को बचाकर।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-30.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- Dengue is a mosquito-borne viral infection found in tropical and sub-tropical regions worldwide, mostly in urban and semi-urban areas (WHO).
+- One WHO-cited modelling estimate puts global infections at **390 million a year**, of which about 96 million show symptoms; WHO's own key facts cite a broader range of **100–400 million infections a year**.
+- **About half of the world's population is now at risk**, and dengue is endemic in more than 100 countries; in just the first seven months of 2025, WHO received reports of over 4 million cases and over 3,000 deaths from 97 countries.
+- Reported global case counts have risen sharply in recent years — from about 505,000 in 2000 to **14.6 million in 2024**, with over 12,000 dengue-related deaths that year.
+- *A note on this poster's own printed figures:* glare on the museum photo makes a few of the poster's numbers (a "kills one person every ___ minutes" line, and a "threatens ~4 billion people" figure) hard to read with confidence. Rather than guess at the exact digits, this write-up uses WHO's current published figures above instead — the poster's "~4 billion people at risk" wording is close to an older WHO dengue-infographic framing, in the same range as WHO's current "about half the world's population."
+
+**Epidemiological Triad / Web of Causation**
+
+- **Agent:** the dengue virus (DENV), transmitted to humans through the bite of an infected mosquito.
+- **Vector:** primarily the **female *Aedes aegypti* mosquito** (other *Aedes* species play a secondary role); these mosquitoes bite **during the day**, and breed in **artificial containers that hold water** in and around homes (WHO).
+- **Host:** anyone can be infected; WHO notes that **people infected for a second time are at greater risk of severe dengue**.
+- **Environment:** urban crowding, inadequate water storage and waste management, and international travel/trade all help the virus and its mosquito vector spread.
+
+**Risk Factors & Outcomes**
+
+- Risk factors: living in or travelling to a dengue-endemic urban area; uncovered household water-storage containers nearby; a prior dengue infection (raises the risk of severe dengue on reinfection).
+- Most infections are mild or symptom-free and resolve in **1–2 weeks** without specific treatment.
+- Severe dengue can follow: severe abdominal pain, persistent vomiting, rapid breathing, bleeding gums or nose, blood in vomit or stool, fatigue, restlessness, pale/cold skin — this needs urgent hospital care and can be fatal without it.
+
+**Primary Prevention**
+
+- Eliminate mosquito breeding sites: cover, empty, and clean domestic water-storage containers weekly; dispose of solid waste properly; remove other artificial containers that can hold water.
+- Personal protection: clothing that covers as much of the body as possible, mosquito repellents (DEET, Picaridin, or IR3535), window screens, and treated mosquito nets if sleeping during the day.
+- A dengue vaccine (**QDenga**) is licensed in some countries, but WHO currently recommends it only for **ages 6–16 in high-transmission settings** — it is not yet a general-population tool.
+
+**Early Diagnosis & Treatment**
+
+- Symptoms usually begin **4–10 days** after infection: high fever, severe headache, pain behind the eyes, muscle and joint pain, nausea, vomiting, rash.
+- Severe-dengue warning signs often appear **after the fever has gone** — this is exactly when people may mistakenly think they're recovering, so it is the moment to seek care, not relax.
+- There is **no specific antiviral treatment**; manage pain/fever with **paracetamol only** (avoid ibuprofen and aspirin, which raise bleeding risk); severe dengue requires hospitalization.
+- WHO stresses that **early detection and prompt medical care greatly lower fatality** from severe dengue.
+
+**Sources:** [WHO — Dengue and severe dengue (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- डेंगू मच्छरों से फैलने वाला एक वायरल संक्रमण है, जो दुनिया भर के उष्णकटिबंधीय और उपोष्णकटिबंधीय क्षेत्रों में, ज़्यादातर शहरी व अर्ध-शहरी इलाकों में पाया जाता है (विश्व स्वास्थ्य संगठन)।
+- विश्व स्वास्थ्य संगठन के एक मॉडल अनुमान के अनुसार हर साल **39 करोड़** संक्रमण होते हैं, जिनमें से लगभग 9.6 करोड़ में लक्षण दिखते हैं; संगठन के अपने मुख्य तथ्य **10 से 40 करोड़** संक्रमण प्रति वर्ष का व्यापक दायरा बताते हैं।
+- **दुनिया की लगभग आधी आबादी अब खतरे में है**, और डेंगू 100 से अधिक देशों में स्थानिक (endemic) है; अकेले 2025 के पहले सात महीनों में ही विश्व स्वास्थ्य संगठन को 97 देशों से 40 लाख से अधिक मामलों और 3,000 से अधिक मौतों की जानकारी मिली।
+- हाल के वर्षों में वैश्विक मामलों की संख्या तेज़ी से बढ़ी है — वर्ष 2000 में लगभग 5 लाख से बढ़कर **2024 में 1.46 करोड़**, जिस वर्ष डेंगू से जुड़ी 12,000 से अधिक मौतें दर्ज हुईं।
+- *इस पोस्टर के अपने आंकड़ों पर एक टिप्पणी:* संग्रहालय की तस्वीर में चमक के कारण पोस्टर के कुछ आंकड़े ("हर कुछ मिनट में एक मौत" जैसी पंक्ति, और "लगभग 4 अरब लोगों को खतरा") स्पष्ट रूप से पढ़ना मुश्किल है। सही अंक का अंदाज़ा लगाने के बजाय, यह लेख ऊपर दिए गए विश्व स्वास्थ्य संगठन के वर्तमान आधिकारिक आंकड़ों का उपयोग करता है — पोस्टर का "लगभग 4 अरब लोगों को खतरा" वाक्य संगठन के एक पुराने इन्फोग्राफिक से मिलता-जुलता है, और संगठन के वर्तमान "लगभग आधी आबादी" वाले अनुमान के करीब ही है।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- **एजेंट:** डेंगू वायरस, जो संक्रमित मच्छर के काटने से मनुष्यों में फैलता है।
+- **वाहक:** मुख्य रूप से **मादा एडीज़ एजिप्टाई मच्छर** (अन्य एडीज़ प्रजातियों की भूमिका गौण है); ये मच्छर **दिन में काटते हैं**, और घरों के आस-पास **पानी जमा रखने वाले कृत्रिम पात्रों** में पनपते हैं (विश्व स्वास्थ्य संगठन)।
+- **होस्ट:** कोई भी संक्रमित हो सकता है; विश्व स्वास्थ्य संगठन के अनुसार **दूसरी बार संक्रमित होने वालों में गंभीर डेंगू का खतरा अधिक** होता है।
+- **वातावरण:** शहरी भीड़भाड़, अपर्याप्त जल भंडारण व कचरा प्रबंधन, तथा अंतरराष्ट्रीय यात्रा/व्यापार — ये सभी वायरस और उसके मच्छर वाहक को फैलने में मदद करते हैं।
+
+**जोखिम कारक एवं परिणाम**
+
+- जोखिम कारक: डेंगू-प्रभावित शहरी क्षेत्र में रहना या वहां यात्रा करना; आस-पास खुले जल-भंडारण पात्र; पहले डेंगू हो चुका होना (दोबारा संक्रमण पर गंभीर डेंगू का खतरा बढ़ाता है)।
+- अधिकतर संक्रमण हल्के होते हैं या बिना लक्षण के **1-2 सप्ताह** में अपने आप ठीक हो जाते हैं।
+- गंभीर डेंगू में: पेट में तेज़ दर्द, लगातार उल्टी, तेज़ सांस, मसूड़ों या नाक से खून, उल्टी या मल में खून, थकान, बेचैनी, त्वचा का पीला व ठंडा पड़ना — इसके लिए तुरंत अस्पताल में इलाज ज़रूरी है, वरना यह जानलेवा हो सकता है।
+
+**प्राथमिक रोकथाम**
+
+- मच्छरों के प्रजनन स्थल खत्म करें: घरेलू जल-भंडारण पात्रों को हर हफ्ते ढककर, खाली करके और साफ करके रखें; ठोस कचरे का सही निपटान करें; पानी जमा कर सकने वाले अन्य कृत्रिम पात्र हटा दें।
+- व्यक्तिगत सुरक्षा: शरीर को अधिकतम ढकने वाले कपड़े, मच्छर भगाने वाली क्रीम (डीईईटी, पिकारिडिन, या आईआर3535), खिड़कियों पर जाली, और दिन में सोते समय उपचारित मच्छरदानी।
+- एक डेंगू टीका (**क्यूडेंगा**) कुछ देशों में उपलब्ध है, पर विश्व स्वास्थ्य संगठन फिलहाल इसे केवल **उच्च-संक्रमण क्षेत्रों में 6-16 वर्ष के बच्चों** के लिए अनुशंसित करता है — यह अभी आम जनता के लिए नहीं है।
+
+**समय रहते पहचान एवं उपचार**
+
+- लक्षण आमतौर पर संक्रमण के **4-10 दिन बाद** शुरू होते हैं: तेज़ बुखार, तेज़ सिरदर्द, आंखों के पीछे दर्द, मांसपेशियों व जोड़ों में दर्द, जी मिचलाना, उल्टी, चकत्ते।
+- गंभीर डेंगू के चेतावनी संकेत अक्सर **बुखार उतरने के बाद** दिखते हैं — यही वह समय है जब लोग ग़लती से सोच सकते हैं कि वे ठीक हो रहे हैं, इसीलिए यही सतर्क रहने का सही समय है।
+- इसका **कोई विशेष इलाज नहीं** है; दर्द/बुखार के लिए केवल **पैरासिटामोल** का उपयोग करें (आइबुप्रोफेन व एस्पिरिन से बचें, क्योंकि इनसे खून बहने का खतरा बढ़ता है); गंभीर डेंगू के लिए अस्पताल में भर्ती ज़रूरी है।
+- विश्व स्वास्थ्य संगठन के अनुसार **समय रहते पहचान और उचित चिकित्सा देखभाल** गंभीर डेंगू से मृत्यु दर को काफी कम कर देती है।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन का डेंगू तथ्य पत्रक — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::
+
+::: {.callout-caution collapse="true" title="Note on this prototype"}
+The podcast audio is synthesized speech (macOS text-to-speech), not a studio
+recording. No official short video on this specific WHO infographic was
+confirmed as reliably linkable at the time of writing, so none is included
+here.
+:::

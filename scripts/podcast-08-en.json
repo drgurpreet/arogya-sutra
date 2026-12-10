@@ -1,0 +1,16 @@
+[
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Dengue's a mosquito disease, right? Why's it a travel concern?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Yes. It's common across tropical regions including India, and travellers often have no prior immunity."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Which mosquito spreads it?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "The Aedes mosquito, active mostly during the day."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "How do I stop it breeding where I'm staying?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Empty or cover standing water, like buckets, coolers, and old tyres."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "And to avoid getting bitten?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Repellent, covered arms and legs, screens, and a bed net or coil, especially early morning and evening."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What does mild dengue feel like?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "High fever with headache, pain behind the eyes, body aches, or a rash."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "And severe dengue?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Bleeding gums, repeated vomiting, severe belly pain, or fast breathing."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What should I do if that happens?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "See a doctor immediately, and avoid travelling until you've been checked."}
+]

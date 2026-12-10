@@ -1,0 +1,60 @@
+---
+title: "Poster 6 — How Much Invisible Fat Is Hiding in Your Food"
+subtitle: "Invisible Fat and the Indian Diet"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What "Invisible Fat" Means**
+Fat that doesn't look like fat — it's built into a food itself, not the oil you can see or pour. Unlike visible fat (ghee, cooking oil, butter, fat trimmed from meat), invisible fat hides inside milk, nuts, eggs, meat, cereals, and pulses. Because it isn't seen, it's easy to eat more of it than realized.
+
+**What This Poster Shows**
+As displayed on this poster: milk and milk products ~4 g/100 ml; seeds and nuts ~25-35 g/100 g; eggs ~5 g/egg; meats ~15-20 g/100 g; cereals ~1-4 g/100 g; pulses ~1.5-5 g/100 g. The pattern matches ICMR-NIN's own description of invisible-fat sources: animal foods, nuts, and oilseeds carry the most; cereals (roughly 2-3%) and pulses (roughly 2%) carry the least.
+
+**Why It Matters**
+India's dietary guidelines recommend limiting total fat — visible plus invisible — to a defined share of daily calories. Invisible fat often goes uncounted when people only watch the cooking oil. Over time, that uncounted fat adds to calorie intake and contributes to weight gain and the risk of obesity and related non-communicable diseases.
+
+**Practical Takeaways**
+Don't just cut cooking oil — account for fat from milk, nuts, meat, and eggs too, especially with frequent or large portions. Choose lower-fat milk/dairy where reasonable; moderate rather than eliminate nuts and meat, since they remain valuable protein and micronutrient sources. Keep the overall plate balanced — ICMR-NIN's guidelines emphasise balanced proportions across cereals, pulses, vegetables, and limited fat/sugar, not fixating on one food group.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+{\bfseries\Large हिन्दी}\par\vspace{0.6em}
+```
+
+**अदृश्य वसा का क्या अर्थ है**
+यह वसा दिखती नहीं, यह किसी खाद्य पदार्थ के भीतर समाई होती है, न कि वह तेल जो देखा या डाला जा सकता है। दृश्य वसा (घी, तेल, मक्खन, मांस से अलग की गई चर्बी) के विपरीत, अदृश्य वसा दूध, मेवे, अंडे, मांस, अनाज और दालों के भीतर छिपी होती है। क्योंकि यह दिखती नहीं, इसलिए अक्सर ज़रूरत से ज़्यादा खा ली जाती है।
+
+**इस पोस्टर में क्या दिखाया गया है**
+पोस्टर के अनुसार दूध व दुग्ध उत्पाद लगभग 4 ग्राम प्रति 100 मिली, बीज व मेवे लगभग 25 से 35 ग्राम प्रति 100 ग्राम, अंडे लगभग 5 ग्राम प्रति अंडा, मांस लगभग 15 से 20 ग्राम प्रति 100 ग्राम, अनाज लगभग 1 से 4 ग्राम प्रति 100 ग्राम, तथा दालें लगभग 1.5 से 5 ग्राम प्रति 100 ग्राम। यह पैटर्न आईसीएमआर-एनआईएन के अपने विवरण से मेल खाता है, पशु-खाद्य, मेवे और तिलहन में अदृश्य वसा सबसे अधिक, अनाज और दालों में सबसे कम।
+
+**यह क्यों मायने रखता है**
+भारत के आहार दिशानिर्देश कुल वसा, दृश्य व अदृश्य दोनों, को दैनिक कैलोरी के एक निश्चित हिस्से तक सीमित रखने की सलाह देते हैं। लोग अक्सर केवल खाना पकाने के तेल पर ध्यान देते हैं और अदृश्य वसा को नज़रअंदाज़ कर देते हैं। समय के साथ, बिना हिसाब की यह वसा अतिरिक्त कैलोरी, वज़न बढ़ने, तथा मोटापे व संबंधित गैर-संचारी रोगों के खतरे में योगदान करती है।
+
+**व्यावहारिक सुझाव**
+केवल खाना पकाने का तेल कम करना काफी नहीं, दूध, मेवे, मांस और अंडों से मिलने वाली वसा का भी हिसाब रखें, खासकर यदि इन्हें बार-बार या बड़ी मात्रा में खाया जाए। जहाँ संभव हो कम वसा वाला दूध या डेयरी चुनें, मेवे और मांस को पूरी तरह हटाने के बजाय मात्रा सीमित रखें, क्योंकि ये प्रोटीन व सूक्ष्म-पोषक तत्वों के महत्वपूर्ण स्रोत हैं। थाली को संतुलित रखें, आईसीएमआर-एनआईएन के दिशानिर्देश किसी एक खाद्य समूह पर ध्यान केंद्रित करने के बजाय समग्र संतुलित अनुपात पर ज़ोर देते हैं।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- ICMR-National Institute of Nutrition. *Dietary Guidelines for Indians — A Manual* (2024). <https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf>
+- ICMR-National Institute of Nutrition. *Dietary Guidelines for Indians* booklet. <https://nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf>
+- The specific per-food figures above are as displayed on the poster itself (Station Health Organization, SMC 2 Wing Air Force); they could not be traced to one specific page of a public ICMR-NIN document during fact-checking, though they are directionally consistent with ICMR-NIN's published invisible-fat ranges for cereals and pulses.
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical or dietetic advice.*

@@ -1,0 +1,16 @@
+[
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What's invisible fat? I don't see fat on this poster's foods."},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Exactly the point. It's fat built into the food itself, not oil you can see."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Like where?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Milk, nuts, eggs, meat, even cereals and pulses, just in smaller amounts."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "So which foods have the most?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Nuts and meats top the list. Cereals and pulses have the least."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Why should I care if I don't add extra oil?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Because that hidden fat still counts toward your daily calories."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "So should I avoid nuts and milk?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "No. Just eat sensible portions, they're valuable too."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Does low-fat milk help, then?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Often yes, especially if you already eat a lot of invisible fat elsewhere."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "So what's the real takeaway?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Count all your fat, not just the oil in your pan."}
+]

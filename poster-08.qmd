@@ -1,0 +1,179 @@
+---
+title: "Dengue — Information for Travellers"
+subtitle: "Protecting yourself before, during, and after travel"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-bug"></i>
+<span class="icon-caption">Vector-borne disease</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-08.png){fig-alt="Poster: Dengue - information for travellers, scans/museum.pdf page 8, Station Health Organization, SMC 2 Wing Air Force" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-08-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-08-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** Dengue's a mosquito disease, right? Why's it a travel concern?
+
+**Expert:** Yes. It's common across tropical regions including India, and travellers often have no prior immunity.
+
+**Student:** Which mosquito spreads it?
+
+**Expert:** The Aedes mosquito, active mostly during the day.
+
+**Student:** How do I stop it breeding where I'm staying?
+
+**Expert:** Empty or cover standing water, like buckets, coolers, and old tyres.
+
+**Student:** And to avoid getting bitten?
+
+**Expert:** Repellent, covered arms and legs, screens, and a bed net or coil, especially early morning and evening.
+
+**Student:** What does mild dengue feel like?
+
+**Expert:** High fever with headache, pain behind the eyes, body aches, or a rash.
+
+**Student:** And severe dengue?
+
+**Expert:** Bleeding gums, repeated vomiting, severe belly pain, or fast breathing.
+
+**Student:** What should I do if that happens?
+
+**Expert:** See a doctor immediately, and avoid travelling until you've been checked.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-08-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-08-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** डेंगू मच्छर से होने वाली बीमारी है, है ना? यह यात्रियों के लिए चिंता का विषय क्यों है?
+
+**विशेषज्ञ:** हां, यह भारत समेत कई उष्णकटिबंधीय इलाकों में आम है, और यात्रियों में अक्सर पहले से प्रतिरक्षा नहीं होती।
+
+**छात्रा:** इसे कौन सा मच्छर फैलाता है?
+
+**विशेषज्ञ:** एडीज़ मच्छर, जो मुख्यतः दिन में सक्रिय रहता है।
+
+**छात्रा:** जहां मैं ठहरा हूं वहां इसकी ब्रीडिंग कैसे रोकूं?
+
+**विशेषज्ञ:** खड़े पानी को खाली करें या ढकें, जैसे बाल्टी, कूलर, और पुराने टायर।
+
+**छात्रा:** और काटने से बचने के लिए?
+
+**विशेषज्ञ:** रिपेलेंट लगाएं, हाथ-पैर ढकें, जाली और मच्छरदानी या कॉइल का उपयोग करें, खासकर सुबह और शाम को।
+
+**छात्रा:** हल्का डेंगू कैसा महसूस होता है?
+
+**विशेषज्ञ:** तेज़ बुखार के साथ सिरदर्द, आंखों के पीछे दर्द, बदन दर्द, या चकत्ते।
+
+**छात्रा:** और गंभीर डेंगू?
+
+**विशेषज्ञ:** मसूड़ों से खून, बार-बार उल्टी, पेट में तेज़ दर्द, या तेज़ सांस।
+
+**छात्रा:** ऐसा हो तो मुझे क्या करना चाहिए?
+
+**विशेषज्ञ:** तुरंत डॉक्टर से मिलें, और जांच होने तक यात्रा न करें।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-08.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- Dengue is a mosquito-borne viral disease widespread across tropical and subtropical regions, including much of India (WHO).
+- Caused by one of **four dengue virus serotypes**, transmitted by *Aedes* mosquitoes (CDC).
+- There is **no specific antiviral treatment** — care is supportive, which is why prevention matters most for travellers (WHO).
+
+**Epidemiological Triad / Web of Causation**
+
+- **Agent:** dengue virus, carried and transmitted by *Aedes* mosquitoes.
+- **Host:** travellers and residents of endemic areas, especially those without prior immunity; a pregnant woman can pass the virus to her fetus during pregnancy or around the time of birth (CDC).
+- **Environment:** stagnant water in containers, coolers, tyres, and similar receptacles where *Aedes* breeds, plus limited mosquito-bite protection while travelling.
+
+**Risk Factors & Outcomes**
+
+- *Risk factors:* travel or residence in a dengue-endemic area, limited bite protection, and time spent outdoors.
+- *Aedes* mosquitoes are active through the day, with generally elevated biting activity around early morning and evening (entomological studies; CDC notes they bite day and night).
+- *Outcomes:* most infections are **mild and self-limiting**, resolving in 1-2 weeks (WHO). A minority progress to **severe dengue** as the fever subsides, which can become life-threatening without prompt care.
+
+**Primary Prevention**
+
+- **Reduce breeding sites:** empty or cover standing water — buckets, coolers, water containers, old tyres (WHO, CDC).
+- **Reduce bites:** use an insect repellent, wear long sleeves and trousers, use window/door screens, insecticide-treated bed nets, coils, or vaporizers (CDC).
+- Take extra care around early morning and evening hours, when *Aedes* activity tends to be higher.
+- No dengue vaccine is recommended for most travellers; avoiding bites remains the main defence (CDC).
+
+**Early Diagnosis & Treatment**
+
+- *Mild dengue:* high fever together with at least two of — headache, pain behind the eyes, nausea/vomiting, swollen glands, joint/muscle/bone pain, or rash (WHO).
+- *Warning signs of severe dengue* (usually 3-7 days after fever starts, often as temperature drops below 38°C/100°F): severe abdominal pain, persistent vomiting, bleeding gums, blood in vomit, rapid breathing, or marked fatigue (WHO).
+- **Seek medical care immediately** if any warning sign appears, and avoid further travel until assessed.
+
+**Sources:** [WHO — Dengue and severe dengue](https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue) · [CDC — Preventing Dengue](https://www.cdc.gov/dengue/prevention/index.html) · [CDC — Dengue During Pregnancy](https://www.cdc.gov/dengue/hcp/clinical-signs/pregnancy.html) · [CDC — Symptoms of Dengue and Testing](https://www.cdc.gov/dengue/symptoms/)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- डेंगू एक मच्छर जनित विषाणु रोग है, जो भारत के अधिकांश हिस्सों सहित उष्णकटिबंधीय व उपोष्णकटिबंधीय क्षेत्रों में व्यापक है (विश्व स्वास्थ्य संगठन)।
+- यह डेंगू विषाणु के **चार प्रकारों** में से किसी एक से होता है, जो एडीज़ मच्छर द्वारा फैलता है (सीडीसी)।
+- इसका **कोई विशेष एंटीवायरल उपचार नहीं** है — उपचार केवल सहायक होता है, इसीलिए यात्रियों के लिए रोकथाम सबसे महत्वपूर्ण है (विश्व स्वास्थ्य संगठन)।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- **एजेंट:** डेंगू विषाणु, जो एडीज़ मच्छर द्वारा फैलता है।
+- **होस्ट:** प्रभावित क्षेत्रों के यात्री व निवासी, विशेषकर जिनमें पहले से प्रतिरक्षा न हो; गर्भवती महिला गर्भावस्था या प्रसव के समय अपने भ्रूण को भी संक्रमित कर सकती है (सीडीसी)।
+- **वातावरण:** बाल्टी, कूलर, टायर आदि में खड़ा पानी जहां एडीज़ मच्छर पनपता है, साथ ही यात्रा के दौरान मच्छर से बचाव की कमी।
+
+**जोखिम कारक एवं परिणाम**
+
+- *जोखिम कारक:* डेंगू-प्रभावित क्षेत्र की यात्रा या निवास, मच्छर से बचाव की कमी, और बाहर अधिक समय बिताना।
+- एडीज़ मच्छर पूरे दिन सक्रिय रहता है, सुबह और शाम के समय सामान्यतः अधिक सक्रियता के साथ (कीट-विज्ञान अध्ययन; सीडीसी के अनुसार यह दिन और रात दोनों में काटता है)।
+- *परिणाम:* अधिकांश संक्रमण **हल्के** होते हैं और 1-2 हफ्तों में ठीक हो जाते हैं (विश्व स्वास्थ्य संगठन)। कुछ मामलों में बुखार उतरते समय **गंभीर डेंगू** हो सकता है, जो समय पर उपचार न मिलने पर जानलेवा हो सकता है।
+
+**प्राथमिक रोकथाम**
+
+- **ब्रीडिंग रोकें:** खड़ा पानी खाली करें या ढकें — बाल्टी, कूलर, पानी के बर्तन, पुराने टायर (विश्व स्वास्थ्य संगठन, सीडीसी)।
+- **काटने से बचाव:** रिपेलेंट लगाएं, लंबी आस्तीन व पैंट पहनें, खिड़की-दरवाज़ों पर जाली, कीटनाशक-उपचारित मच्छरदानी, कॉइल या वेपोराइज़र का उपयोग करें (सीडीसी)।
+- सुबह और शाम के समय विशेष सावधानी बरतें, जब एडीज़ मच्छर सामान्यतः अधिक सक्रिय रहता है।
+- अधिकांश यात्रियों के लिए डेंगू का टीका सुझाया नहीं जाता; काटने से बचाव ही मुख्य उपाय है (सीडीसी)।
+
+**समय रहते पहचान एवं उपचार**
+
+- *हल्का डेंगू:* तेज़ बुखार के साथ कम से कम दो लक्षण — सिरदर्द, आंखों के पीछे दर्द, जी मिचलाना/उल्टी, गांठों में सूजन, जोड़ों/मांसपेशियों/हड्डी में दर्द, या चकत्ते (विश्व स्वास्थ्य संगठन)।
+- *गंभीर डेंगू के चेतावनी संकेत* (आमतौर पर बुखार शुरू होने के 3-7 दिन बाद, अक्सर तापमान 38°C से नीचे गिरने पर): पेट में तेज़ दर्द, बार-बार उल्टी, मसूड़ों से खून, उल्टी में खून, तेज़ सांस, या अत्यधिक थकान (विश्व स्वास्थ्य संगठन)।
+- किसी भी चेतावनी संकेत पर **तुरंत चिकित्सकीय सहायता लें**, और जांच होने तक आगे यात्रा न करें।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन, अमेरिकी रोग नियंत्रण केंद्र (सीडीसी) — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::
+
+::: {.callout-caution collapse="true" title="Note on this entry"}
+The poster's specific "6-8am and 4-6pm" biting-window figure could not be traced to an exact WHO or CDC statement — CDC describes *Aedes* as biting "day and night," while peer-reviewed entomological studies broadly support elevated biting activity around early morning and early evening. Both points are presented above with that distinction in mind. CDC confirms dengue can pass from a pregnant woman to her fetus during pregnancy or around birth. No official short video specific to this poster's travel-advisory framing was found, so none is linked here. The podcast audio is synthesized speech (macOS text-to-speech), not a studio recording.
+:::

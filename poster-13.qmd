@@ -1,0 +1,183 @@
+---
+title: "Non-Communicable Diseases (NCDs)"
+subtitle: "The Shared Risk-Factor Picture Behind Heart Disease, Cancer, Diabetes & Chronic Lung Disease"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-activity"></i>
+<span class="icon-caption">NCD risk factors</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-13.png){fig-alt="Poster: Non Communicable Diseases (NCDs) — includes cardiovascular disease, diabetes mellitus, chronic obstructive pulmonary disease, and cancer, with a risk-factor wheel (high blood pressure, physical inactivity, obesity, raised cholesterol, decreased vegetable and fruit intake, raised blood glucose, alcohol, tobacco use) — scans/museum.pdf, page 13 — Station Health Organization, SMC 2 Wing Air Force" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-13-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-13-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** This poster has a wheel with lots of arrows. What's it showing?
+
+**Expert:** It's the main risk factors that lead to four big disease groups, called NCDs.
+
+**Student:** What are NCDs exactly?
+
+**Expert:** Non-communicable diseases: heart disease, cancer, diabetes, and chronic lung disease.
+
+**Student:** How big a problem are they really?
+
+**Expert:** WHO says they cause about 43 million deaths a year, more than any other cause.
+
+**Student:** If they're not infections, what causes them?
+
+**Expert:** A handful of shared risk factors: tobacco, alcohol, unhealthy diet, and inactivity.
+
+**Student:** And the poster's inner circle: blood pressure, glucose, cholesterol?
+
+**Expert:** Those build up from those habits, then lead straight to heart attack or stroke.
+
+**Student:** Can any of this actually be prevented?
+
+**Expert:** Most of it. Quitting tobacco, eating more vegetables, and staying active cut the risk a lot.
+
+**Student:** Does the Air Force do anything about this?
+
+**Expert:** Yes, the Station Health Organisation screens for blood pressure, sugar, and some cancers.
+
+**Student:** Who should get screened?
+
+**Expert:** Anyone over 30, ideally every year, even without symptoms.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-13-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-13-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** इस पोस्टर में एक पहिया और ढेर सारे तीर हैं। यह क्या दिखा रहा है?
+
+**विशेषज्ञ:** चार बड़ी बीमारियों के जोखिम कारक, जिन्हें एनसीडी कहते हैं।
+
+**छात्रा:** एनसीडी असल में क्या हैं?
+
+**विशेषज्ञ:** हृदय रोग, कैंसर, मधुमेह, और फेफड़ों की पुरानी बीमारी।
+
+**छात्रा:** ये कितनी बड़ी समस्या हैं?
+
+**विशेषज्ञ:** हर साल लगभग चार करोड़ तीस लाख मौतें, किसी भी और कारण से ज़्यादा।
+
+**छात्रा:** अगर ये संक्रमण नहीं हैं, तो कारण क्या है?
+
+**विशेषज्ञ:** तंबाकू, शराब, असंतुलित आहार, और शारीरिक निष्क्रियता।
+
+**छात्रा:** और भीतरी घेरा: रक्तचाप, शर्करा, कोलेस्ट्रॉल?
+
+**विशेषज्ञ:** ये इन्हीं आदतों से बढ़ते हैं, फिर दिल के दौरे या लकवे तक ले जाते हैं।
+
+**छात्रा:** क्या इसे रोका जा सकता है?
+
+**विशेषज्ञ:** ज़्यादातर हाँ। तंबाकू छोड़ना, सब्ज़ियां खाना, और सक्रिय रहना जोखिम बहुत कम करता है।
+
+**छात्रा:** क्या इसकी जांच यहाँ होती है?
+
+**विशेषज्ञ:** हाँ, स्टेशन स्वास्थ्य संगठन तीस वर्ष से ऊपर सभी की जांच करता है।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-13.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- Non-communicable diseases (NCDs) — mainly **cardiovascular disease**, **cancers**, **chronic respiratory disease**, and **diabetes** — are now the world's leading cause of death.
+- WHO's latest estimate: NCDs caused about **43 million deaths in 2021**, roughly **three-quarters of all non-pandemic deaths globally** (WHO, 2025).
+- India runs a dedicated national programme for this burden: the **NP-NCD**, formerly **NPCDCS** (National Programme for Prevention and Control of Cancer, Diabetes, Cardiovascular Disease and Stroke), under MoHFW's National Health Mission.
+
+**Epidemiological Triad / Web of Causation**
+
+- NCDs aren't caused by a single infectious agent — they develop from a **web of interacting risk factors** over years, not a one-cause-one-effect model.
+- WHO's four shared **behavioural risk factors**: tobacco use, harmful alcohol use, unhealthy diet (low fruit/vegetable intake), physical inactivity.
+- These drive **intermediate biological risk factors** — raised blood pressure, raised blood glucose, abnormal cholesterol, obesity — exactly the inner wheel shown on this poster.
+- Urbanisation, sedentary occupations, processed-food availability, and ageing populations all interact with these behaviours.
+
+**Risk Factors & Outcomes**
+
+- Modifiable behavioural risks: tobacco, alcohol, unhealthy diet, inactivity.
+- These compound into intermediate risks: hypertension, hyperglycaemia, dyslipidaemia, excess body weight.
+- Which in turn drive the **four major NCD outcomes**: heart attack/stroke, cancers, COPD/asthma, and diabetes complications (kidney, eye, nerve damage).
+- A large share of NCD deaths occur **prematurely** (before age 70), disproportionately in low- and middle-income countries including India.
+
+**Primary Prevention**
+
+- Individual level: avoid tobacco and alcohol, eat more fruits and vegetables, stay physically active, maintain a healthy body weight.
+- Population level — WHO's "best buy" interventions: tobacco taxation, salt reduction, restricting alcohol marketing.
+- India's **NP-NCD** programme supports this through health promotion and awareness campaigns.
+
+**Early Diagnosis & Treatment**
+
+- NP-NCD (formerly NPCDCS) runs **population-based screening** for diabetes, hypertension, and oral/breast/cervical cancers in people over 30.
+- Delivered via frontline health workers (ASHA/ANM/MPW) at Health and Wellness Centres.
+- Early detection of raised blood pressure, glucose, or cholesterol allows lifestyle changes and medication before complications set in.
+- Service personnel can access these checks through the **Station Health Organisation**.
+
+**Sources:** [WHO — Noncommunicable diseases (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases) · [MoHFW, GoI — NPCDCS/NP-NCD](https://main.mohfw.gov.in/?q=node/109) · [MoHFW, GoI — NP-NCD Operational Guidelines](https://www.mohfw.gov.in/sites/default/files/NP-NCD%20Operational%20Guidelines_0.pdf)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- गैर-संचारी रोग (एनसीडी) — मुख्यतः **हृदय रोग**, **कैंसर**, **फेफड़ों की पुरानी बीमारी**, और **मधुमेह** — अब दुनिया में मृत्यु का सबसे बड़ा कारण हैं।
+- विश्व स्वास्थ्य संगठन के अनुसार 2021 में एनसीडी से लगभग **चार करोड़ तीस लाख मौतें** हुईं, जो वैश्विक महामारी-रहित मौतों का लगभग **तीन-चौथाई हिस्सा** है।
+- भारत में इस बोझ के लिए एक समर्पित राष्ट्रीय कार्यक्रम है — **एनपी-एनसीडी**, पूर्व नाम **एनपीसीडीसीएस** — स्वास्थ्य एवं परिवार कल्याण मंत्रालय की राष्ट्रीय स्वास्थ्य मिशन के अंतर्गत।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- एनसीडी किसी एक संक्रामक एजेंट से नहीं, बल्कि वर्षों में आपस में जुड़े जोखिम कारकों के **जाल** से उत्पन्न होते हैं।
+- विश्व स्वास्थ्य संगठन के चार साझा **व्यवहारगत जोखिम कारक**: तंबाकू सेवन, हानिकारक शराब सेवन, असंतुलित आहार, शारीरिक निष्क्रियता।
+- ये **मध्यवर्ती जैविक जोखिम कारकों** को बढ़ाते हैं — उच्च रक्तचाप, उच्च रक्त शर्करा, असामान्य कोलेस्ट्रॉल, मोटापा — ठीक इसी पोस्टर के भीतरी पहिये में दिखाए अनुसार।
+- शहरीकरण, गतिहीन व्यवसाय, प्रसंस्कृत भोजन की उपलब्धता, और बढ़ती आयु भी इन आदतों के साथ मिलकर असर डालते हैं।
+
+**जोखिम कारक एवं परिणाम**
+
+- परिवर्तनीय व्यवहारगत जोखिम: तंबाकू, शराब, असंतुलित आहार, निष्क्रियता।
+- ये मध्यवर्ती जोखिमों (उच्च रक्तचाप, उच्च शर्करा, असामान्य वसा, अधिक वज़न) में बदलते हैं।
+- जो फिर **चार मुख्य एनसीडी परिणामों** की ओर ले जाते हैं: दिल का दौरा/लकवा, कैंसर, फेफड़ों की पुरानी बीमारी/दमा, और मधुमेह की जटिलताएं।
+- एनसीडी से होने वाली कई मौतें **असमय** (70 वर्ष की आयु से पहले) होती हैं, विशेषकर निम्न व मध्यम आय वाले देशों में, जिसमें भारत भी शामिल है।
+
+**प्राथमिक रोकथाम**
+
+- व्यक्तिगत स्तर: तंबाकू व शराब से बचें, अधिक फल-सब्ज़ियां खाएं, शारीरिक रूप से सक्रिय रहें, स्वस्थ वज़न बनाए रखें।
+- जनसंख्या स्तर पर विश्व स्वास्थ्य संगठन के सुझाए उपाय: तंबाकू पर कर, नमक की खपत घटाना, शराब के विज्ञापन पर रोक।
+- भारत का **एनपी-एनसीडी** कार्यक्रम स्वास्थ्य प्रोत्साहन व जागरूकता अभियानों के माध्यम से इसमें सहयोग करता है।
+
+**समय रहते पहचान एवं उपचार**
+
+- एनपी-एनसीडी (पूर्व एनपीसीडीसीएस) 30 वर्ष से ऊपर के लोगों में **जनसंख्या-आधारित जांच** करता है — मधुमेह, उच्च रक्तचाप, तथा मुख/स्तन/गर्भाशय-ग्रीवा कैंसर।
+- आशा/एएनएम/एमपीडब्ल्यू जैसे अग्रिम-पंक्ति स्वास्थ्य कर्मियों द्वारा स्वास्थ्य एवं कल्याण केंद्रों पर दी जाती है।
+- समय रहते पहचान जटिलताएं होने से पहले जीवनशैली में बदलाव व दवा का मौका देती है।
+- सेवा-कर्मी **स्टेशन स्वास्थ्य संगठन** के माध्यम से यह जांच करा सकते हैं।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन, स्वास्थ्य एवं परिवार कल्याण मंत्रालय (भारत सरकार) — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

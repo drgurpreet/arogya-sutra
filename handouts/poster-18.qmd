@@ -1,0 +1,66 @@
+---
+title: "Poster 18 — What Is Ideal Body Weight?"
+subtitle: "Healthy Weight, BMI, and NCD Risk"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+Ideal or healthy body weight is not one fixed number — it depends on height, age, and sex, and is usually screened for using Body Mass Index (BMI = weight in kg / height in m²). WHO's global adult bands are: underweight below 18.5, healthy 18.5–24.9, overweight 25 and above, obese 30 and above (WHO, 2026). But a 2004 WHO Expert Consultation (published in *The Lancet*) found that Asian populations, including Indians, develop diabetes and cardiovascular disease at *lower* BMI levels than Western populations do, and recommended lower Asian action points — overweight from 23, obese from 27.5 — which India's more recent dietary guidance also reflects. As the poster states, the more weight one gains, the greater the risk for non-communicable diseases (NCDs).
+
+**Epidemiological Triad / Web of Causation**
+Agent: a sustained excess of energy intake over energy expenditure, not a pathogen. Host: age, sex, genetics, metabolic rate, and conditions such as thyroid disorders or certain medications that promote weight gain. Environment: easy access to calorie-dense processed food, sedentary jobs and transport, screen time, and urban lifestyles that reduce daily incidental activity. Small, sustained energy surpluses compound into significant weight gain over months to years.
+
+**Risk Factors & Outcomes**
+Risk factors: low physical activity, poor diet quality, poor sleep, chronic stress, sedentary occupation. Outcomes of excess weight, as the poster itself lists: heart disease, diabetes, stroke, depression, certain cancers, high blood pressure, and high blood cholesterol. Being significantly underweight carries its own risks (nutrient deficiency, weaker immunity) and should also prompt a check, even though this poster's own framing is about excess weight.
+
+**Primary Prevention**
+Maintain energy balance through regular physical activity and a balanced diet (see this site's physical-activity and diet posters). Track weight as a trend over months, not a single reading, since gradual creep is easier to correct early than later. Pair BMI with waist circumference (see that poster on this site), since BMI alone does not capture where fat is distributed on the body.
+
+**Early Diagnosis & Treatment**
+A simple self-check: weigh yourself, measure height, calculate BMI, and compare against the Asian/Indian cutoffs above rather than the Western ones. If overweight or obese, a clinician can assess further with waist circumference, blood pressure, blood sugar, and a lipid profile, since BMI is a screening tool rather than a diagnosis on its own. Management should be individualised with a healthcare provider's guidance rather than self-directed extreme measures. Service personnel may approach the Station Health Organisation for a baseline assessment.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+आदर्श या स्वस्थ शरीर भार कोई एक निश्चित संख्या नहीं है — यह ऊंचाई, आयु और लिंग पर निर्भर करता है, और आमतौर पर बॉडी मास इंडेक्स यानी बीएमआई (वज़न किलोग्राम में भाग ऊंचाई मीटर के वर्ग में) से जांचा जाता है। विश्व स्वास्थ्य संगठन की वैश्विक श्रेणियां हैं: कम वज़न 18.5 से नीचे, स्वस्थ 18.5 से 24.9, अधिक वज़न 25 और ऊपर, मोटापा 30 और ऊपर (विश्व स्वास्थ्य संगठन, 2026)। परंतु 2004 के एक विश्व स्वास्थ्य संगठन विशेषज्ञ परामर्श ने द लैंसेट में प्रकाशित अध्ययन में पाया कि भारतीयों सहित एशियाई आबादी में पश्चिमी आबादी की तुलना में कम बीएमआई पर ही मधुमेह व हृदय रोग का खतरा बढ़ जाता है, इसलिए एशियाई मानक कम रखने की सिफारिश की गई — अधिक वज़न 23 से, मोटापा 27.5 से — भारत के हाल के आहार दिशानिर्देशों में भी यही झलकता है। जैसा पोस्टर कहता है, जितना अधिक वज़न बढ़ता है, असंचारी रोगों यानी एनसीडी का खतरा उतना ही अधिक होता है।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+एजेंट: ऊर्जा व्यय से अधिक ऊर्जा सेवन का निरंतर बना रहना, कोई रोगाणु नहीं। होस्ट: आयु, लिंग, आनुवंशिकता, उपापचय दर, तथा थायरॉइड जैसी स्थितियां या वज़न बढ़ाने वाली दवाएं। वातावरण: कैलोरी-सघन प्रसंस्कृत भोजन की आसान उपलब्धता, गतिहीन नौकरियां व परिवहन, स्क्रीन पर अधिक समय, तथा शहरी जीवनशैली जो दैनिक गतिविधि घटाती है। छोटी-छोटी निरंतर ऊर्जा अधिकता महीनों-वर्षों में बड़े वज़न वृद्धि में बदल जाती है।
+
+**जोखिम कारक एवं परिणाम**
+जोखिम कारक: कम शारीरिक गतिविधि, खराब आहार गुणवत्ता, अपर्याप्त नींद, दीर्घकालिक तनाव, गतिहीन व्यवसाय। अधिक वज़न के परिणाम, जैसा पोस्टर स्वयं बताता है: हृदय रोग, मधुमेह, लकवा, अवसाद, कुछ कैंसर, उच्च रक्तचाप, तथा उच्च रक्त कोलेस्ट्रॉल। काफी कम वज़न होने के भी अपने जोखिम हैं (पोषण की कमी, कमज़ोर रोग प्रतिरोधक क्षमता) और इसकी भी जांच करानी चाहिए, भले ही पोस्टर का ज़ोर अधिक वज़न पर है।
+
+**प्राथमिक रोकथाम**
+नियमित शारीरिक गतिविधि और संतुलित आहार से ऊर्जा संतुलन बनाए रखें। वज़न को एक ही माप से नहीं, बल्कि महीनों के रुझान के रूप में देखें, क्योंकि धीरे-धीरे बढ़ता वज़न शुरुआत में ही ठीक करना आसान होता है। बीएमआई के साथ कमर की परिधि भी मापें, क्योंकि बीएमआई अकेले यह नहीं बताता कि चर्बी शरीर में कहां जमा है।
+
+**समय रहते पहचान एवं उपचार**
+सरल स्व-जांच: अपना वज़न व ऊंचाई मापें, बीएमआई निकालें, और इसे पश्चिमी नहीं बल्कि ऊपर दिए एशियाई/भारतीय मानकों से तुलना करें। यदि अधिक वज़न या मोटापा हो, तो चिकित्सक कमर परिधि, रक्तचाप, रक्त शर्करा व लिपिड प्रोफ़ाइल से आगे जांच कर सकते हैं, क्योंकि बीएमआई केवल एक जांच उपकरण है, स्वयं में निदान नहीं। उपचार चिकित्सक के मार्गदर्शन में व्यक्तिगत होना चाहिए, स्वयं कोई अतिवादी उपाय अपनाने के बजाय। सेवा-कर्मी आधारभूत जांच हेतु स्टेशन स्वास्थ्य संगठन से सम्पर्क कर सकते हैं।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Obesity and overweight* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight>
+- WHO Expert Consultation (2004). *Appropriate body-mass index for Asian populations and its implications for policy and intervention strategies.* The Lancet, 363(9403), 157–163. <https://doi.org/10.1016/S0140-6736(03)15268-3>
+- ICMR-National Institute of Nutrition. *Dietary Guidelines for Indians* (2024 edition) — reflects lower Asian BMI action points for overweight/obesity.
+
+*Prepared for the Station Health Organization museum resource page. Not a substitute for clinical advice.*

@@ -1,0 +1,179 @@
+---
+title: "Rational Antibiotic Use"
+subtitle: "If Your Doctor Prescribes an Antibiotic — Use It Right (MoHFW, GoI)"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-capsule"></i>
+<span class="icon-caption">Antibiotic resistance</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-14.png){fig-alt="Poster: If your doctor decides an antibiotic is the best treatment when you're sick — take them exactly as your doctor tells you, do not share your antibiotics with others, do not take antibiotic prescribed for someone else — Ministry of Health and Family Welfare, Government of India, Stop AMR campaign, scans/museum.pdf, page 14 — Station Health Organization, SMC 2 Wing Air Force" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-14-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-14-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** This poster is just about antibiotics. Why does it need a whole campaign?
+
+**Expert:** Because misusing them creates antimicrobial resistance, or AMR — a huge global threat.
+
+**Student:** What exactly is AMR?
+
+**Expert:** It's when bacteria evolve so antibiotics stop working against them.
+
+**Student:** Is that actually common?
+
+**Expert:** Very. WHO links bacterial AMR to over 4.7 million deaths worldwide in 2021 alone.
+
+**Student:** What causes bacteria to become resistant like that?
+
+**Expert:** Mainly misuse — wrong antibiotic, wrong dose, or stopping a course too early.
+
+**Student:** So what does this poster actually tell people to do?
+
+**Expert:** Three things: take it exactly as prescribed, never share it, never take someone else's.
+
+**Student:** So one patient's choice really matters?
+
+**Expert:** Exactly. Every unnecessary or incomplete course makes resistant bacteria more likely to survive.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-14-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-14-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** यह पोस्टर तो बस एंटीबायोटिक के बारे में है। इसके लिए पूरा अभियान क्यों?
+
+**विशेषज्ञ:** क्योंकि गलत इस्तेमाल से एंटीमाइक्रोबियल प्रतिरोध यानी "एएमआर" पैदा होता है — एक बड़ा वैश्विक खतरा।
+
+**छात्रा:** एएमआर असल में है क्या?
+
+**विशेषज्ञ:** यह तब होता है जब बैक्टीरिया इस तरह बदल जाते हैं कि एंटीबायोटिक असर करना बंद कर देते हैं।
+
+**छात्रा:** क्या यह सच में आम समस्या है?
+
+**विशेषज्ञ:** बहुत। विश्व स्वास्थ्य संगठन के अनुसार 2021 में दुनिया भर में इससे जुड़ी 47 लाख से अधिक मौतें हुईं।
+
+**छात्रा:** बैक्टीरिया ऐसे प्रतिरोधी क्यों बन जाते हैं?
+
+**विशेषज्ञ:** मुख्यतः गलत इस्तेमाल से — गलत दवा, गलत मात्रा, या कोर्स बीच में छोड़ देना।
+
+**छात्रा:** तो यह पोस्टर लोगों को क्या करने को कहता है?
+
+**विशेषज्ञ:** तीन बातें: जैसा बताया वैसा ही लें, किसी को न बाँटें, किसी और की दवा न लें।
+
+**छात्रा:** तो एक मरीज़ की पसंद सच में मायने रखती है?
+
+**विशेषज्ञ:** बिल्कुल। हर अनावश्यक या अधूरा कोर्स प्रतिरोधी बैक्टीरिया के बचने की संभावना बढ़ाता है।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-14.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- **Antimicrobial resistance (AMR)** occurs when bacteria, viruses, fungi, or parasites stop responding to the medicines designed to kill them, making infections harder or impossible to treat (WHO).
+- WHO estimates bacterial AMR was **associated with more than 4.7 million deaths globally in 2021** (GBD 2021 AMR Collaborators, *The Lancet*, 2024, cited via WHO).
+- Roughly **1 in 6** laboratory-confirmed bacterial infections worldwide were resistant to antibiotics in 2023 (WHO surveillance data).
+- India published its own **National Action Plan on Antimicrobial Resistance (NAP-AMR)** in 2017 to address this threat nationally.
+
+**Epidemiological Triad / Web of Causation**
+
+- **Agent:** bacteria (and other microbes) that develop resistance mechanisms under repeated or incorrect antibiotic exposure.
+- **Host:** any patient — but misuse is far more likely when a prescribed course isn't followed, when leftover antibiotics are shared, or when antibiotics are bought without a prescription.
+- **Environment:** easy over-the-counter antibiotic availability, inconsistent infection control in healthcare settings, and antibiotic use in animals/agriculture all contribute.
+- WHO and India's NAP-AMR both frame this as a **"One Health"** issue — human, animal, and environmental antibiotic use are linked, so action is needed across all three.
+
+**Risk Factors & Outcomes**
+
+- *Risk factors for resistance spreading:* self-medicating with antibiotics, stopping a course early once symptoms ease, sharing leftover medicines, taking an antibiotic prescribed for someone else.
+- *Protective practices:* only taking antibiotics a qualified doctor has prescribed, completing the full course, never sharing or reusing leftovers — exactly what this poster states.
+- *Outcomes of resistant infections:* longer illness, higher risk of complications, costlier and more toxic second-line drugs, and a higher chance of death — the basis of WHO's >4.7 million-death estimate above.
+
+**Primary Prevention**
+
+- *This poster's own guidance:* if your doctor decides an antibiotic is the best treatment — take it **exactly as your doctor tells you**.
+- **Do not share** your antibiotics with others.
+- **Do not take** an antibiotic prescribed for someone else — it may not be the right one for your infection.
+- India's NAP-AMR strategic priorities add: optimise antimicrobial use across human, animal, and food sectors; strengthen infection prevention and control; improve surveillance; and raise public awareness.
+
+**Early Diagnosis & Treatment**
+
+- See a qualified doctor rather than self-medicating or buying antibiotics without a prescription.
+- Complete the full prescribed course even once symptoms improve, so surviving bacteria don't become the resistant ones that spread.
+- Hospitals are increasingly adopting **Antimicrobial Stewardship Programmes** to guide more rational prescribing.
+- Service personnel with questions about a prescribed antibiotic can speak with Station Health Organisation clinicians directly.
+
+**Sources:** [WHO — Antimicrobial resistance (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance) · [WHO India — National Action Plan on Antimicrobial Resistance (NAP-AMR) 2017–2021](https://www.who.int/india/publications/m/item/national-action-plan-on-antimicrobial-resistance-(nap-amr)-2017---2021)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- **एंटीमाइक्रोबियल प्रतिरोध (एएमआर)** तब होता है जब बैक्टीरिया, वायरस, फफूंद या परजीवी उन्हें मारने के लिए बनी दवाओं पर प्रतिक्रिया देना बंद कर देते हैं, जिससे संक्रमण का इलाज कठिन या असंभव हो जाता है (विश्व स्वास्थ्य संगठन)।
+- विश्व स्वास्थ्य संगठन के अनुसार 2021 में बैक्टीरिया से जुड़े एएमआर के साथ दुनिया भर में **47 लाख से अधिक मौतें** जुड़ी थीं (2024 का एक लैंसेट अध्ययन, विश्व स्वास्थ्य संगठन द्वारा उद्धृत)।
+- 2023 में दुनिया भर में प्रयोगशाला-पुष्ट बैक्टीरिया संक्रमणों में से लगभग **छह में से एक** एंटीबायोटिक के प्रति प्रतिरोधी पाया गया।
+- भारत ने इस खतरे से निपटने के लिए 2017 में अपनी स्वयं की **एएमआर पर राष्ट्रीय कार्ययोजना** जारी की।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- **एजेंट:** बैक्टीरिया (और अन्य सूक्ष्मजीव) जो बार-बार या गलत एंटीबायोटिक सेवन से प्रतिरोधी बन जाते हैं।
+- **होस्ट:** कोई भी मरीज़ — लेकिन गलत इस्तेमाल तब कहीं अधिक होता है जब निर्धारित कोर्स पूरा न किया जाए, बची हुई दवा बाँटी जाए, या बिना पर्ची के एंटीबायोटिक खरीदी जाए।
+- **वातावरण:** एंटीबायोटिक की आसान खुली बिक्री, स्वास्थ्य केंद्रों में असंगत संक्रमण नियंत्रण, और पशुपालन/कृषि में एंटीबायोटिक का इस्तेमाल — सभी इसमें योगदान देते हैं।
+- विश्व स्वास्थ्य संगठन और भारत की राष्ट्रीय कार्ययोजना दोनों इसे **"वन हेल्थ"** दृष्टिकोण से देखते हैं — मनुष्य, पशु और पर्यावरण तीनों में एंटीबायोटिक इस्तेमाल आपस में जुड़े हैं।
+
+**जोखिम कारक एवं परिणाम**
+
+- *प्रतिरोध फैलने के जोखिम कारक:* स्वयं एंटीबायोटिक लेना, लक्षण कम होते ही कोर्स बीच में छोड़ना, बची हुई दवा बाँटना, किसी और के लिए लिखी दवा खुद लेना।
+- *सुरक्षात्मक आदतें:* केवल योग्य डॉक्टर द्वारा बताई गई एंटीबायोटिक लेना, पूरा कोर्स पूरा करना, बची हुई दवा कभी न बाँटना या दोबारा इस्तेमाल न करना — ठीक वही जो यह पोस्टर कहता है।
+- *प्रतिरोधी संक्रमण के परिणाम:* लंबी बीमारी, जटिलताओं का अधिक खतरा, महँगी व अधिक विषैली दूसरी-पंक्ति की दवाएं, और मृत्यु का अधिक जोखिम — यही ऊपर बताए 47 लाख से अधिक मौतों के अनुमान का आधार है।
+
+**प्राथमिक रोकथाम**
+
+- *इस पोस्टर के अनुसार:* यदि डॉक्टर एंटीबायोटिक को सबसे अच्छा इलाज मानें, तो उसे **डॉक्टर के बताए अनुसार ही** लें।
+- अपनी एंटीबायोटिक **किसी के साथ न बाँटें**।
+- किसी और के लिए लिखी एंटीबायोटिक **खुद न लें** — यह आपके संक्रमण के लिए सही दवा न हो सकती है।
+- भारत की राष्ट्रीय कार्ययोजना की अन्य प्राथमिकताएं: मनुष्य, पशु और खाद्य क्षेत्रों में एंटीबायोटिक के इस्तेमाल को उचित बनाना; संक्रमण नियंत्रण मज़बूत करना; निगरानी बेहतर करना; और जन-जागरूकता बढ़ाना।
+
+**समय रहते पहचान एवं उपचार**
+
+- स्वयं इलाज करने या बिना पर्ची दवा खरीदने के बजाय योग्य डॉक्टर से मिलें।
+- लक्षण ठीक होने पर भी पूरा निर्धारित कोर्स पूरा करें, ताकि बचे हुए बैक्टीरिया ही प्रतिरोधी बनकर न फैलें।
+- अस्पताल अब अधिक सही पर्चे के लिए **एंटीमाइक्रोबियल स्टूअर्डशिप कार्यक्रम** अपना रहे हैं।
+- सेवा-कर्मी किसी भी एंटीबायोटिक सम्बन्धी प्रश्न के लिए स्टेशन स्वास्थ्य संगठन के चिकित्सकों से सीधे बात कर सकते हैं।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन तथा भारत की एएमआर पर राष्ट्रीय कार्ययोजना — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::
+
+::: {.callout-caution collapse="true" title="Note on this prototype"}
+The podcast audio is synthesized speech (macOS text-to-speech), not a studio
+recording. No official short video specific to this exact MoHFW poster was
+found with a verifiable, stable link, so none is linked here.
+:::

@@ -1,0 +1,194 @@
+---
+title: "Know the Facts About Gynecologic Cancer"
+subtitle: "CDC's \"Inside Knowledge\" campaign — cervical, ovarian, uterine, vaginal & vulvar cancers"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-gender-female"></i>
+<span class="icon-caption">Gynecologic cancer awareness</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-26.png){fig-alt="Poster: 'I was lucky' — CDC Inside Knowledge: Get the Facts About Gynecologic Cancer campaign, featuring actress Cote de Pablo's cervical cancer screening testimonial — scans/museum.pdf, page 26 — Station Health Organization, SMC 2 Wing Air Force" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-26-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-26-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** This poster has a quote from an actress. Why is a celebrity on a health poster?
+
+**Expert:** It's from a real CDC campaign called "Inside Knowledge." She's sharing her own cervical cancer screening story.
+
+**Student:** What does "Inside Knowledge" actually cover?
+
+**Expert:** Five cancers: cervical, ovarian, uterine, vaginal, and vulvar.
+
+**Student:** Can all five be caught with one screening test?
+
+**Expert:** No — that's the key point. Only cervical cancer has a routine screening test.
+
+**Student:** So what about the other four?
+
+**Expert:** For those, you watch for symptoms yourself — bleeding, pain, bloating — and see a doctor if they last two weeks or more.
+
+**Student:** What causes cervical cancer specifically?
+
+**Expert:** Almost always a long-term infection with certain strains of HPV.
+
+**Student:** Can that be prevented?
+
+**Expert:** Yes — HPV vaccination, and regular Pap or HPV testing afterward. India even has its own HPV vaccine now, Cervavac.
+
+**Student:** What's the one thing to remember from this poster?
+
+**Expert:** Don't wait for symptoms to get screened — and don't ignore them either, for the cancers that have no screening test.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-26-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-26-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** इस पोस्टर पर एक अभिनेत्री का उद्धरण है। स्वास्थ्य पोस्टर पर कोई सेलिब्रिटी क्यों?
+
+**विशेषज्ञ:** यह सीडीसी के एक असली अभियान "इनसाइड नॉलेज" से है। वह अपनी खुद की सर्वाइकल कैंसर जांच की कहानी बता रही हैं।
+
+**छात्रा:** "इनसाइड नॉलेज" असल में किन कैंसरों को कवर करता है?
+
+**विशेषज्ञ:** पांच कैंसर: सर्वाइकल, ओवेरियन, यूटेराइन, वेजाइनल, और वल्वर।
+
+**छात्रा:** क्या इन सभी पांचों की जांच एक ही टेस्ट से हो सकती है?
+
+**विशेषज्ञ:** नहीं — यही मुख्य बात है। केवल सर्वाइकल कैंसर की ही नियमित जांच टेस्ट है।
+
+**छात्रा:** तो बाकी चार का क्या?
+
+**विशेषज्ञ:** उनके लिए खुद लक्षणों पर ध्यान दें — रक्तस्राव, दर्द, सूजन — और अगर यह दो हफ्ते या उससे अधिक रहे तो डॉक्टर से मिलें।
+
+**छात्रा:** सर्वाइकल कैंसर खासतौर पर किससे होता है?
+
+**विशेषज्ञ:** लगभग हमेशा एचपीवी के कुछ प्रकारों के लंबे समय तक संक्रमण से।
+
+**छात्रा:** क्या इसे रोका जा सकता है?
+
+**विशेषज्ञ:** हां — एचपीवी टीकाकरण, और उसके बाद नियमित पैप या एचपीवी जांच। भारत के पास अब अपनी खुद की एचपीवी वैक्सीन भी है, सर्वावैक।
+
+**छात्रा:** इस पोस्टर से याद रखने वाली एक बात क्या है?
+
+**विशेषज्ञ:** लक्षणों का इंतज़ार किए बिना जांच करवाएं — और जिन कैंसर की कोई जांच टेस्ट नहीं है, उनके लक्षणों को नज़रअंदाज़ भी न करें।
+:::
+:::
+:::
+
+## 📺 Watch
+
+[<span class="video-card-icon"><i class="bi bi-play-circle-fill"></i></span> <span class="video-card-title">CDC — "Knowledge Is Power: Gynecologic Cancer Symptoms"</span> <span class="video-card-meta">short PSA · official CDC campaign video</span>](https://www.youtube.com/watch?v=hTK9KXyptFo){.video-card}
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-26.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- This poster reproduces a real CDC public-awareness ad from its *Inside Knowledge: Get the Facts About Gynecologic Cancer* campaign — actress **Cote de Pablo** sharing that she was overdue for a Pap test, feared a cervical cancer diagnosis, and was relieved to get a clear result.
+- The campaign covers the **five main gynecologic cancers**: cervical, ovarian, uterine, vaginal, and vulvar.
+- Of these five, **only cervical cancer has a routine screening test** — the Pap test and/or HPV test — that can catch pre-cancerous changes early or help prevent the cancer outright. The other four are usually found only once symptoms appear.
+- In India, cervical cancer remains one of the most common cancers in women, yet national screening coverage is still very low — NFHS-5 found only about **2% of women aged 30-49 had ever been screened**.
+
+**Epidemiological Triad / Web of Causation**
+
+- Agent: persistent infection with high-risk strains of **human papillomavirus (HPV)** is the near-universal cause of cervical cancer; the other four gynecologic cancers don't share one single cause — ovarian and uterine cancer are linked more to age, hormones, and genetics.
+- Host: risk rises with age for most gynecologic cancers; an inherited *BRCA1/BRCA2* mutation or strong family history raises ovarian-cancer risk specifically.
+- Environment: low awareness of "silent" symptoms, limited access to HPV vaccination and screening services, and social reluctance to discuss gynecologic symptoms all delay diagnosis.
+- Prevention has to work on two tracks at once: vaccinate and screen where a test exists (cervical), and raise symptom-awareness where it doesn't (the other four).
+
+**Risk Factors & Outcomes**
+
+- Cervical cancer: HPV infection, smoking, long-term combined oral-contraceptive use, multiple pregnancies, and a weakened immune system.
+- Ovarian/uterine cancer: increasing age, obesity, never having been pregnant, and — for ovarian cancer specifically — an inherited *BRCA1/2* mutation or strong family history.
+- Warning symptoms worth acting on if they last **2 weeks or more**: abnormal vaginal bleeding or discharge, pelvic pain or pressure, bloating, changes in vulvar skin, or unexplained weight loss.
+- Outcome if ignored: a later-stage diagnosis with a harder treatment course and poorer prognosis — exactly the fear the poster's testimonial describes, where prompt testing instead gave a reassuring result.
+
+**Primary Prevention**
+
+- HPV vaccination before likely exposure is the single most powerful cervical-cancer prevention tool; India's own indigenous vaccine, **Cervavac**, was developed by the Serum Institute of India.
+- Regular cervical-cancer screening with a Pap test and/or HPV test (schedule below).
+- Avoiding tobacco use and maintaining a healthy weight lowers risk for several gynecologic cancers.
+- India's National Programme for Prevention & Control of NCDs (**NP-NCD**, earlier NPCDCS) recommends **VIA (visual inspection with acetic acid)** screening for women aged 30-65, repeated every 5 years, as a low-cost alternative where Pap/HPV testing isn't locally available.
+
+**Early Diagnosis & Treatment**
+
+- CDC's current cervical-screening schedule: a Pap test alone from age 21-29 (repeat in 3 years if normal); from 30-65, a choice of primary HPV testing alone, co-testing (HPV + Pap), or Pap alone — each with its own normal-result interval (5 years for HPV-based options, 3 years for Pap alone).
+- For the four gynecologic cancers without a screening test, "early diagnosis" means acting on symptoms promptly rather than waiting for a routine test to find them.
+- Service personnel and their families can approach the Station Health Organisation for screening referral and follow-up care.
+
+**Sources:** [CDC — Cote de Pablo: "I Was Lucky" (Inside Knowledge poster)](https://www.cdc.gov/gynecologic-cancer/media/pdf/cotedepablo-poster-english-11x17.pdf) · [CDC — About the Inside Knowledge Campaign](https://www.cdc.gov/gynecologic-cancer/inside-knowledge/index.html) · [CDC — Screening for Cervical Cancer](https://www.cdc.gov/cervical-cancer/screening/index.html) · [PIB, GoI — CERVAVAC vaccine announcement](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1856034&reg=3&lang=2) · [NHSRC/MoHFW — Operational Framework, Management of Common Cancers (VIA screening)](https://nhsrcindia.org/sites/default/files/2021-03/Operational%20Framework%20Management%20of%20Common%20Cancers.pdf)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- यह पोस्टर सीडीसी के असली जन-जागरूकता अभियान *इनसाइड नॉलेज* का एक विज्ञापन दोहराता है — अभिनेत्री **कोटे डी पाब्लो** बताती हैं कि वह पैप टेस्ट में देर कर चुकी थीं, उन्हें सर्वाइकल कैंसर का डर हुआ, और अंततः जांच का परिणाम सामान्य आया।
+- यह अभियान **पांच मुख्य स्त्री-कैंसर** को कवर करता है: सर्वाइकल, ओवेरियन, यूटेराइन, वेजाइनल, और वल्वर।
+- इन पांचों में से **केवल सर्वाइकल कैंसर की ही नियमित जांच टेस्ट है** — पैप टेस्ट और/या एचपीवी टेस्ट — जो शुरुआती बदलाव पकड़ सके या कैंसर को रोक सके। बाकी चार आमतौर पर लक्षण आने पर ही पकड़ में आते हैं।
+- भारत में सर्वाइकल कैंसर महिलाओं में सबसे आम कैंसरों में से एक है, फिर भी राष्ट्रीय जांच दर बहुत कम है — एनएफएचएस-5 के अनुसार 30-49 वर्ष की लगभग **केवल 2% महिलाओं की ही कभी जांच हुई थी**।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- एजेंट: उच्च-जोखिम प्रकार के **एचपीवी (ह्यूमन पैपिलोमावायरस)** का लंबे समय तक संक्रमण लगभग हर सर्वाइकल कैंसर का कारण है; बाकी चार कैंसरों का कोई एक साझा कारण नहीं — ओवेरियन व यूटेराइन कैंसर अधिकतर उम्र, हार्मोन, और आनुवंशिकता से जुड़े हैं।
+- होस्ट: अधिकतर स्त्री-कैंसरों में उम्र के साथ जोखिम बढ़ता है; वंशानुगत बीआरसीए-1/2 उत्परिवर्तन या पारिवारिक इतिहास विशेष रूप से ओवेरियन कैंसर का जोखिम बढ़ाता है।
+- वातावरण: "मूक" लक्षणों की कम जानकारी, एचपीवी टीकाकरण व जांच सेवाओं तक सीमित पहुंच, तथा स्त्री-स्वास्थ्य लक्षणों पर बात करने में सामाजिक झिझक — सब मिलकर निदान में देरी करते हैं।
+- रोकथाम को दो स्तरों पर काम करना होता है: जहां जांच टेस्ट मौजूद है वहां टीकाकरण व जांच (सर्वाइकल), और जहां नहीं वहां लक्षण-जागरूकता (बाकी चार)।
+
+**जोखिम कारक एवं परिणाम**
+
+- सर्वाइकल कैंसर: एचपीवी संक्रमण, धूम्रपान, लंबे समय तक गर्भनिरोधक गोलियों का प्रयोग, कई गर्भधारण, तथा कमज़ोर प्रतिरोधक क्षमता।
+- ओवेरियन/यूटेराइन कैंसर: बढ़ती उम्र, मोटापा, कभी गर्भधारण न होना, और — विशेष रूप से ओवेरियन कैंसर के लिए — वंशानुगत बीआरसीए-1/2 उत्परिवर्तन या पारिवारिक इतिहास।
+- यदि ये लक्षण **दो हफ्ते या अधिक** रहें तो ध्यान देने योग्य चेतावनी संकेत: असामान्य योनि रक्तस्राव या स्राव, पेल्विक दर्द या दबाव, सूजन, वल्वा की त्वचा में बदलाव, या अस्पष्टीकृत वज़न कम होना।
+- नज़रअंदाज़ करने का परिणाम: देर से निदान, कठिन उपचार, और कमज़ोर पूर्वानुमान — ठीक वही डर जो पोस्टर की कहानी में है, जहां समय पर जांच ने राहत भरा परिणाम दिया।
+
+**प्राथमिक रोकथाम**
+
+- संभावित संक्रमण से पहले एचपीवी टीकाकरण सर्वाइकल कैंसर रोकने का सबसे प्रभावी तरीका है; भारत की अपनी स्वदेशी वैक्सीन, **सर्वावैक**, सीरम इंस्टिट्यूट ऑफ इंडिया द्वारा विकसित की गई है।
+- नियमित सर्वाइकल कैंसर जांच — पैप टेस्ट और/या एचपीवी टेस्ट (समय-सारणी नीचे)।
+- तंबाकू से परहेज़ और स्वस्थ वज़न बनाए रखना कई स्त्री-कैंसरों का जोखिम घटाता है।
+- भारत का गैर-संचारी रोग रोकथाम एवं नियंत्रण राष्ट्रीय कार्यक्रम (**एनपी-एनसीडी**, पूर्व में एनपीसीडीसीएस) 30-65 वर्ष की महिलाओं के लिए हर 5 साल में **वीआईए (एसिटिक एसिड से दृश्य जांच)** जांच की सलाह देता है, जहां पैप/एचपीवी जांच उपलब्ध नहीं है।
+
+**समय रहते पहचान एवं उपचार**
+
+- सीडीसी की वर्तमान सर्वाइकल जांच समय-सारणी: 21-29 वर्ष में केवल पैप टेस्ट (सामान्य होने पर 3 साल बाद दोहराएं); 30-65 वर्ष में एचपीवी टेस्ट अकेले, सह-जांच (एचपीवी व पैप साथ), या केवल पैप में से कोई एक विकल्प — प्रत्येक का अपना अंतराल (एचपीवी-आधारित विकल्पों के लिए 5 साल, केवल पैप के लिए 3 साल)।
+- जिन चार स्त्री-कैंसरों की कोई जांच टेस्ट नहीं है, उनके लिए "समय रहते पहचान" का अर्थ है लक्षणों पर तुरंत ध्यान देना, किसी नियमित जांच का इंतज़ार न करना।
+- सेवा-कर्मी व उनके परिवार जांच हेतु संदर्भ और अनुवर्ती देखभाल के लिए स्टेशन स्वास्थ्य संगठन से सम्पर्क कर सकते हैं।
+
+**स्रोत:** सीडीसी इनसाइड नॉलेज अभियान, सीडीसी सर्वाइकल कैंसर जांच पृष्ठ, पीआईबी सर्वावैक घोषणा, तथा एनएचएसआरसी/स्वास्थ्य एवं परिवार कल्याण मंत्रालय परिचालन ढांचा — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::
+
+::: {.callout-caution collapse="true" title="Note on this page"}
+This page cites a real CDC public-awareness campaign ("Inside Knowledge: Get the
+Facts About Gynecologic Cancer") and reproduces its printed testimonial exactly
+as it appears on the museum poster, attributed to the named public figure as
+the campaign itself credits her. No additional personal details beyond what
+the poster states are included. The podcast audio is synthesized speech
+(macOS text-to-speech), not a studio recording.
+:::

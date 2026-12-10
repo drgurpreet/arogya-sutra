@@ -1,0 +1,74 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 182,
+    "text": "What actually counts as an 'ideal' body weight?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 168,
+    "text": "There isn't one number, it depends on your height, age, and sex."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 182,
+    "text": "So how do doctors usually check it?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 168,
+    "text": "Mostly with BMI, your weight divided by your height squared."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 182,
+    "text": "Is the healthy BMI range the same for everyone?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 168,
+    "text": "Not quite. Indians are flagged as overweight and obese at lower BMI numbers than Western charts use."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 182,
+    "text": "Why lower numbers for us?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 168,
+    "text": "Because at the same BMI, Indians tend to carry more risky internal fat."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 182,
+    "text": "What happens if someone keeps gaining weight?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 168,
+    "text": "Higher risk of heart disease, diabetes, stroke, even some cancers, exactly what this poster lists."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 182,
+    "text": "So what should someone actually do?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 168,
+    "text": "Track your weight over time, stay active, and get it checked rather than guessing."
+  }
+]

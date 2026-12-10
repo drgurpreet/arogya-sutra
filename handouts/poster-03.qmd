@@ -1,0 +1,68 @@
+---
+title: "Poster 3 — Let's Talk About Suicide Prevention"
+subtitle: "Share Science, Share Hope"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+WHO: more than 720,000 people die by suicide worldwide every year — the third leading cause of death among people aged 15–29. About 73% of these deaths happen in low- and middle-income countries. In India, NCRB data recorded over 1.7 lakh suicide deaths in 2022 alone, the highest ever recorded. Most suicides are preventable; this is a public-health problem, not a personal failing.
+
+**Epidemiological Triad / Web of Causation**
+CDC frames suicide risk across levels — individual, relationship, community, and societal — not any single cause. Individual: a previous attempt, depression or other mental illness, chronic pain or serious illness. Relationship/community: bullying, social isolation, discrimination, lack of access to care. Societal: stigma around help-seeking, easy access to lethal means, harmful media portrayal.
+
+**Risk Factors & Protective Factors**
+Risk factors (CDC): prior attempt, mental illness, substance use, serious illness, bullying, isolation, discrimination. Protective factors: effective coping/problem-solving skills, strong reasons for living (family, pets, goals), support from partners/friends/family, easy access to care. Strengthening protective factors measurably lowers risk.
+
+**Primary Prevention**
+India's National Suicide Prevention Strategy (MoHFW, 2022) — the country's first — aims to cut suicide deaths by 10% by 2030. Prevention works at every level: reducing access to common lethal means, responsible media reporting, building coping skills, strengthening social connectedness. At a unit/community level: checking in on each other, normalising help-seeking, and reducing stigma save lives.
+
+**Warning Signs & Getting Help**
+Warning signs (CDC): talking about wanting to die, feeling hopeless or trapped, extreme mood swings, withdrawing from others, giving away possessions. If you notice these in yourself or someone else, ask directly and listen without judgment — asking does not increase risk, it opens the door to help. India: Tele-MANAS, 14416 or 1800-89-14416 — free, confidential, 24/7, in 20 languages (MoHFW). Service personnel can also approach the Station Health Organisation.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+{\large\bfseries हिन्दी}\par\vspace{0.5em}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+विश्व स्वास्थ्य संगठन के अनुसार विश्व भर में प्रतिवर्ष 7 लाख 20 हज़ार से अधिक लोग आत्महत्या से मरते हैं, यह 15-29 वर्ष के आयु वर्ग में मृत्यु का तीसरा प्रमुख कारण है। इनमें से लगभग 73% मौतें निम्न और मध्यम आय वाले देशों में होती हैं। भारत में, राष्ट्रीय अपराध रिकॉर्ड ब्यूरो के अनुसार 2022 में ही 1.7 लाख से अधिक आत्महत्या से मौतें दर्ज़ की गईं, अब तक की सबसे अधिक। अधिकांश आत्महत्याएं रोकी जा सकती हैं, यह एक सार्वजनिक स्वास्थ्य समस्या है, व्यक्तिगत कमज़ोरी नहीं।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+सीडीसी आत्महत्या के जोखिम को कई स्तरों पर देखता है, व्यक्तिगत, पारस्परिक, सामुदायिक, और सामाजिक, किसी एक कारण से नहीं। व्यक्तिगत: पूर्व प्रयास, अवसाद या अन्य मानसिक बीमारी, दीर्घकालिक दर्द या गंभीर बीमारी। पारस्परिक/सामुदायिक: बदमाशी, सामाजिक अलगाव, भेदभाव, देखभाल तक पहुंच की कमी। सामाजिक: सहायता मांगने के प्रति कलंक, घातक साधनों तक आसान पहुंच, मीडिया में हानिकारक प्रस्तुतिकरण।
+
+**जोखिम कारक एवं सुरक्षा-कारक**
+जोखिम कारक: पूर्व प्रयास, मानसिक बीमारी, नशीले पदार्थों का सेवन, गंभीर बीमारी, बदमाशी, अलगाव, भेदभाव। सुरक्षा-कारक: प्रभावी मुकाबला व समस्या-समाधान कौशल, जीने के मज़बूत कारण, साथी व परिवार का सहयोग, देखभाल तक आसान पहुंच। सुरक्षा-कारकों को मज़बूत करना खतरे को मापने योग्य रूप से कम करता है।
+
+**प्राथमिक रोकथाम**
+भारत की राष्ट्रीय आत्महत्या रोकथाम रणनीति, स्वास्थ्य मंत्रालय, 2022, देश की पहली, का लक्ष्य 2030 तक आत्महत्या से होने वाली मौतों को 10% तक कम करना है। रोकथाम हर स्तर पर काम करती है, घातक साधनों तक पहुंच कम करना, मीडिया में ज़िम्मेदार रिपोर्टिंग, मुकाबला कौशल बनाना, सामाजिक जुड़ाव मज़बूत करना। इकाई व समुदाय स्तर पर एक-दूसरे का हालचाल पूछना, सहायता मांगने को सामान्य बनाना, और कलंक कम करना जानें बचाता है।
+
+**चेतावनी संकेत एवं सहायता कैसे लें**
+चेतावनी संकेत: मरने की इच्छा व्यक्त करना, निराश या फंसा हुआ महसूस करना, अत्यधिक मनोदशा परिवर्तन, दूसरों से दूरी बनाना, अपनी चीज़ें बांटना। यदि आप स्वयं में या किसी और में ये संकेत देखें, तो सीधे पूछें और बिना आलोचना के सुनें, पूछने से खतरा नहीं बढ़ता। भारत: टेली-मानस, 14416 या 1800-89-14416, मुफ़्त, गोपनीय, 24/7, 20 भाषाओं में। सेवा-कर्मी स्टेशन स्वास्थ्य संगठन से भी सम्पर्क कर सकते हैं।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Suicide* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/suicide>
+- CDC. *Risk and Protective Factors for Suicide.* <https://www.cdc.gov/suicide/risk-factors/index.html>
+- National Crime Records Bureau data, as reported in national coverage of 2022 "Accidental Deaths & Suicides in India" figures.
+- MoHFW, GoI. *National Suicide Prevention Strategy* (2022). <https://www.impriindia.com/insights/policy-update/national-suicide-prevention-2022/>
+- MoHFW / PIB, GoI. *Tele-MANAS — toll-free 14416 / 1800-89-14416, 24/7, 20 languages.* <https://telemanas.mohfw.gov.in/home> · <https://pib.gov.in/PressReleasePage.aspx?PRID=2063830>
+
+*Prepared for the Station Health Organization museum resource page. If you or someone you know is in crisis, call Tele-MANAS (14416) immediately. Not a substitute for clinical advice.*

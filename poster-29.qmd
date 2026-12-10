@@ -1,0 +1,183 @@
+---
+title: "Use an Insecticide-Treated Mosquito Net"
+subtitle: "कीटनाशक से उपचारित मच्छरदानी लगाइए, और चैन की नींद पाइए — Personal Protection Against Malaria (NVBDCP)"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-shield-check"></i>
+<span class="icon-caption">Net protection</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-29.png){fig-alt="Poster: कीटनाशक से उपचारित मच्छरदानी लगाइए, और चैन की नींद पाइए — person sleeping under an insecticide-treated mosquito net — NVBDCP, MoHFW, Government of India, scans/museum.pdf, page 29 — Station Health Organization, SMC 2 Wing Air Force" width="45%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-29-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-29-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** This poster shows someone sleeping under a net. What's special about it?
+
+**Expert:** It's not just any net. It's treated with insecticide, which makes it far more protective.
+
+**Student:** How does an insecticide-treated net actually work?
+
+**Expert:** It's a physical barrier, and the insecticide also kills or repels any mosquito that lands on it.
+
+**Student:** Why does night-time matter so much here?
+
+**Expert:** Malaria-carrying Anopheles mosquitoes mostly bite at night, unlike the dengue mosquito, which bites by day.
+
+**Student:** Do these nets need re-treating like older ones did?
+
+**Expert:** No. Long-lasting insecticidal nets keep working for years without any re-dipping.
+
+**Student:** Where can people get one?
+
+**Expert:** The government distributes them free in malaria-prone areas. Ask your local health worker.
+
+**Student:** And if someone still gets a fever?
+
+**Expert:** Get tested right away. Malaria testing and treatment are free too.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-29-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-29-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** इस पोस्टर में कोई मच्छरदानी के नीचे सोया है। इसमें खास क्या है?
+
+**विशेषज्ञ:** यह साधारण मच्छरदानी नहीं है, यह कीटनाशक से उपचारित है, जो इसे कहीं अधिक सुरक्षित बनाता है।
+
+**छात्रा:** कीटनाशक-उपचारित मच्छरदानी असल में काम कैसे करती है?
+
+**विशेषज्ञ:** यह एक भौतिक अवरोध तो है ही, साथ ही इस पर बैठने वाले मच्छर को कीटनाशक मार देता या भगा देता है।
+
+**छात्रा:** रात के समय ही क्यों खास तौर पर?
+
+**विशेषज्ञ:** मलेरिया फैलाने वाले एनोफ़िलीज़ मच्छर ज़्यादातर रात में काटते हैं, जबकि डेंगू का मच्छर दिन में काटता है।
+
+**छात्रा:** क्या इन मच्छरदानियों को पुरानी तरह दोबारा उपचारित करना पड़ता है?
+
+**विशेषज्ञ:** नहीं, दीर्घकालिक मच्छरदानियाँ बिना दोबारा उपचार के वर्षों तक असरदार रहती हैं।
+
+**छात्रा:** इन्हें कहां से लिया जा सकता है?
+
+**विशेषज्ञ:** सरकार मलेरिया-प्रभावित क्षेत्रों में इन्हें मुफ़्त बांटती है, अपने नज़दीकी स्वास्थ्यकर्मी से पूछें।
+
+**छात्रा:** और अगर किसी को फिर भी बुखार आ जाए?
+
+**विशेषज्ञ:** तुरंत जांच करवाएं, जांच और उपचार दोनों मुफ़्त हैं।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-29.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- This NVBDCP (National Vector Borne Disease Control Programme, Ministry of Health & Family Welfare, GoI) poster promotes insecticide-treated mosquito nets — specifically Long-Lasting Insecticidal Nets (LLINs) — as a personal-protection measure against malaria.
+- Malaria is transmitted by the bite of an infected female *Anopheles* mosquito, which is mainly crepuscular and nocturnal (active at dusk, through the night, and at dawn) — unlike the *Aedes* mosquito that spreads dengue, which bites mostly during the day.
+- This night-biting pattern is exactly why sleeping under a net is one of the single most targeted personal protections against malaria specifically — distinct from, and complementary to, the breeding-site-elimination posters elsewhere in this museum.
+- CDC reports that in community-wide trials across several African settings, insecticide-treated net use reduced all-cause death in children under 5 by about 20%.
+
+**Epidemiological Triad / Web of Causation**
+
+- **Agent:** the *Plasmodium* parasite, carried and transmitted by the *Anopheles* mosquito vector.
+- **Host:** anyone sleeping unprotected in a malaria-endemic area at night; children under 5 and pregnant women carry the highest risk of severe disease.
+- **Environment:** housing without screens or nets, sleeping outdoors or in open structures, areas with high *Anopheles* density, and insecticide- or drug-resistant mosquito/parasite populations.
+
+**Risk Factors & Outcomes**
+
+- Risk factors: not owning or not using a net, using only an untreated net, a net in poor repair (holes), sleeping unprotected, or living in/travelling to a high-transmission area.
+- Untreated outcomes: fever, chills, headache; in severe cases organ dysfunction, cerebral malaria, and death — especially in young children and pregnant women.
+- A five-country WHO investigation that included India found LLIN users had significantly lower malaria infection rates than non-users, even in areas with pyrethroid resistance — partly because the net's physical barrier still works regardless of resistance.
+
+**Primary Prevention**
+
+- Sleep under a Long-Lasting Insecticidal Net (LLIN) every night — the insecticide woven or coated into the net kills or repels mosquitoes that land on it, on top of the physical barrier.
+- Older conventional nets needed re-dipping in insecticide every 6-12 months to stay protective; true LLINs are factory-treated and keep working for years without any re-treatment.
+- NVBDCP distributes LLINs free of cost in malaria-endemic states through periodic household campaigns.
+- Works best alongside source reduction — removing standing water around the home (see this museum's companion posters) — and indoor residual spraying, not instead of them.
+
+**Early Diagnosis & Treatment**
+
+- No protection is complete: a fever during or after time spent in a malaria-endemic area still needs prompt testing.
+- Malaria is diagnosed with a rapid diagnostic test or microscopy and treated with antimalarial medicines.
+- Both testing and treatment are available free of cost at government health facilities under NVBDCP — contact your nearest health worker or health centre, as the poster itself recommends.
+
+**Sources:** [CDC — Insecticide-Treated Nets](https://www.cdc.gov/malaria/php/public-health-strategy/insecticide-treated-nets.html) · [WHO — Five-year WHO investigation shows that LLINs remain a highly effective tool in the malaria fight](https://www.who.int/news/item/16-11-2016-five-year-who-investigation-shows-that-llins-remain-a-highly-effective-tool-in-the-malaria-fight) · [NVBDCP — National Strategic Plan for Malaria Elimination 2023-27](https://ncvbdc.mohfw.gov.in/Doc/National-Strategic-Plan-Malaria-2023-27.pdf) · [WHO India — National Strategic Plan for Malaria Elimination (2017-22) launched](https://www.who.int/india/news/detail/11-07-2017-national-strategic-plan-for-malaria-elimination-(2017-22)-launched)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- यह एनवीबीडीसीपी (राष्ट्रीय कीट जनित रोग नियंत्रण कार्यक्रम, स्वास्थ्य एवं परिवार कल्याण मंत्रालय, भारत सरकार) का पोस्टर कीटनाशक-उपचारित मच्छरदानी — विशेषकर दीर्घकालिक कीटनाशक-युक्त मच्छरदानी (एलएलआईएन) — को मलेरिया से व्यक्तिगत सुरक्षा के उपाय के रूप में बढ़ावा देता है।
+- मलेरिया संक्रमित मादा एनोफ़िलीज़ मच्छर के काटने से फैलता है, जो मुख्यतः गोधूलि-बेला व रात्रि में सक्रिय रहता है — शाम, रात और भोर के समय — इसके विपरीत डेंगू फैलाने वाला एडीज़ मच्छर मुख्यतः दिन में काटता है।
+- रात में काटने के इसी व्यवहार के कारण मच्छरदानी के नीचे सोना मलेरिया से विशेष रूप से असरदार व्यक्तिगत सुरक्षा है — यह इस संग्रहालय के अन्य स्रोत-न्यूनीकरण पोस्टरों से अलग, पर उनका पूरक उपाय है।
+- अमेरिकी रोग नियंत्रण केंद्र (सीडीसी) के अनुसार, कई अफ़्रीकी क्षेत्रों में सामुदायिक अध्ययनों में कीटनाशक-उपचारित मच्छरदानी के उपयोग से 5 वर्ष से कम उम्र के बच्चों में सभी कारणों से होने वाली मृत्यु दर में लगभग 20% की कमी आई।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- **एजेंट:** प्लाज़्मोडियम परजीवी, जो एनोफ़िलीज़ मच्छर वाहक द्वारा फैलता है।
+- **होस्ट:** मलेरिया-प्रभावित क्षेत्र में रात में बिना सुरक्षा सोने वाला कोई भी व्यक्ति; 5 वर्ष से कम उम्र के बच्चों और गर्भवती महिलाओं में गंभीर रोग का जोखिम सबसे अधिक है।
+- **वातावरण:** बिना जाली/मच्छरदानी वाले घर, खुले में सोना, जहां एनोफ़िलीज़ मच्छरों की संख्या अधिक हो, तथा कीटनाशक या दवा-प्रतिरोधी मच्छर/परजीवी आबादी।
+
+**जोखिम कारक एवं परिणाम**
+
+- जोखिम कारक: मच्छरदानी न होना या इस्तेमाल न करना, केवल बिना-उपचारित मच्छरदानी का उपयोग, फटी-पुरानी मच्छरदानी, बिना सुरक्षा सोना, या उच्च-संक्रमण क्षेत्र में रहना/यात्रा करना।
+- बिना उपचार के परिणाम: बुखार, ठंड लगना, सिरदर्द; गंभीर मामलों में अंग विफलता, सेरेब्रल मलेरिया, और मृत्यु — विशेषकर छोटे बच्चों और गर्भवती महिलाओं में।
+- भारत सहित पांच देशों में हुए विश्व स्वास्थ्य संगठन के एक अध्ययन में पाया गया कि दीर्घकालिक मच्छरदानी इस्तेमाल करने वालों में मलेरिया संक्रमण दर उपयोग न करने वालों से काफी कम थी, यहां तक कि जहां मच्छरों में कीटनाशक प्रतिरोध विकसित हो चुका था — क्योंकि मच्छरदानी का भौतिक अवरोध फिर भी काम करता रहता है।
+
+**प्राथमिक रोकथाम**
+
+- हर रात दीर्घकालिक कीटनाशक-युक्त मच्छरदानी (एलएलआईएन) के नीचे सोएं — रेशों में बुना या लगाया गया कीटनाशक, भौतिक अवरोध के साथ-साथ, उस पर बैठने वाले मच्छर को मार देता या भगा देता है।
+- पुरानी सामान्य मच्छरदानियों को असरदार बने रहने के लिए हर 6-12 महीने में दोबारा कीटनाशक में डुबाना पड़ता था; असली दीर्घकालिक मच्छरदानियां कारखाने में उपचारित होती हैं और बिना दोबारा उपचार के वर्षों तक असरदार रहती हैं।
+- एनवीबीडीसीपी मलेरिया-प्रभावित राज्यों में समय-समय पर घर-घर अभियान चलाकर ये मच्छरदानियां मुफ़्त बांटता है।
+- घर के आसपास ठहरे पानी को हटाने (स्रोत न्यूनीकरण, इस संग्रहालय के अन्य पोस्टरों में देखें) और घर के भीतर कीटनाशक छिड़काव के साथ मिलकर यह सबसे बेहतर काम करता है, इनकी जगह नहीं लेता।
+
+**समय रहते पहचान एवं उपचार**
+
+- कोई भी सुरक्षा पूर्ण नहीं होती — मलेरिया-प्रभावित क्षेत्र में या वहां से लौटने के बाद बुखार आने पर तुरंत जांच करवानी चाहिए।
+- मलेरिया की जांच रैपिड टेस्ट या माइक्रोस्कोपी से होती है और इसका उपचार एंटीमलेरियल दवाओं से किया जाता है।
+- दोनों ही एनवीबीडीसीपी के तहत सरकारी स्वास्थ्य केंद्रों पर मुफ़्त उपलब्ध हैं — जैसा पोस्टर स्वयं सुझाता है, अपने नज़दीकी स्वास्थ्यकर्मी या स्वास्थ्य केंद्र से संपर्क करें।
+
+**स्रोत:** सीडीसी, विश्व स्वास्थ्य संगठन, तथा एनवीबीडीसीपी — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::
+
+::: {.callout-caution collapse="true" title="Note on this prototype"}
+This poster's own content is in Hindi; the English section above is a
+translated/adapted equivalent of the same message, not a separate source.
+The poster's title is romanized in the subtitle's English portion where
+shown outside the Hindi section (per this project's PDF font-pipeline
+convention, though the HTML page itself renders Devanagari natively). CDC's
+page supports "effective levels of insecticide for several years, even
+after repeated washing" for LLINs, but a specific wash count or single-year
+retention figure could not be traced to CDC/WHO's own pages, so neither is
+cited here. No official short video was found for this specific poster, so
+none is linked here. The podcast audio is synthesized speech (macOS
+text-to-speech), not a studio recording.
+:::

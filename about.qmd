@@ -2,8 +2,16 @@
 title: "About"
 ---
 
-About this site
+This resource page is maintained to make the health-education posters
+displayed at the Station Health Organization museum, SMC 2 Wing, Air Force,
+accessible beyond their physical display — with a bilingual (English/Hindi)
+write-up, a short podcast, and a printable handout for each poster.
 
-```{r}
-1 + 1
-```
+*यह संसाधन पृष्ठ स्टेशन स्वास्थ्य संगठन, एसएमसी 2 विंग, वायु सेना के संग्रहालय
+में प्रदर्शित स्वास्थ्य-शिक्षा पोस्टरों को उनके भौतिक प्रदर्शन से आगे, एक
+द्विभाषी (अंग्रेज़ी/हिन्दी) विवरण, एक संक्षिप्त पॉडकास्ट, और एक मुद्रण योग्य
+हैंडआउट के साथ सुलभ बनाने के लिए तैयार किया गया है।*
+
+::: {.callout-note}
+A short note from the curator will go here.
+:::

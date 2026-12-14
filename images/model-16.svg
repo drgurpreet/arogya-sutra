@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <title>Illustrative schematic of a topical mosquito repellent (Odomos) — not a photograph of the museum's exhibit</title>
+  <rect x="0" y="0" width="640" height="400" rx="10" fill="#fbfaf7" stroke="#e3ddd2" stroke-width="2"/>
+  <text x="320" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#122733">Topical Mosquito Repellent — Simplified Schematic</text>
+
+  <!-- tube -->
+  <g>
+    <path d="M110 120 h70 a10 10 0 0 1 10 10 v120 a30 30 0 0 1 -45 26 a30 30 0 0 1 -45 -26 v-120 a10 10 0 0 1 10 -10 Z" fill="#ffffff" stroke="#2f6f72" stroke-width="3"/>
+    <rect x="110" y="120" width="90" height="34" fill="#1e4c4e"/>
+    <text x="155" y="142" text-anchor="middle" font-size="12" fill="#fbfaf7" font-weight="700">Odomos</text>
+    <text x="155" y="200" text-anchor="middle" font-size="12" fill="#1d3a4a">Topical</text>
+    <text x="155" y="217" text-anchor="middle" font-size="12" fill="#1d3a4a">repellent</text>
+    <text x="155" y="234" text-anchor="middle" font-size="11" fill="#635f56">cream / lotion / spray</text>
+  </g>
+
+  <!-- arm with shield -->
+  <g>
+    <path d="M330 280 q0 -90 20 -120 q10 -16 26 -6 q14 10 6 28 q-10 24 -8 50 l60 -10 q16 -2 18 12 q2 12 -14 16 l-66 14" fill="#f3e9da" stroke="#1d3a4a" stroke-width="2.5"/>
+    <circle cx="380" cy="190" r="34" fill="#2f6f72" opacity="0.18" stroke="#2f6f72" stroke-width="2" stroke-dasharray="4 4"/>
+    <text x="380" y="195" text-anchor="middle" font-size="11" fill="#1e4c4e" font-weight="700">applied</text>
+    <text x="380" y="210" text-anchor="middle" font-size="11" fill="#1e4c4e" font-weight="700">to skin</text>
+  </g>
+
+  <!-- mosquito repelled -->
+  <g stroke="#b2672e" stroke-width="2.5" fill="none">
+    <ellipse cx="520" cy="150" rx="10" ry="5" fill="#b2672e" opacity="0.8"/>
+    <line x1="520" y1="150" x2="500" y2="135"/>
+    <line x1="520" y1="150" x2="500" y2="165"/>
+    <path d="M460 150 L495 150" stroke-dasharray="6 5"/>
+    <path d="M495 150 l-8 -5 m8 5 l-8 5" fill="none"/>
+  </g>
+  <text x="520" y="120" text-anchor="middle" font-size="12" fill="#1d3a4a">Repelled —</text>
+  <text x="520" y="100" text-anchor="middle" font-size="12" fill="#1d3a4a">not killed</text>
+
+  <text x="320" y="370" text-anchor="middle" font-size="13" font-style="italic" fill="#635f56">Illustrative schematic — not a photograph of the museum's exhibit; actual ingredients are stated on each product's own label.</text>
+</svg>

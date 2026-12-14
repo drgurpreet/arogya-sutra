@@ -114,6 +114,20 @@ website:
             text: "Nutrition Model 9: Pulses, Cashew Nuts, Groundnuts & Almonds"
           - href: model-12.qmd
             text: "Nutrition Model 10: Milk, Beans, Almond & Paneer"
+          - href: model-13.qmd
+            text: "Water/Food Poisoning Investigation Kit"
+          - href: model-14.qmd
+            text: "Foot Powder"
+          - href: model-15.qmd
+            text: "Diflubenzuron 25% WP"
+          - href: model-16.qmd
+            text: "Odomos"
+          - href: model-17.qmd
+            text: "Cyfluthrin"
+          - href: model-18.qmd
+            text: "Cyphenothrin"
+          - href: model-19.qmd
+            text: "Mosquito-Killing Electric Bat"
       - text: TCCC
         menu:
           - href: tccc-01.qmd

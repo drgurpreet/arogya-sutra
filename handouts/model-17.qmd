@@ -1,0 +1,59 @@
+---
+title: "Cyfluthrin"
+subtitle: "A Pyrethroid Insecticide for Indoor Residual Spraying"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+This is a display of Cyfluthrin, a synthetic pyrethroid insecticide formulation historically evaluated for indoor residual spraying (IRS) against malaria and other mosquito vectors. IRS application is carried out only by trained spray teams under a public-health programme.
+
+**How It Works**
+Pyrethroid insecticides like cyfluthrin act on the nervous system of insects, causing rapid knockdown and death on contact with a treated surface. In IRS, the insecticide is sprayed onto indoor walls and ceilings, surfaces where mosquitoes commonly rest after biting. WHO's early evaluation of cyfluthrin examined its 5% aqueous emulsion (EW) and 10% wettable powder formulations for dosage, residual activity, and safety. Pyrethroid resistance mechanisms documented in several major vector species can confer cross-resistance across the pyrethroid class, cyfluthrin included.
+
+**Role in Vector-Borne Disease Control**
+Indoor residual spraying is one of WHO's two primary vector-control interventions for malaria, alongside insecticide-treated nets. Because resistance can spread across an entire insecticide class, national programmes rotate or combine insecticide classes over time, guided by local resistance-monitoring data.
+
+**Safe / Correct Use or Key Takeaway**
+IRS insecticides are applied only by trained spray operators, at approved doses, as part of an organized public-health spraying round. Resistance monitoring determines which insecticide a programme uses in a given area and season. The walls mosquitoes rest on indoors are themselves a control point, which is why IRS targets them directly.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह साइफ्लुथ्रिन का प्रदर्शन है, एक सिंथेटिक पाइरेथ्रॉइड कीटनाशक जिसका इनडोर अवशिष्ट छिड़काव में ऐतिहासिक रूप से मूल्यांकन किया गया। आईआरएस प्रयोग केवल प्रशिक्षित छिड़काव दल करते हैं।
+
+**यह कैसे काम करता है**
+साइफ्लुथ्रिन जैसे पाइरेथ्रॉइड कीटनाशक कीट के तंत्रिका तंत्र पर असर करते हैं, संपर्क में आते ही मार देते हैं। आईआरएस में, कीटनाशक को अंदर की दीवारों पर छिड़का जाता है जहां मच्छर काटने के बाद बैठते हैं। पाइरेथ्रॉइड-प्रतिरोध पूरी श्रेणी में फैल सकता है।
+
+**रोग नियंत्रण में भूमिका**
+इनडोर अवशिष्ट छिड़काव, विश्व स्वास्थ्य संगठन के मलेरिया के लिए मुख्य वेक्टर-नियंत्रण उपायों में से एक है। राष्ट्रीय कार्यक्रम स्थानीय प्रतिरोध-आंकड़ों के आधार पर कीटनाशक बदलते या मिलाते हैं।
+
+**सुरक्षित उपयोग**
+आईआरएस कीटनाशक केवल प्रशिक्षित संचालकों द्वारा लगाए जाते हैं। जिन दीवारों पर मच्छर अंदर बैठते हैं, वे स्वयं एक नियंत्रण बिंदु हैं।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO Pesticide Evaluation Scheme. *Report of the 2nd WHOPES Working Group meeting.* <https://www.who.int/publications/i/item/ctd-whopes-98.10>
+- WHO/PAHO. *Manual for Indoor Residual Spraying.* <https://paho.org/sites/default/files/WHO-Manual-Indoor-Spraying-2002-Eng.pdf>
+
+*Prepared for the Arogya Sutra museum resource page. Not a substitute for official vector-control operating procedures.*

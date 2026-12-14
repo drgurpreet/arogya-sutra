@@ -1,0 +1,60 @@
+---
+title: "Diflubenzuron 25% WP"
+subtitle: "A Growth-Regulator Larvicide Against Mosquito Larvae"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+This is a display of Diflubenzuron 25% WP (wettable powder), a larvicide formulation used to kill mosquito larvae in water before they can develop into biting adults. It is a teaching display of the product formulation; real application is done only by trained vector-control staff. It sits alongside the museum's Lifecycle of the Mosquito model, targeting specifically the larval stage.
+
+**How It Works**
+Diflubenzuron is an insect growth regulator (a chitin-synthesis inhibitor), not a nerve poison like most insecticides — it prevents mosquito larvae from properly forming a new exoskeleton as they moult, so they die before reaching adulthood. It is applied directly to standing water where mosquitoes breed, including stored water; WHO guidance caps the recommended dose in drinking-water containers at 0.25 mg per litre. It is listed among compounds WHO's Pesticide Evaluation process recommends for mosquito larviciding, and has been studied against Anopheles and Culex larvae in field and laboratory trials.
+
+**Role in Vector-Borne Disease Control**
+Larviciding with products like diflubenzuron is one pillar of Integrated Vector Management, attacking mosquitoes before they become biting adults. It is especially useful for breeding sites that can't easily be drained, such as stored water containers and wells. It complements, rather than replaces, adult-mosquito control and personal protection shown elsewhere in the museum.
+
+**Safe / Correct Use or Key Takeaway**
+Diflubenzuron is applied only by trained vector-control personnel, at the correct, tested dose. Because of its growth-regulator mechanism, it is generally considered to have a different toxicity profile from neurotoxic insecticides, but all public-health pesticide use still follows official safety guidance. The key takeaway: killing mosquitoes before they can fly and bite is one of the most effective, lowest-visibility tools in vector control.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह डाईफ्लूबेंज़्यूरॉन 25% डब्ल्यूपी का प्रदर्शन है, एक लार्वानाशी जो मच्छर के लार्वा को पानी में ही मार देता है, वयस्क बनने से पहले। असली प्रयोग केवल प्रशिक्षित वेक्टर-नियंत्रण कर्मी करते हैं।
+
+**यह कैसे काम करता है**
+डाईफ्लूबेंज़्यूरॉन एक कीट वृद्धि नियामक है, अधिकांश कीटनाशकों की तरह तंत्रिका-विष नहीं — यह मच्छर के लार्वा को केंचुल बदलते समय नया कवच बनाने से रोकता है। इसे सीधे खड़े पानी में डाला जाता है; विश्व स्वास्थ्य संगठन का मार्गदर्शन पीने के पानी में अधिकतम मात्रा 0.25 मिलीग्राम प्रति लीटर तय करता है।
+
+**रोग नियंत्रण में भूमिका**
+डाईफ्लूबेंज़्यूरॉन जैसे लार्वानाशकों का प्रयोग एकीकृत वेक्टर प्रबंधन का एक स्तंभ है। यह उन प्रजनन स्थलों के लिए विशेष रूप से उपयोगी है जिन्हें आसानी से खाली नहीं किया जा सकता।
+
+**सुरक्षित उपयोग**
+यह केवल प्रशिक्षित कर्मियों द्वारा, सही मात्रा में इस्तेमाल किया जाता है। मुख्य बात: मच्छर को उड़ने और काटने से पहले ही मार देना वेक्टर नियंत्रण के सबसे असरदार साधनों में से एक है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Diflubenzuron Chemical Fact Sheet (WASH).* <https://www.who.int/docs/default-source/wash-documents/wash-chemicals/diflubenzuron-chemical-fact-sheet.pdf>
+- WHO Prequalification Team. *Diflubenzuron 25% WP specification.* <https://extranet.who.int/pqweb/sites/default/files/vcp-documents/WHOVC-SP_Diflubenzuron_2020.pdf>
+- PMC. *Laboratory and field evaluation of diflubenzuron for mosquito larval control.* <https://pmc.ncbi.nlm.nih.gov/articles/PMC3175704>
+
+*Prepared for the Arogya Sutra museum resource page. Not a substitute for official vector-control operating procedures.*

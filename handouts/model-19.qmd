@@ -1,0 +1,59 @@
+---
+title: "Mosquito-Killing Electric Bat"
+subtitle: "A Household Personal-Level Vector-Control Device"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+This is a display of a battery-powered electric mosquito swatter ("bat") — a handheld, racket-shaped device with an electrified mesh that kills mosquitoes and other flying insects on contact. It is a widely used household item in India, shown here alongside the museum's professional-grade vector-control equipment as an example of informal, personal-level practice.
+
+**How It Works**
+The device carries a small battery that charges an internal capacitor, which energizes a mesh grid on the racket's head. When a mosquito touches the mesh, it completes an electrical circuit and is killed instantly by the resulting shock. It kills on direct, individual contact only, unlike fogging or space spraying.
+
+**Role in Vector-Borne Disease Control**
+Electric swatters are not among the vector-control interventions formally evaluated or recommended through WHO's pesticide evaluation process; WHO's recognized personal-protection measures are chemical repellents, insecticide-treated nets, window/door screens, and protective clothing. In practice, they are a popular supplementary household tool, but they do nothing to reduce breeding sites.
+
+**Safe / Correct Use or Key Takeaway**
+Keep the mesh away from children's hands, and never touch it while the device is switched on. It is not a substitute for a mosquito net while sleeping, or for eliminating standing water nearby. Killing a few mosquitoes indoors matters far less than removing the water where hundreds more are breeding outside.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह एक बैटरी-चालित इलेक्ट्रिक मच्छर बैट का प्रदर्शन है, जिसकी विद्युतीकृत जाली मच्छरों को संपर्क में आते ही मार देती है। यह भारत में व्यापक रूप से इस्तेमाल होने वाली घरेलू वस्तु है।
+
+**यह कैसे काम करता है**
+बैटरी एक कैपेसिटर चार्ज करती है जो जाली को ऊर्जा देती है। जाली छूते ही मच्छर को तुरंत झटका लगता है और वह मर जाता है। यह केवल सीधे संपर्क से मारता है, फॉगिंग जैसा कुछ नहीं।
+
+**रोग नियंत्रण में भूमिका**
+इलेक्ट्रिक बैट विश्व स्वास्थ्य संगठन के औपचारिक रूप से जांचे गए उपायों में शामिल नहीं है। यह एक लोकप्रिय पूरक घरेलू उपकरण है, लेकिन प्रजनन स्थलों को घटाने में कुछ नहीं करता।
+
+**सुरक्षित उपयोग**
+जाली को बच्चों की पहुंच से दूर रखें, और चालू होने पर कभी न छुएं। घर के अंदर कुछ मच्छर मारना उतना मायने नहीं रखता जितना बाहर पानी हटाना।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- CDC. *Prevent Mosquito Bites.* <https://www.cdc.gov/mosquitoes/mosquito-bites/prevent-mosquito-bites.html>
+- WHO's vector-control evaluation process does not list electric swatters as an evaluated intervention — disclosed here rather than overstated.
+
+*Prepared for the Arogya Sutra museum resource page. Not a product endorsement.*

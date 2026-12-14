@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <title>Illustrative schematic of Diflubenzuron 25% WP larvicide — not a photograph of the museum's exhibit</title>
+  <rect x="0" y="0" width="640" height="400" rx="10" fill="#fbfaf7" stroke="#e3ddd2" stroke-width="2"/>
+  <text x="320" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#122733">Diflubenzuron 25% WP (Larvicide) — Simplified Schematic</text>
+
+  <!-- packet -->
+  <g>
+    <rect x="70" y="110" width="110" height="150" rx="8" fill="#ffffff" stroke="#2f6f72" stroke-width="3"/>
+    <rect x="80" y="120" width="90" height="36" rx="4" fill="#1e4c4e"/>
+    <text x="125" y="135" text-anchor="middle" font-size="11" fill="#fbfaf7" font-weight="700">Diflubenzuron</text>
+    <text x="125" y="150" text-anchor="middle" font-size="11" fill="#fbfaf7" font-weight="700">25% WP</text>
+    <text x="125" y="185" text-anchor="middle" font-size="12" fill="#1d3a4a">Growth</text>
+    <text x="125" y="202" text-anchor="middle" font-size="12" fill="#1d3a4a">regulator</text>
+    <text x="125" y="219" text-anchor="middle" font-size="12" fill="#1d3a4a">larvicide</text>
+    <text x="125" y="245" text-anchor="middle" font-size="11" fill="#635f56">(wettable powder)</text>
+  </g>
+
+  <!-- arrow -->
+  <path d="M195 190 L240 190" stroke="#b2672e" stroke-width="4" marker-end="url(#arrow15)"/>
+  <defs>
+    <marker id="arrow15" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L8,3 z" fill="#b2672e"/>
+    </marker>
+  </defs>
+
+  <!-- water drum with larvae -->
+  <g>
+    <rect x="250" y="130" width="160" height="130" rx="10" fill="#ffffff" stroke="#1e4c4e" stroke-width="3"/>
+    <rect x="256" y="160" width="148" height="94" fill="#2f6f72" opacity="0.18"/>
+    <!-- larvae wiggly shapes, some faded = dying -->
+    <path d="M280 180 q10 -10 18 0 q8 10 0 18" fill="none" stroke="#1d3a4a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M320 200 q10 -8 16 2 q6 10 -2 16" fill="none" stroke="#1d3a4a" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+    <path d="M360 185 q9 -9 16 0 q7 9 -1 16" fill="none" stroke="#1d3a4a" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+    <path d="M300 225 q9 -8 16 1 q7 9 -1 16" fill="none" stroke="#1d3a4a" stroke-width="3" stroke-linecap="round" opacity="0.25"/>
+    <text x="330" y="290" text-anchor="middle" font-size="13" fill="#1d3a4a">Standing / stored water</text>
+    <text x="330" y="307" text-anchor="middle" font-size="12" fill="#635f56">(mosquito larvae stop moulting &amp; die)</text>
+  </g>
+
+  <!-- mech note -->
+  <g>
+    <rect x="440" y="150" width="160" height="90" rx="8" fill="#fbfaf7" stroke="#e3ddd2" stroke-width="2"/>
+    <text x="520" y="175" text-anchor="middle" font-size="12" font-weight="700" fill="#1e4c4e">Chitin-synthesis</text>
+    <text x="520" y="192" text-anchor="middle" font-size="12" font-weight="700" fill="#1e4c4e">inhibitor</text>
+    <text x="520" y="214" text-anchor="middle" font-size="11" fill="#1d3a4a">blocks exoskeleton</text>
+    <text x="520" y="230" text-anchor="middle" font-size="11" fill="#1d3a4a">formation at moult</text>
+  </g>
+
+  <text x="320" y="370" text-anchor="middle" font-size="13" font-style="italic" fill="#635f56">Illustrative schematic — not a photograph of the museum's exhibit.</text>
+</svg>

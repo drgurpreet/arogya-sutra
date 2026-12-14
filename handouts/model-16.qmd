@@ -1,0 +1,59 @@
+---
+title: "Odomos"
+subtitle: "A Topical Mosquito Repellent for Personal Protection"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+This is a display of Odomos, a widely sold, commercially available topical mosquito-repellent product in India, shown here as an example of a personal-protection product rather than a vector-control chemical applied to the environment. Exact active-ingredient formulations differ across Odomos product variants and are stated on each product's own label; this display represents the category of topical repellents, not one verified formulation.
+
+**How It Works**
+Topical repellents work by interfering with a mosquito's ability to detect and locate exposed human skin, rather than by killing the insect. CDC recommends choosing a repellent that has been registered and evaluated for effectiveness by the relevant regulatory authority. Repellent should be applied to exposed skin only, never under clothing.
+
+**Role in Vector-Borne Disease Control**
+Personal protection measures like topical repellents are one of several individual mosquito-bite-prevention measures CDC recommends, alongside protective clothing, screens, and bed nets. Because repellents protect only the wearer, they work best alongside, never instead of, community-level measures like source reduction and larviciding.
+
+**Safe / Correct Use or Key Takeaway**
+Always read and follow the specific product's own label. Repellent is not a substitute for a mosquito net while sleeping or for protective clothing — it is one layer among several. Protecting yourself personally and controlling mosquitoes at the source are both necessary; neither alone is enough.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह ओडोमॉस का प्रदर्शन है, भारत में व्यापक रूप से बिकने वाला एक सामयिक मच्छर-रिपेलेंट उत्पाद, जिसे यहां व्यक्तिगत-सुरक्षा उत्पाद के उदाहरण के रूप में दिखाया गया है। विभिन्न उत्पादों के सक्रिय तत्व अलग-अलग होते हैं और प्रत्येक के अपने लेबल पर दर्शाए जाते हैं।
+
+**यह कैसे काम करता है**
+सामयिक रिपेलेंट मच्छर की त्वचा पहचानने की क्षमता में बाधा डालकर काम करते हैं, कीट को मारकर नहीं। रिपेलेंट केवल उजागर त्वचा पर लगाना चाहिए, कभी कपड़ों के नीचे नहीं।
+
+**रोग नियंत्रण में भूमिका**
+सामयिक रिपेलेंट व्यक्तिगत सुरक्षा उपायों में से एक है, साथ में सुरक्षात्मक कपड़े, जाली, और मच्छरदानी भी शामिल हैं। यह सामुदायिक उपायों के साथ सबसे अच्छा काम करता है, उनकी जगह कभी नहीं।
+
+**सुरक्षित उपयोग**
+हमेशा उत्पाद के अपने लेबल का पालन करें। खुद को बचाना और मच्छर को स्रोत पर रोकना, दोनों ज़रूरी हैं।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- CDC. *Prevent Mosquito Bites.* <https://www.cdc.gov/mosquitoes/mosquito-bites/prevent-mosquito-bites.html>
+- CDC. *Preventing Mosquito Bites.* <https://www.cdc.gov/mosquitoes/prevention/>
+
+*Prepared for the Arogya Sutra museum resource page. Not a substitute for the product's own label instructions.*

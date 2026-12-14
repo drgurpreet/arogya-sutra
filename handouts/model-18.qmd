@@ -1,0 +1,59 @@
+---
+title: "Cyphenothrin"
+subtitle: "A Pyrethroid Insecticide for Space Spraying"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+This is a display of Cyphenothrin (d,d,trans-cyphenothrin), a synthetic pyrethroid insecticide formulated for space spraying — fogging or ULV misting against flying adult mosquitoes. This complements the museum's Thermal Fogging Machine model: cyphenothrin is one of the actual insecticides that machine can disperse.
+
+**How It Works**
+Like other pyrethroids, cyphenothrin disrupts an insect's nervous system on contact, causing rapid knock-down and death. In space-spray use, it is dispersed as a fine aerosol that drifts through air and vegetation; it has little or no lasting effect once the spray clears. A d,d,trans-cyphenothrin 5% emulsifiable concentrate formulation is listed among WHO-prequalified vector-control products, approved for indoor and outdoor space spraying.
+
+**Role in Vector-Borne Disease Control**
+Space-spray adulticides like cyphenothrin are an emergency-response tool, used to rapidly cut the number of infectious adult mosquitoes during an active outbreak. It does nothing to mosquito eggs, larvae, or pupae in water, so it is always paired with larviciding and source reduction.
+
+**Safe / Correct Use or Key Takeaway**
+Space spraying is carried out only by trained operators, under a coordinated public-health response. Its effect is temporary and area-wide — it buys time during an outbreak, but does not replace eliminating breeding sites.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह साइफेनोथ्रिन का प्रदर्शन है, एक सिंथेटिक पाइरेथ्रॉइड कीटनाशक जो स्पेस स्प्रेइंग के लिए बनाया गया है। यह संग्रहालय के थर्मल फॉगिंग मशीन मॉडल का पूरक है।
+
+**यह कैसे काम करता है**
+बाकी पाइरेथ्रॉइड की तरह, यह संपर्क में आते ही कीट के तंत्रिका तंत्र को बिगाड़ देता है। इसे बारीक एरोसोल के रूप में फैलाया जाता है; धुंध हटने के बाद इसका लगभग कोई स्थायी प्रभाव नहीं रहता।
+
+**रोग नियंत्रण में भूमिका**
+साइफेनोथ्रिन जैसे स्पेस-स्प्रे कीटनाशक आपातकालीन-प्रतिक्रिया उपकरण हैं। यह पानी में मौजूद अंडे, लार्वा, या प्यूपा पर कोई असर नहीं करता, इसलिए इसे हमेशा लार्वानाशन के साथ इस्तेमाल किया जाता है।
+
+**सुरक्षित उपयोग**
+स्पेस स्प्रेइंग केवल प्रशिक्षित संचालकों द्वारा की जाती है। इसका असर अस्थायी होता है — यह समय खरीदता है, प्रजनन स्थलों को खत्म करने का विकल्प नहीं है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO Prequalification Team. *Gokilaht-S 5EC (d,d,trans-cyphenothrin 5% EC).* <https://extranet.who.int/prequal/vector-control-products/gokilaht-s-5ec>
+- WHO. *Space spray application of insecticides for vector and public health pest control: a practitioner's guide.* <https://www.who.int/publications/i/item/WHO-CDS-WHOPES-GCDPP-2003.5>
+
+*Prepared for the Arogya Sutra museum resource page. Not a substitute for official vector-control operating procedures.*

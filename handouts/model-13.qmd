@@ -1,0 +1,60 @@
+---
+title: "Water/Food Poisoning Investigation Kit"
+subtitle: "Field Tools for Investigating a Suspected Outbreak"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+This is a display of the field tools used to investigate a suspected outbreak of food poisoning or water-borne illness — sample containers, water-testing strips, specimen-collection supplies, and standard investigation forms. It represents the kit's typical contents, not the exact inventory list of any one agency's official outbreak kit, and illustrates the first response to a cluster of illness, before any treatment begins.
+
+**How an Outbreak Investigation Works**
+Investigators typically start acting once two or more similar cases appear linked to a common exposure; WHO's ten-step approach then covers confirming the diagnosis, defining a case definition, and building a line list of every case. Investigators collect stool, food, and water specimens under careful chain-of-custody, since a contaminated sample or delay can make lab results useless. India's Integrated Disease Surveillance Programme (IDSP), under NCDC/MoHFW, supplies standard field forms for this, including a food-history form and a stool specimen collection sheet. Analysing who got sick, when, and where points investigators toward the likely contaminated source.
+
+**Role in Outbreak Investigation & Surveillance**
+This kit is the practical toolkit behind India's disease-surveillance system: IDSP relies on local health workers reporting unusual clusters of illness quickly, so investigation can start within hours, not weeks. Fast, standardized specimen collection is what lets a lab actually confirm the causative organism. A confirmed source lets authorities act immediately, before more people fall sick.
+
+**Safe / Correct Use or Key Takeaway**
+Specimens must be collected, labelled, and kept cold exactly as the protocol specifies. Visitors should know: if sudden vomiting or diarrhoea affects several people after a shared meal or water source, reporting it promptly to the local health authority is what lets an investigation like this begin. This kit does not treat illness — its entire purpose is to find the cause so it can be stopped at the source.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह खाद्य या जल-जनित बीमारी के संदिग्ध प्रकोप की जांच में इस्तेमाल होने वाले फील्ड उपकरणों का प्रदर्शन है — नमूना बर्तन, पानी जांचने की पट्टियां, नमूना-संग्रह सामग्री, और मानक जांच फॉर्म। यह किट की प्रतिनिधि सामग्री का शिक्षण प्रदर्शन है, और बीमारी के समूह पर पहली प्रतिक्रिया को दिखाता है, इलाज शुरू होने से पहले की।
+
+**प्रकोप जांच कैसे काम करती है**
+जांचकर्ता आमतौर पर तब कार्रवाई शुरू करते हैं जब एक जैसी बीमारी के दो या अधिक मामले एक साझा स्रोत से जुड़े दिखें; इसके बाद विश्व स्वास्थ्य संगठन की दस-चरणीय प्रक्रिया निदान की पुष्टि, केस परिभाषा, और हर मामले की सूची बनाने को कवर करती है। जांचकर्ता सावधानी से मल, भोजन, और पानी के नमूने एकत्र करते हैं। भारत का एकीकृत रोग निगरानी कार्यक्रम इसके लिए मानक फील्ड फॉर्म देता है।
+
+**जांच एवं निगरानी में भूमिका**
+यह किट भारत की रोग-निगरानी प्रणाली के पीछे का असली उपकरण है। तेज़, मानकीकृत नमूना संग्रह ही प्रयोगशाला को असली कारण की पुष्टि करने देता है, जिससे अधिकारी तुरंत कार्रवाई कर सकते हैं।
+
+**सुरक्षित उपयोग**
+नमूनों को प्रोटोकॉल के अनुसार ही एकत्र, लेबल, और ठंडा रखना चाहिए। साझा भोजन या पानी के बाद अचानक उल्टी-दस्त का समूह दिखे तो तुरंत स्थानीय स्वास्थ्य अधिकारी को सूचित करें।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Stage one manual (part B): Investigating foodborne disease outbreaks.* <https://www.who.int/publications/i/item/9789240118607>
+- WHO. *Foodborne disease outbreaks: guidelines for investigation and control.* <https://www.who.int/publications/i/item/9789241547222>
+- India IDSP (NCDC/MoHFW). <https://idsp.mohfw.gov.in>
+
+*Prepared for the Arogya Sutra museum resource page. Not a substitute for official outbreak-investigation procedures.*

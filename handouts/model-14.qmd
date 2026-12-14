@@ -1,0 +1,59 @@
+---
+title: "Foot Powder"
+subtitle: "A Simple Preventive Measure Against Fungal Foot Infection"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+This is a display of antifungal foot powder, a simple personal-hygiene product used to prevent fungal skin infection of the feet (tinea pedis, commonly called athlete's foot). It is a basic, low-cost preventive item rather than a treatment for an already-established infection, shown here as an example of everyday preventive health equipment.
+
+**How It Works**
+Fungi that cause tinea pedis thrive in warm, moist conditions — inside closed shoes, sweaty socks, or communal showers and locker rooms. Foot powder works mainly by absorbing moisture, keeping the skin between the toes and on the sole dry; many formulations also carry an added antifungal agent. CDC's general guidance for preventing this kind of infection centres on keeping feet clean and dry, changing socks and shoes regularly, and not going barefoot in shared wet areas. Footwear that traps moisture, such as closed boots worn for long hours in hot or humid conditions, creates exactly the environment these fungi need.
+
+**Role in Field/Garrison Health**
+For personnel on duty for long hours in closed boots, fungal foot infections are a common, preventable cause of discomfort and lost duty time. Daily foot powder use, alongside clean dry socks and well-fitted footwear, is a simple measure to reduce this risk, complementing rather than replacing good footwear practice such as rotating shoes and changing wet socks promptly.
+
+**Safe / Correct Use or Key Takeaway**
+Apply lightly and evenly to clean, dry feet, including between the toes, as part of a daily hygiene routine. Powder is a preventive/supportive measure; an already worsening or spreading infection still needs proper antifungal treatment. Simple daily habits do more to prevent this common problem than any single product.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह एंटीफंगल फुट पाउडर का प्रदर्शन है, पैरों के फंगल त्वचा संक्रमण (टीनिया पेडिस, आमतौर पर एथलीट्स फुट) से बचाव का एक सरल, व्यक्तिगत-स्वच्छता उत्पाद। यह पहले से बन चुके संक्रमण का इलाज नहीं, बल्कि एक सस्ता, बुनियादी निवारक उत्पाद है।
+
+**यह कैसे काम करता है**
+टीनिया पेडिस फैलाने वाले फंगस गर्म, नम परिस्थितियों में पनपते हैं। फुट पाउडर मुख्यतः नमी सोखकर काम करता है, त्वचा को सूखा रखता है; कई में एंटीफंगल तत्व भी मिला होता है। नमी रोकने वाले जूते, खासकर गर्म मौसम में लंबे समय तक पहने गए बंद बूट, फंगस के पनपने के लिए एकदम सही वातावरण बनाते हैं।
+
+**फील्ड/सेना स्वास्थ्य में भूमिका**
+लंबे समय तक बंद बूट पहनकर ड्यूटी करने वाले कर्मियों में फंगल पैर संक्रमण एक सामान्य लेकिन टाला जा सकने वाला कारण है। रोज़ाना फुट पाउडर का इस्तेमाल, साफ-सूखी मोज़ों के साथ, इस जोखिम को घटाने का एक सरल उपाय है।
+
+**सुरक्षित उपयोग**
+साफ, सूखे पैरों पर, उंगलियों के बीच सहित, हल्के-समान रूप से लगाएं। सूखे पैर, साफ मोज़े, और बारी-बारी जूते पहनना इस समस्या को रोकने में सबसे ज़्यादा मदद करते हैं।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- CDC. *Ringworm Prevention.* <https://www.cdc.gov/ringworm/aboutemergingringworm/index.html>
+- CDC. *Healthy Habits: Foot Hygiene.* <https://www.cdc.gov/hygiene/about/foot-hygiene.html>
+
+*Prepared for the Arogya Sutra museum resource page. Not a substitute for medical advice.*

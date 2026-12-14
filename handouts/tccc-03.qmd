@@ -1,0 +1,65 @@
+---
+title: "Hemostasis & Open Abdominal Injury"
+subtitle: "TCCC Training Station — Tourniquet High and Tight, Never Push Bowel Back In"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**The Training Station**
+This station uses a training model simulating severe external bleeding and an open abdominal wound (evisceration), not a real patient, paired with the real hemorrhage-control kit used to manage it. Massive hemorrhage is the first priority in TCCC's MARCH sequence, because uncontrolled bleeding is the leading cause of preventable death in combat. Penetrating abdominal wounds with evisceration are a distinct, less common but still life-threatening injury pattern trainees must also recognize.
+
+**Treatment Items at This Station**
+A CAT (Combat Application Tourniquet) is for life-threatening limb bleeding, applied high and tight directly to the skin. A gauze pad packs a wound or forms a hemostatic-dressing base for direct pressure. A sterile adhesive bandage secures a dressing over a smaller wound. Gloves are a standard precaution before handling any wound. A crepe/roller bandage holds a dressing firmly in place, including over a packed wound. An oral antibiotic is given from the Combat Wound Medication Pack for penetrating wounds, including abdominal wounds.
+
+**Recognize It**
+Life-threatening external bleeding shows as spurting or pooling blood, a soaked dressing, or a traumatic amputation. An open abdominal wound is a visible penetrating wound to the abdomen, possibly with bowel or other abdominal contents protruding through it. Signs of shock accompanying either injury include pale, cool, clammy skin; a weak or absent peripheral pulse; and altered mental status.
+
+**Field Management Steps**
+For life-threatening limb bleeding, apply a tourniquet directly to the skin, 2-3 inches above the bleeding site ("high and tight"), and tighten until bleeding stops and the distal pulse is gone. If bleeding continues, apply a second tourniquet side-by-side with the first. For bleeding not controlled by a tourniquet, pack the wound with hemostatic gauze and hold firm direct pressure for at least 3 minutes. For an open abdominal wound with evisceration, control any external bleeding first; never try to push protruding bowel back inside; cover the exposed contents with a moist, sterile dressing and secure it with an occlusive layer. Give the oral antibiotic if the casualty can swallow, document on the casualty card, and evacuate.
+
+**Common Errors to Avoid**
+Applying a tourniquet too loosely so bleeding continues underneath it; attempting to push protruding abdominal organs back into the wound; removing a hemostatic dressing too early to "check" the wound before the full direct-pressure hold time.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**प्रशिक्षण स्टेशन**
+इस स्टेशन में गंभीर बाहरी रक्तस्राव और खुले पेट के घाव (आंतें बाहर आना) को दर्शाने वाला एक प्रशिक्षण मॉडल है, असली रोगी नहीं, साथ में इनके उपचार में उपयोग होने वाली असली रक्तस्राव-नियंत्रण सामग्री भी है। टीसीसीसी के मार्च क्रम में भारी रक्तस्राव सबसे पहली प्राथमिकता है, क्योंकि अनियंत्रित रक्तस्राव युद्ध में रोकी जा सकने वाली मौतों का सबसे बड़ा कारण है।
+
+**इस स्टेशन पर उपचार सामग्री**
+सीएटी टूर्निकेट जानलेवा अंग-रक्तस्राव के लिए है, जो ऊँचा और कसकर सीधे त्वचा पर लगाया जाता है। गॉज़ पैड घाव भरने या सीधे दबाव के लिए हीमोस्टैटिक ड्रेसिंग आधार के रूप में उपयोग होता है। स्टेराइल एडहेसिव बैंडेज छोटे घाव पर ड्रेसिंग को सुरक्षित करता है। दस्ताने किसी भी घाव को संभालने से पहले सामान्य सावधानी हैं। क्रेप या रोलर बैंडेज ड्रेसिंग को मज़बूती से जगह पर रखता है। मुंह से ली जाने वाली एंटीबायोटिक कॉम्बैट वुंड मेडिकेशन पैक से भेदने वाली पेट की चोटों में दी जाती है।
+
+**पहचानें**
+जानलेवा बाहरी रक्तस्राव तेज़ी से बहते या जमा होते खून, भीगी हुई ड्रेसिंग, या किसी अंग के कटने से दिखता है। खुला पेट का घाव पेट में दिखता हुआ भेदने वाला घाव है, जिसमें आंतें या पेट की अन्य सामग्री बाहर दिख सकती है। किसी भी चोट के साथ शॉक के संकेत हैं पीली, ठंडी, चिपचिपी त्वचा; कमज़ोर या गायब नाड़ी; और मानसिक स्थिति में बदलाव।
+
+**फील्ड प्रबंधन के चरण**
+जानलेवा अंग-रक्तस्राव के लिए, टूर्निकेट सीधे त्वचा पर, घाव से 2-3 इंच ऊपर लगाएं, और तब तक कसें जब तक रक्तस्राव रुके और नीचे की नाड़ी महसूस न हो। अगर रक्तस्राव जारी रहे, तो पहले के साथ-साथ एक दूसरा टूर्निकेट लगाएं। जहाँ टूर्निकेट से रक्तस्राव न रुके, वहाँ घाव में हीमोस्टैटिक गॉज़ भरें और कम से कम 3 मिनट तक सीधा दबाव बनाए रखें। आंतें बाहर आई खुली पेट की चोट के लिए, पहले बाहरी रक्तस्राव रोकें; आंतों को कभी वापस अंदर धकेलने की कोशिश न करें; बाहर आई सामग्री को नम, स्टेराइल ड्रेसिंग से ढकें और एक सीलबंद परत से सुरक्षित करें।
+
+**सामान्य गलतियाँ जिनसे बचें**
+टूर्निकेट को बहुत ढीला लगाना जिससे नीचे रक्तस्राव जारी रहे; पेट से बाहर आई सामग्री को घाव में वापस धकेलने की कोशिश करना; पूरे दबाव-समय से पहले ही जांचने के लिए हीमोस्टैटिक ड्रेसिंग हटा देना।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- TCCC Guidelines. *Hemorrhage Control.* <https://tccc.org.ua/en/guide/tfc-hemorrhage-control>
+- NAEMT. *Tactical Combat Casualty Care.* <https://www.naemt.org/education/naemt-tccc>
+
+*Prepared for the Arogya Sutra museum TCCC training cubicle. Informational only; not a substitute for current CoTCCC Guidelines or qualified medical training. The tourniquet/hemostatic-gauze guidance is confirmed against the live TCCC Guidelines Hemorrhage Control page; the open-abdominal-wound skill card's own PDF could not be fetched directly (file-size limit), so the evisceration steps reflect well-established TCCC/NAEMT teaching rather than a directly quoted primary source.*

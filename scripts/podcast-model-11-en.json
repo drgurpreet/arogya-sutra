@@ -1,0 +1,74 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Pulses, cashew nuts, groundnuts, almonds, this tray is protein-heavy."
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Yes, four everyday plant protein sources shown together."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "What do pulses bring that nuts don't?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Pulses are low-fat and high-fibre, while nuts add healthy fats along with their protein."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Are cashew, groundnut and almond interchangeable?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Nutritionally similar, yes, all give protein, healthy fat, and minerals like magnesium and zinc."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "How much of these should we eat daily?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "About thirty-five grams of nuts and seeds a day, and eighty-five grams of pulses, per ICMR-NIN's plate model."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Any cost-saving tip?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Groundnuts are a low-cost substitute for cashew or almond, with a similar protein and healthy-fat benefit."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "And the dal itself?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Best served with rice or roti, that combination completes the amino-acid profile for full protein."
+  }
+]

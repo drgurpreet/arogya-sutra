@@ -1,0 +1,60 @@
+---
+title: "Nutrition Model 9: Pulses, Cashew Nuts, Groundnuts & Almonds"
+subtitle: "Plant Protein from Dal and Dry Fruits"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+A display tray of plastic replicas of pulses, cashew nuts, groundnuts and almonds — four everyday plant protein sources shown together. A teaching model only, grouping foods often eaten as dal, roasted snacks, or garnish rather than as a single dish.
+
+**Nutrition Benefits**
+Pulses are low-fat, high-fibre and rich in protein, iron, potassium, zinc and magnesium (ICMR-NIN). Cashew nuts, groundnuts and almonds all contain substantial protein along with healthy fats, and are commonly used nuts/oilseeds in Indian diets (ICMR-NIN). Nuts and seeds in general supply minerals such as magnesium and zinc in addition to protein and fat (ICMR-NIN).
+
+**Role in a Balanced Diet**
+Pulses contribute to the 85g/day pulses target, best combined with cereals in the recommended 3:1 cereal:pulse ratio for complete protein (ICMR-NIN). Cashew, groundnut and almond count toward the 35g/day nuts & seeds target in the 'My Plate for the Day' model. Protein quality improves when pulses are eaten with cereals, or with flesh food/eggs/milk, since each supplies the amino acids the other is comparatively lower in (ICMR-NIN).
+
+**Enhancing Consumption**
+Keep a measured, small daily portion of nuts, since they are energy-dense despite their health benefits. Use groundnuts as a low-cost substitute for cashew or almond when budget is limited, while still getting a comparable protein/healthy-fat benefit. Serve dal with rice or roti at most meals rather than as a stand-alone dish, to complete the amino-acid profile.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह दालों, काजू, मूंगफली और बादाम की प्लास्टिक प्रतिकृतियों की एक प्रदर्शन ट्रे है — चार रोज़मर्रा के पौध प्रोटीन स्रोत एक साथ दिखाए गए हैं। यह केवल एक शिक्षण मॉडल है, जो उन खाद्य पदार्थों को समूहित करता है जो आमतौर पर दाल, भुने नाश्ते या गार्निश के रूप में खाए जाते हैं, एक ही व्यंजन के रूप में नहीं।
+
+**पोषण संबंधी लाभ**
+दालें कम वसा, उच्च फाइबर वाली हैं और प्रोटीन, आयरन, पोटैशियम, ज़िंक व मैग्नीशियम से भरपूर हैं। काजू, मूंगफली और बादाम सभी में स्वस्थ वसा के साथ पर्याप्त प्रोटीन होता है, और ये भारतीय आहार में सामान्यतः उपयोग किए जाने वाले मेवे/तिलहन हैं। मेवे और बीज सामान्यतः प्रोटीन व वसा के अतिरिक्त मैग्नीशियम और ज़िंक जैसे खनिज भी देते हैं।
+
+**संतुलित आहार में भूमिका**
+दालें प्रतिदिन 85 ग्राम दाल लक्ष्य में योगदान देती हैं, और पूर्ण प्रोटीन के लिए अनुशंसित 3:1 अनाज:दाल अनुपात में अनाज के साथ सबसे बेहतर मिलाई जाती हैं। काजू, मूंगफली और बादाम 'माई प्लेट फॉर द डे' मॉडल में प्रतिदिन 35 ग्राम मेवे व बीज के लक्ष्य में गिने जाते हैं। जब दालों को अनाज, या मांसाहारी खाद्य/अंडे/दूध के साथ खाया जाता है तो प्रोटीन की गुणवत्ता बेहतर होती है, क्योंकि हर एक दूसरे में अपेक्षाकृत कम अमीनो अम्ल की पूर्ति करता है।
+
+**सेवन कैसे बढ़ाएं**
+मेवों को एक नापी हुई, थोड़ी दैनिक मात्रा में ही रखें, क्योंकि स्वास्थ्य लाभ के बावजूद ये ऊर्जा में सघन होते हैं। जब बजट सीमित हो, तो काजू या बादाम के बदले मूंगफली को कम लागत वाले विकल्प के रूप में उपयोग करें, फिर भी तुलनीय प्रोटीन/स्वस्थ-वसा लाभ मिलता रहेगा। अमीनो-अम्ल प्रोफ़ाइल पूर्ण करने के लिए दाल को अकेले व्यंजन के बजाय अधिकांश भोजन में चावल या रोटी के साथ परोसें।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- ICMR-NIN — Dietary Guidelines for Indians, 2024. <https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf>
+- ICMR-NIN — Dietary Guidelines for Indians booklet. <https://nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf>
+- WHO — Healthy diet. <https://www.who.int/news-room/fact-sheets/detail/healthy-diet>
+
+*Prepared for the Arogya Sutra museum resource page. Not a substitute for official dietary guidance.*

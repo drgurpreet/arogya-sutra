@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <title>Illustrative schematic of a thermal fogging machine — not a photograph of the museum's exhibit</title>
+  <rect x="0" y="0" width="640" height="400" rx="10" fill="#fbfaf7" stroke="#e3ddd2" stroke-width="2"/>
+  <text x="320" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#122733">Thermal Fogging Machine — Simplified Schematic</text>
+
+  <!-- Tank -->
+  <rect x="60" y="150" width="120" height="110" rx="8" fill="#ffffff" stroke="#2f6f72" stroke-width="3"/>
+  <rect x="75" y="170" width="90" height="70" fill="#b2672e" opacity="0.25"/>
+  <text x="120" y="280" text-anchor="middle" font-size="14" fill="#1d3a4a">Insecticide +</text>
+  <text x="120" y="297" text-anchor="middle" font-size="14" fill="#1d3a4a">fuel-oil mix</text>
+
+  <!-- pipe to chamber -->
+  <rect x="180" y="190" width="60" height="30" fill="#2f6f72"/>
+
+  <!-- Heating chamber -->
+  <rect x="240" y="140" width="140" height="130" rx="10" fill="#ffffff" stroke="#1e4c4e" stroke-width="3"/>
+  <circle cx="310" cy="190" r="28" fill="#b2672e" opacity="0.85"/>
+  <path d="M310 170 c10 10 10 22 0 32 c-10 -10 -10 -22 0 -32 Z" fill="#fbfaf7"/>
+  <text x="310" y="290" text-anchor="middle" font-size="14" fill="#1d3a4a">Heating /</text>
+  <text x="310" y="307" text-anchor="middle" font-size="14" fill="#1d3a4a">combustion chamber</text>
+
+  <!-- pipe to nozzle -->
+  <rect x="380" y="195" width="50" height="20" fill="#1e4c4e"/>
+
+  <!-- Nozzle + fog -->
+  <path d="M430 175 L480 195 L480 225 L430 245 Z" fill="#1d3a4a"/>
+  <g fill="#2f6f72" opacity="0.55">
+    <circle cx="510" cy="170" r="10"/>
+    <circle cx="535" cy="190" r="14"/>
+    <circle cx="500" cy="205" r="12"/>
+    <circle cx="555" cy="215" r="16"/>
+    <circle cx="520" cy="235" r="11"/>
+    <circle cx="575" cy="195" r="9"/>
+    <circle cx="560" cy="250" r="10"/>
+  </g>
+  <text x="520" y="290" text-anchor="middle" font-size="14" fill="#1d3a4a">Fog discharge</text>
+  <text x="520" y="307" text-anchor="middle" font-size="14" fill="#1d3a4a">(fine droplets)</text>
+
+  <text x="320" y="370" text-anchor="middle" font-size="13" font-style="italic" fill="#635f56">Illustrative schematic — not a photograph of the museum's exhibit.</text>
+</svg>

@@ -1,0 +1,277 @@
+---
+title: "Burns"
+subtitle: "TCCC Training Station — Cool It, Cover It Dry, Keep Him Warm"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-fire"></i>
+<span class="icon-caption">TCCC training station</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/tccc-02.svg){fig-alt="Illustrative Rule-of-Nines burn-area diagram — not a photograph of the museum's training mannequin. TCCC training cubicle, Station Health Organization, SMC 2 Wing Air Force." width="70%"}
+:::
+
+::: {.callout-note collapse="true" title="About this page"}
+This page documents one training station in the museum's TCCC (Tactical
+Combat Casualty Care) cubicle — a burns-arm training model, alongside the
+real dressings and medicines used to treat a burn. It is informational
+only; a separate, later phase will turn the TCCC cubicle into an
+interactive virtual training scenario.
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/tccc-02-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/tccc-02-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Trainee Airman:** Sir, why's there a burns station right next to all this gear?
+
+**TCCC Instructor:** Because burns are one of the most common combat injuries, from blasts and fire.
+
+**Trainee Airman:** How do we even size up a burn?
+
+**TCCC Instructor:** We estimate percent of total body surface area — TBSA for short.
+
+**Trainee Airman:** How do we estimate that in the field?
+
+**TCCC Instructor:** For a small burn, his own palm with fingers is roughly one percent.
+
+**Trainee Airman:** And for a bigger burn?
+
+**TCCC Instructor:** Use the Rule of Nines — head nine percent, each arm nine, each leg eighteen.
+
+**Trainee Airman:** Does a sunburn count toward that number?
+
+**TCCC Instructor:** No. Superficial, first-degree burns aren't counted in the TBSA for fluids.
+
+**Trainee Airman:** What do we actually put on the burn first?
+
+**TCCC Instructor:** A clean, dry dressing. Nothing wet.
+
+**Trainee Airman:** Why not wet dressings?
+
+**TCCC Instructor:** Wet dressings pull heat from the body and risk hypothermia.
+
+**Trainee Airman:** What about the antibiotics here at the station?
+
+**TCCC Instructor:** Those come later, once the wound can be properly cleaned — not at the point of injury.
+
+**Trainee Airman:** So the gauze here is for right now, and the antibiotics are for later?
+
+**TCCC Instructor:** Exactly. Immediate care is dry and simple.
+
+**Trainee Airman:** When do we start IV fluids?
+
+**TCCC Instructor:** Generally past twenty percent TBSA, once you've got an IV or IO line in.
+
+**Trainee Airman:** How much fluid, and how fast?
+
+**TCCC Instructor:** The Rule of Ten — ten millilitres per hour for every percent burned.
+
+**Trainee Airman:** So a thirty percent burn starts at?
+
+**TCCC Instructor:** Roughly three hundred millilitres an hour, then adjust from there.
+
+**Trainee Airman:** What else do I keep checking?
+
+**TCCC Instructor:** Airway, every time — especially with facial or neck burns.
+
+**Trainee Airman:** What's a mistake people make at this station?
+
+**TCCC Instructor:** Reaching for ice or home remedies — never do that, it worsens the damage.
+
+**Trainee Airman:** Does the type of burn change what I do first?
+
+**TCCC Instructor:** Not for first aid — cool it, cover it dry, no matter the depth.
+
+**Trainee Airman:** What about pain relief in the field?
+
+**TCCC Instructor:** Give it per protocol — a burn this size hurts a lot, and treating pain helps him breathe easier too.
+
+**Trainee Airman:** Cool, cover dry, keep him warm, watch the airway, start fluids by the rule?
+
+**TCCC Instructor:** That's the whole station in one sentence. Well done.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/tccc-02-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/tccc-02-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**प्रशिक्षु एयरमैन:** सर, इतने सारे साज़ो-सामान के पास बर्न्स स्टेशन क्यों है?
+
+**टीसीसीसी प्रशिक्षक:** क्योंकि विस्फोट और आग से जलना युद्ध में सबसे आम चोटों में से एक है।
+
+**प्रशिक्षु एयरमैन:** हम जलने की गंभीरता कैसे मापते हैं?
+
+**टीसीसीसी प्रशिक्षक:** हम कुल शरीर की सतह के प्रतिशत से मापते हैं — इसे टीबीएसए कहते हैं।
+
+**प्रशिक्षु एयरमैन:** मैदान में इसका अंदाज़ा कैसे लगाएं?
+
+**टीसीसीसी प्रशिक्षक:** छोटे घाव के लिए, उसकी अपनी हथेली उंगलियों के साथ लगभग एक प्रतिशत मानी जाती है।
+
+**प्रशिक्षु एयरमैन:** और बड़े घाव के लिए?
+
+**टीसीसीसी प्रशिक्षक:** रूल ऑफ नाइन इस्तेमाल करें — सिर नौ प्रतिशत, हर बाजू नौ, हर पैर अठारह।
+
+**प्रशिक्षु एयरमैन:** क्या सनबर्न भी इसमें गिना जाता है?
+
+**टीसीसीसी प्रशिक्षक:** नहीं। हल्का, पहली डिग्री का जलना तरल पदार्थ की गणना में नहीं गिना जाता।
+
+**प्रशिक्षु एयरमैन:** घाव पर सबसे पहले क्या लगाएं?
+
+**टीसीसीसी प्रशिक्षक:** साफ़ और सूखी ड्रेसिंग। कुछ भी गीला नहीं।
+
+**प्रशिक्षु एयरमैन:** गीली ड्रेसिंग क्यों नहीं?
+
+**टीसीसीसी प्रशिक्षक:** गीली ड्रेसिंग शरीर की गर्मी खींच लेती है और हाइपोथर्मिया का खतरा बढ़ाती है।
+
+**प्रशिक्षु एयरमैन:** स्टेशन पर रखी एंटीबायोटिक का क्या?
+
+**टीसीसीसी प्रशिक्षक:** वह बाद में आती है, जब घाव ठीक से साफ़ किया जा सके — चोट लगने के समय नहीं।
+
+**प्रशिक्षु एयरमैन:** तो यह गॉज़ अभी के लिए है, और एंटीबायोटिक बाद के लिए?
+
+**टीसीसीसी प्रशिक्षक:** बिल्कुल सही। तुरंत की देखभाल सूखी और सीधी होती है।
+
+**प्रशिक्षु एयरमैन:** तरल पदार्थ कब शुरू करें?
+
+**टीसीसीसी प्रशिक्षक:** आम तौर पर बीस प्रतिशत से ज़्यादा जलने पर, आईवी या आईओ लाइन लगाने के बाद।
+
+**प्रशिक्षु एयरमैन:** कितना तरल, और कितनी तेज़ी से?
+
+**टीसीसीसी प्रशिक्षक:** रूल ऑफ टेन — हर प्रतिशत जलन के लिए दस मिलीलीटर प्रति घंटा।
+
+**प्रशिक्षु एयरमैन:** तो तीस प्रतिशत जलने पर शुरुआत?
+
+**टीसीसीसी प्रशिक्षक:** लगभग तीन सौ मिलीलीटर प्रति घंटा, फिर उसके अनुसार बदलें।
+
+**प्रशिक्षु एयरमैन:** और क्या जांचते रहना है?
+
+**टीसीसीसी प्रशिक्षक:** हर बार वायुमार्ग — खासकर चेहरे या गर्दन के जलने में।
+
+**प्रशिक्षु एयरमैन:** इस स्टेशन में लोग कौन सी गलती करते हैं?
+
+**टीसीसीसी प्रशिक्षक:** बर्फ़ या घरेलू उपाय लगाना। ऐसा कभी मत करो, यह नुकसान बढ़ाता है।
+
+**प्रशिक्षु एयरमैन:** क्या जलने की किस्म बदलने से पहला कदम बदल जाता है?
+
+**टीसीसीसी प्रशिक्षक:** प्राथमिक उपचार में नहीं — ठंडा करो, सूखा ढको, गहराई जो भी हो।
+
+**प्रशिक्षु एयरमैन:** मैदान में दर्द कम करने के लिए क्या करें?
+
+**टीसीसीसी प्रशिक्षक:** प्रोटोकॉल के अनुसार दवा दो — इतनी बड़ी जलन बहुत दर्द देती है, और दर्द कम होने से सांस लेना भी आसान होता है।
+
+**प्रशिक्षु एयरमैन:** ठंडा करो, सूखा ढको, गर्म रखो, वायुमार्ग देखो, नियम से तरल दो?
+
+**टीसीसीसी प्रशिक्षक:** यही पूरा स्टेशन एक वाक्य में है। बहुत बढ़िया।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/tccc-02.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**The Training Station**
+
+- This station uses a **burns-arm training model**, alongside the real dressings and medicines used to treat a burn, to train airmen in TCCC-based burn management.
+- Burns are a leading cause of combat casualties (from blasts, fire, and heat) and also occur in everyday accidents, so the skills practised here carry well beyond the battlefield.
+
+**Treatment Items at This Station**
+
+- **Burns model:** a training model showing a burn injury, for hands-on assessment and dressing practice.
+- **Gauze piece:** the standard first-aid covering — clean and dry, applied at the point of injury.
+- **IV fluids:** for starting fluid resuscitation in larger burns, once IV/IO access is established.
+- **Antibiotics and syringes:** systemic infection-prevention medication and the equipment to administer it, typically used once the casualty reaches further care rather than at the very first point of injury — field guidance favours a simple clean, dry dressing immediately after injury.
+
+**Recognize It**
+
+- Estimate the burn's size as a percentage of Total Body Surface Area (**%TBSA**) — the casualty's own palm (with fingers) is about 1% TBSA for smaller burns; the **Rule of Nines** (head ~9%, each arm ~9%, front and back of trunk ~18% each, each leg ~18%) is used for larger burns.
+- Only second-degree (partial-thickness) and third-degree (full-thickness) burns count toward %TBSA for fluid calculations — superficial, first-degree burns (like sunburn) are excluded.
+- Look for airway involvement (singed facial/nasal hair, soot, a hoarse voice) — a burn around the face or neck is a priority.
+
+**Field Management Steps (per TCCC / JTS Burn Care guidance)**
+
+- Stop the burning process first, then cover the wound with a **clean, dry dressing** — avoid wet dressings, which risk hypothermia.
+- Actively keep the casualty warm; hypothermia is a real risk in burn casualties and worsens outcomes.
+- For burns over roughly **20% TBSA**, start IV/IO fluid resuscitation: a commonly used field formula ("Rule of Ten") is **10 mL per hour for every 1% TBSA burned** (e.g. a 30% TBSA burn starts at roughly 300 mL/hour) when a dedicated burn calculator isn't available.
+- Reassess the airway and breathing continually, especially with facial or inhalation burns.
+- Once the casualty reaches a facility where the wound can be properly cleaned, a topical antimicrobial (such as SSD cream, where used) or other dressing choice is applied per local protocol.
+
+**Common Errors to Avoid**
+
+- Applying ice, butter, or home remedies to a burn — this worsens tissue damage.
+- Leaving a burn wrapped in wet dressings for transport, risking hypothermia.
+- Forgetting to recheck the airway in a facial/neck burn after the initial exam.
+
+**Sources:** [Joint Trauma System — Burn Care Clinical Practice Guideline](https://jts.health.mil/assets/docs/cpgs/Burn_Care_CPG_10_June_2025_ID12_v1.2.pdf) · [TCCC Guidelines — Burn Care](https://tccc.org.ua/en/guide/burn-care-cpg) · [NAEMT — Tactical Combat Casualty Care](https://www.naemt.org/education/naemt-tccc)
+
+This page is informational and for training-familiarisation purposes; it is
+not a substitute for current CoTCCC Guidelines for Medical Personnel or
+qualified medical training. The current Joint Trauma System Burn Care CPG
+(10 June 2025) could not be fetched directly for this page (its publisher
+blocks automated access); however, the Rule of Ten fluid formula and the
+20% TBSA fluid-resuscitation threshold above are independently confirmed
+against the live TCCC Guidelines Burn Care page. The exact Rule-of-Nines
+percentage breakdown and the palm-method ("~1% TBSA") figure specifically
+rest on standard combat/civilian burn-care teaching found across secondary
+sources, not a directly fetched primary citation — check these two figures
+against the primary JTS CPG where exact precision matters.
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**प्रशिक्षण स्टेशन**
+
+- इस स्टेशन में एक **बाजू का जलन मॉडल** है, साथ में वे असली ड्रेसिंग और दवाइयां जो जलने के उपचार में उपयोग होती हैं, जिससे एयरमैन को टीसीसीसी-आधारित बर्न प्रबंधन का प्रशिक्षण मिलता है।
+- विस्फोट, आग और गर्मी से जलना युद्ध की चोटों का एक प्रमुख कारण है, और यह रोज़मर्रा की दुर्घटनाओं में भी होता है, इसलिए यहाँ सीखा गया कौशल युद्ध क्षेत्र से कहीं आगे तक काम आता है।
+
+**इस स्टेशन पर उपचार सामग्री**
+
+- **बर्न्स मॉडल:** जलन की चोट दिखाने वाला प्रशिक्षण मॉडल, जांच और ड्रेसिंग के अभ्यास के लिए।
+- **गॉज़ पीस:** चोट के समय लगाई जाने वाली मानक, साफ़ और सूखी प्राथमिक ड्रेसिंग।
+- **आईवी तरल:** बड़ी जलन में तरल पुनःपूर्ति शुरू करने के लिए, आईवी/आईओ पहुंच स्थापित होने के बाद।
+- **एंटीबायोटिक और सिरिंज:** प्रणालीगत संक्रमण-रोकथाम दवा और उसे देने के उपकरण, जो आमतौर पर घायल को आगे की देखभाल मिलने पर उपयोग होते हैं, चोट लगने के तुरंत बाद नहीं — फील्ड निर्देश चोट के बाद सीधे साफ़ और सूखी ड्रेसिंग को प्राथमिकता देते हैं।
+
+**पहचानें**
+
+- जलन के आकार का अंदाज़ा कुल शरीर की सतह के प्रतिशत (**टीबीएसए**) से लगाएं — छोटी जलन के लिए घायल की अपनी हथेली (उंगलियों के साथ) लगभग 1% टीबीएसए मानी जाती है; बड़ी जलन के लिए **रूल ऑफ नाइन** (सिर ~9%, हर बाजू ~9%, धड़ का आगे और पीछे हिस्सा ~18% प्रत्येक, हर पैर ~18%) उपयोग होता है।
+- केवल दूसरी और तीसरी डिग्री की जलन तरल-गणना में टीबीएसए में गिनी जाती है — हल्की, पहली डिग्री की जलन (जैसे सनबर्न) शामिल नहीं होती।
+- वायुमार्ग में शामिल होने के संकेत देखें (चेहरे/नाक के बाल झुलसना, कालिख, भारी आवाज़) — चेहरे या गर्दन की जलन को प्राथमिकता दें।
+
+**फील्ड प्रबंधन के चरण (टीसीसीसी / जेटीएस बर्न केयर निर्देशों के अनुसार)**
+
+- पहले जलने की प्रक्रिया रोकें, फिर घाव को **साफ़ और सूखी ड्रेसिंग** से ढकें — गीली ड्रेसिंग से बचें, जिससे हाइपोथर्मिया का खतरा बढ़ता है।
+- घायल को सक्रिय रूप से गर्म रखें; बर्न केस में हाइपोथर्मिया एक वास्तविक खतरा है और परिणाम बिगाड़ता है।
+- लगभग **20% टीबीएसए** से अधिक जलन पर आईवी/आईओ तरल पुनःपूर्ति शुरू करें: एक सामान्य फील्ड फॉर्मूला ("रूल ऑफ टेन") है **हर 1% टीबीएसए जलन के लिए 10 मि.ली. प्रति घंटा** (जैसे 30% टीबीएसए जलन पर लगभग 300 मि.ली./घंटा से शुरुआत), जब कोई विशेष बर्न कैलकुलेटर उपलब्ध न हो।
+- वायुमार्ग और सांस की लगातार पुनः जांच करें, विशेष रूप से चेहरे या सांस की नली से जुड़ी जलन में।
+- जब घायल ऐसी सुविधा तक पहुंचे जहाँ घाव को ठीक से साफ़ किया जा सके, तब स्थानीय प्रोटोकॉल के अनुसार एसएसडी क्रीम जैसी सामयिक दवा या अन्य ड्रेसिंग लगाई जाती है।
+
+**सामान्य गलतियाँ जिनसे बचें**
+
+- जलन पर बर्फ़, मक्खन, या घरेलू उपाय लगाना — इससे ऊतक क्षति बढ़ती है।
+- परिवहन के दौरान जलन को गीली ड्रेसिंग में लपेटे रखना, जिससे हाइपोथर्मिया का खतरा बढ़ता है।
+- प्रारंभिक जांच के बाद चेहरे/गर्दन की जलन में वायुमार्ग की फिर से जांच करना भूल जाना।
+
+**स्रोत:** जॉइंट ट्रॉमा सिस्टम, टीसीसीसी निर्देश, नाएम्ट (NAEMT) — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

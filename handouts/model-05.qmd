@@ -1,0 +1,60 @@
+---
+title: "Nutrition Model 3: Oil, Ghee, Cabbage & Pumpkin"
+subtitle: "Visible Fats and Vegetables in Balance"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+A display tray of plastic replicas of oil, ghee, cabbage and pumpkin — pairing two visible cooking fats with two everyday vegetables. A teaching model only, meant to prompt discussion of how much fat to add to vegetables, not how much to eat of the replicas themselves.
+
+**Nutrition Benefits**
+Oil supplies essential polyunsaturated fatty acids; ghee carries the fat-soluble vitamins A, D, E and K, but like butter it is a saturated-fat source and best used sparingly (ICMR-NIN). Cabbage is a low-calorie, fibre-rich vegetable that also contributes vitamin C. Pumpkin, an orange-fleshed vegetable, is a good source of beta-carotene, which the body converts to vitamin A (ICMR-NIN).
+
+**Role in a Balanced Diet**
+ICMR-NIN's 'My Plate for the Day' sets 27g/day for fats & oils (≈12% of energy) in a 2000 Kcal diet — a small, deliberately limited share. Cabbage and pumpkin count toward the 400g/day vegetables target, within the guidance that vegetables, fruits, green leafy vegetables, tubers and roots should form essentially half the plate. The guideline explicitly flags ghee and butter as saturated fat, to be limited alongside avoiding hydrogenated vegetable fat (vanaspati).
+
+**Enhancing Consumption**
+Use oil and ghee measured by spoon rather than poured freely — a simple way to keep visible fat within target. Cook cabbage and pumpkin with minimal added fat (steaming, light sautéing) or serve cabbage raw as salad to preserve heat-sensitive vitamin C. Reserve ghee for flavour or garnish in small amounts rather than as the main cooking medium, in line with ICMR-NIN's saturated-fat caution.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह तेल, घी, पत्तागोभी और कद्दू की प्लास्टिक प्रतिकृतियों की एक प्रदर्शन ट्रे है — जो दो दृश्य खाना पकाने की वसाओं को दो रोज़मर्रा की सब्ज़ियों के साथ दिखाती है। यह केवल एक शिक्षण मॉडल है, जिसका उद्देश्य यह चर्चा शुरू करना है कि सब्ज़ियों में कितनी वसा डाली जाए, न कि प्रतिकृतियों को ही कितनी मात्रा में खाया जाए।
+
+**पोषण संबंधी लाभ**
+तेल आवश्यक पॉलीअनसैचुरेटेड वसा अम्ल देता है; घी विटामिन ए, डी, ई और के जैसे वसा-घुलनशील विटामिन ढोता है, लेकिन मक्खन की तरह यह भी संतृप्त वसा का स्रोत है और इसे सीमित मात्रा में ही उपयोग करना बेहतर है। पत्तागोभी कम कैलोरी वाली, फाइबर-युक्त सब्ज़ी है जो विटामिन सी भी देती है। कद्दू, एक नारंगी-गूदे वाली सब्ज़ी, बीटा-कैरोटीन का अच्छा स्रोत है, जिसे शरीर विटामिन ए में बदल देता है।
+
+**संतुलित आहार में भूमिका**
+आईसीएमआर-एनआईएन का 'माई प्लेट फॉर द डे' 2000 किलोकैलोरी आहार में वसा व तेल के लिए प्रतिदिन 27 ग्राम (लगभग 12% ऊर्जा) निर्धारित करता है — एक जानबूझकर सीमित हिस्सा। पत्तागोभी और कद्दू 400 ग्राम प्रतिदिन सब्ज़ियों के लक्ष्य में गिने जाते हैं, इस मार्गदर्शन के अनुसार कि सब्ज़ियां, फल, हरी पत्तेदार सब्ज़ियां, कंद और जड़ें थाली का लगभग आधा हिस्सा बनाने चाहिए। दिशानिर्देश स्पष्ट रूप से घी और मक्खन को संतृप्त वसा बताता है, जिन्हें सीमित रखना चाहिए, साथ ही हाइड्रोजनेटेड वनस्पति वसा (वनस्पति घी) से बचना चाहिए।
+
+**सेवन कैसे बढ़ाएं**
+तेल और घी को खुलेआम डालने के बजाय चम्मच से नापकर उपयोग करें — यह दृश्य वसा को लक्ष्य के भीतर रखने का एक सरल तरीका है। पत्तागोभी और कद्दू को न्यूनतम वसा (भाप में पकाना, हल्का भूनना) के साथ पकाएं, या पत्तागोभी को कच्चा सलाद के रूप में परोसें ताकि गर्मी-संवेदनशील विटामिन सी सुरक्षित रहे। घी को मुख्य खाना पकाने के माध्यम के बजाय स्वाद या गार्निश के लिए थोड़ी मात्रा में रखें, जैसा कि आईसीएमआर-एनआईएन की संतृप्त-वसा चेतावनी बताती है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- ICMR-NIN — Dietary Guidelines for Indians, 2024. <https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf>
+- ICMR-NIN — Dietary Guidelines for Indians booklet. <https://nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf>
+- WHO — Healthy diet. <https://www.who.int/news-room/fact-sheets/detail/healthy-diet>
+
+*Prepared for the Arogya Sutra museum resource page. Not a substitute for official dietary guidance.*

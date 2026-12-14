@@ -1,0 +1,190 @@
+---
+title: "Features of Mental Disorders"
+subtitle: "Know the Signs, Seek Help Early"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-brain"></i>
+<span class="icon-caption">Mental health</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/poster-00.png){fig-alt="Poster: Features of Mental Disorders — nine illustrated panels of behaviour-change warning signs, with the message 'If you notice any behaviour change in a person around you, seek help from SMC immediately' — NIMHANS / Department of Health Education (DHE/2/2006), supplied directly by the museum (not a scans/museum.pdf page)" width="55%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/poster-00-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/poster-00-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** This poster shows nine little pictures of people acting differently. What's it actually about?
+
+**Expert:** It's a NIMHANS poster on the early warning signs of mental disorders, changes in behaviour everyone should notice.
+
+**Student:** How common are mental disorders, really?
+
+**Expert:** Very common. The WHO says nearly one in seven people worldwide live with one.
+
+**Student:** What kind of behaviour changes should worry us?
+
+**Expert:** Sudden mood change, withdrawing from people, unusual suspicion, or hearing voices others don't hear.
+
+**Student:** The poster also shows someone blaming it on black magic. Why include that?
+
+**Expert:** Because real symptoms are sometimes wrongly blamed on supernatural causes, and that delays treatment.
+
+**Student:** So what should someone do if they notice these signs?
+
+**Expert:** Don't ignore it. Seek help right away, from a doctor, not a quick fix.
+
+**Student:** Where can people in India actually call?
+
+**Expert:** Tele-MANAS, 14416, anytime, free, and confidential.
+
+**Student:** That's reassuring. Does getting help early really change things?
+
+**Expert:** Absolutely. Most mental disorders are treatable once they're recognized early.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/poster-00-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/poster-00-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** इस पोस्टर में नौ तस्वीरें अलग-अलग तरह से व्यवहार करते लोगों की हैं। यह असल में किस बारे में है?
+
+**विशेषज्ञ:** यह निम्हांस का पोस्टर है, मानसिक विकारों के शुरुआती चेतावनी-संकेतों पर, व्यवहार में बदलाव जो सबको नज़र आने चाहिए।
+
+**छात्रा:** मानसिक विकार वास्तव में कितने आम हैं?
+
+**विशेषज्ञ:** बहुत आम। विश्व स्वास्थ्य संगठन के अनुसार दुनिया में हर सात में से लगभग एक व्यक्ति इससे जूझ रहा है।
+
+**छात्रा:** किस तरह के व्यवहार-परिवर्तन से चिंतित होना चाहिए?
+
+**विशेषज्ञ:** अचानक मूड बदलना, लोगों से अलग-थलग हो जाना, असामान्य शक करना, या ऐसी आवाज़ें सुनना जो दूसरे नहीं सुनते।
+
+**छात्रा:** पोस्टर में कोई इसे काले जादू से भी जोड़ता दिखाया है। यह क्यों शामिल किया गया?
+
+**विशेषज्ञ:** क्योंकि असली लक्षणों को कई बार गलती से अलौकिक शक्तियों से जोड़ दिया जाता है, जिससे इलाज में देरी होती है।
+
+**छात्रा:** तो अगर किसी में ये संकेत दिखें तो क्या करना चाहिए?
+
+**विशेषज्ञ:** नज़रअंदाज़ मत करो। तुरंत डॉक्टर से मदद लो, किसी टोटके से नहीं।
+
+**छात्रा:** भारत में लोग असल में कहाँ कॉल कर सकते हैं?
+
+**विशेषज्ञ:** टेली-मानस, 14416 पर, कभी भी, मुफ़्त, और गोपनीय।
+
+**छात्रा:** यह सुनकर अच्छा लगा। क्या जल्दी मदद लेने से सच में फ़र्क पड़ता है?
+
+**विशेषज्ञ:** बिल्कुल। समय पर पहचान लेने पर अधिकांश मानसिक विकारों का इलाज संभव है।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/poster-00.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**Problem Statement / Epidemiology**
+
+- WHO (2023 Global Burden of Disease data): **nearly 1 in 7 people worldwide** — about **1.2 billion** — live with a mental disorder; anxiety and depressive disorders are the most common.
+- India's National Mental Health Survey (NIMHANS, 2015–16): an estimated **10.56%** of Indians have a current mental morbidity, **13.7%** over a lifetime.
+- The treatment gap is large: government estimates put it at roughly **70–92%** of people with a mental disorder not receiving adequate care.
+- Many disorders first show up as a noticeable **change in someone's usual behaviour** — exactly what this poster, from NIMHANS' own "Features of Mental Disorders" series, teaches people to watch for.
+
+**Epidemiological Triad / Web of Causation**
+
+- WHO frames mental disorders as **biopsychosocial**, not single-cause: biological vulnerability (genetics, brain chemistry), psychological factors (past trauma, coping style), and social context (stress, isolation, poverty) interact.
+- *Host:* individual vulnerability — family history, past trauma, substance use, chronic illness.
+- *Environment:* stigma, limited access to services, social isolation, disaster or conflict exposure.
+- No single cause explains a mental disorder — which is also why the poster pointedly contrasts real warning signs with "**behaviour attributed to black magic**," a traditional misattribution that delays care.
+
+**Risk Factors & Outcomes**
+
+- Risk factors: family history of mental illness, major loss or life stress, substance use, chronic physical illness, social isolation.
+- Globally, only about **one-third of people with depression** and **40% of people with psychosis** receive formal mental health care (WHO) — most people with a mental disorder still go without.
+- Left unrecognized, or wrongly attributed to supernatural causes, symptoms can progress to severe impairment, risk of self-harm, or exclusion from family and community life.
+- Several of the poster's own panels — suicidal thoughts, hearing or seeing things others don't, delayed mental development — describe exactly the kind of change that calls for prompt medical attention, not home remedies.
+
+**Primary Prevention**
+
+- Recognizing early behaviour change — exactly what this poster's nine panels illustrate — is itself a form of prevention: catching a problem before it worsens.
+- India's **National Mental Health Programme** (1982) and the **District Mental Health Programme** bring psychiatric care closer to the community — from 4 districts at launch to **767 districts today** (PIB).
+- Reducing stigma and treating mental illness as a medical condition — not a moral failing or supernatural affliction — is itself protective: it is what gets people to seek help sooner.
+
+**Early Diagnosis & Treatment**
+
+- The poster illustrates nine behaviour changes to watch for: behaving in a strange manner; becoming moody and withdrawn; seeing or hearing things others do not; being unusually cheerful and boastful; being abnormally suspicious of others; having suicidal tendencies; feeling unusually sad; attributing one's own behaviour to black magic; and delayed mental development.
+- WHO: closing the global treatment gap depends on early identification and access to effective care — most people with a mental disorder do not currently receive it.
+- If you notice several of these signs together in someone, **seek help promptly** — for service families, through the Station Health Organisation; more widely, India's **Tele-MANAS helpline, 14416** (also 1800-89-14416), is free, confidential, and available 24/7 in more than 20 languages.
+
+**Sources:** [WHO — Mental disorders (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/mental-disorders) · [National Mental Health Survey of India, 2015–16: Summary Report (NIMHANS)](https://ruralindiaonline.org/en/library/resource/national-mental-health-survey-of-india-2015-16-summary/) · [PIB — Mental Health Programme/Tele-MANAS backgrounder](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188003) · [Tele-MANAS](https://telemanas.mohfw.gov.in/home) · NIMHANS, *Features of Mental Disorders* (Department of Health Education, DHE/2/2006) — the poster itself
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**समस्या विवरण / महामारी विज्ञान**
+
+- विश्व स्वास्थ्य संगठन (2023 के वैश्विक रोग भार आंकड़ों के अनुसार): विश्व भर में लगभग **हर 7 में से 1 व्यक्ति** — करीब **1.2 अरब लोग** — किसी न किसी मानसिक विकार के साथ जी रहे हैं; चिंता व अवसाद सबसे आम हैं।
+- भारत के राष्ट्रीय मानसिक स्वास्थ्य सर्वेक्षण (निम्हांस, 2015-16) के अनुसार अनुमानतः **10.56%** भारतीयों में वर्तमान मानसिक रुग्णता पाई गई, आजीवन दर **13.7%** है।
+- उपचार की खाई बहुत बड़ी है: सरकारी अनुमान के अनुसार लगभग **70-92%** मानसिक रोगियों को उचित देखभाल नहीं मिल पाती।
+- कई मानसिक विकार सबसे पहले किसी व्यक्ति के सामान्य **व्यवहार में बदलाव** के रूप में दिखते हैं — यही इस पोस्टर में, निम्हांस की अपनी "मानसिक विकारों के लक्षण" श्रृंखला के तहत, सिखाया गया है।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+
+- विश्व स्वास्थ्य संगठन का मॉडल **जैव-मनो-सामाजिक** है, एकल-कारण नहीं: जैविक संवेदनशीलता (आनुवंशिकता, मस्तिष्क रसायन), मानसिक कारक (आघात, सामना करने की शैली), और सामाजिक परिवेश (तनाव, अलगाव, गरीबी) परस्पर प्रभाव डालते हैं।
+- *व्यक्ति:* पारिवारिक इतिहास, पूर्व आघात, नशा, दीर्घकालिक बीमारी।
+- *परिवेश:* कलंक, देखभाल तक पहुंच की कमी, सामाजिक अलगाव, आपदा/संघर्ष का सामना।
+- किसी एक कारण से मानसिक विकार नहीं होता — इसीलिए पोस्टर असली चेतावनी-संकेतों की तुलना "**व्यवहार को काले जादू से जोड़ना**" जैसी पारंपरिक भ्रांति से करता है, जो देखभाल में देरी करवाती है।
+
+**जोखिम कारक एवं परिणाम**
+
+- जोखिम कारक: मानसिक बीमारी का पारिवारिक इतिहास, बड़ी हानि या जीवन-तनाव, नशा, दीर्घकालिक शारीरिक बीमारी, सामाजिक अलगाव।
+- विश्व स्तर पर, अवसाद से ग्रस्त केवल **एक-तिहाई लोगों** और मनोविकृति से ग्रस्त केवल **40% लोगों** को ही औपचारिक मानसिक स्वास्थ्य देखभाल मिल पाती है (विश्व स्वास्थ्य संगठन) — अधिकांश मानसिक रोगी अब भी देखभाल से वंचित हैं।
+- यदि पहचान न हो, या गलत कारण (जैसे अलौकिक शक्तियां) मान लिया जाए, तो लक्षण गंभीर क्षति, आत्म-हानि के खतरे, या परिवार/समाज से बहिष्कार तक पहुंच सकते हैं।
+- पोस्टर के कुछ चित्र स्वयं — आत्महत्या के विचार, ऐसी चीज़ें देखना/सुनना जो दूसरे नहीं देख/सुन पाते, मानसिक विकास में देरी — ठीक वैसे ही बदलाव दिखाते हैं जिनके लिए तुरंत चिकित्सकीय ध्यान चाहिए, घरेलू टोटके नहीं।
+
+**प्राथमिक रोकथाम**
+
+- प्रारंभिक व्यवहार-परिवर्तन को पहचानना — ठीक वही जो इस पोस्टर के नौ चित्र दिखाते हैं — स्वयं में एक रोकथाम है: समस्या के बिगड़ने से पहले उसे पकड़ लेना।
+- भारत का **राष्ट्रीय मानसिक स्वास्थ्य कार्यक्रम** (1982) और **जिला मानसिक स्वास्थ्य कार्यक्रम** मनोरोग देखभाल को समुदाय के करीब लाते हैं — शुरुआत में 4 जिलों से बढ़कर आज **767 जिलों** तक (प्रेस सूचना ब्यूरो)।
+- कलंक को कम करना और मानसिक बीमारी को नैतिक कमज़ोरी या अलौकिक बाधा नहीं, बल्कि एक चिकित्सीय स्थिति मानना — स्वयं में सुरक्षा-कारक है; यही लोगों को जल्दी सहायता लेने के लिए प्रेरित करता है।
+
+**शीघ्र पहचान एवं उपचार**
+
+- पोस्टर नौ व्यवहार-परिवर्तन दर्शाता है जिन पर ध्यान देना चाहिए: अजीब ढंग से व्यवहार करना; उदास व अलग-थलग हो जाना; ऐसी चीज़ें देखना/सुनना जो दूसरे नहीं देख/सुन पाते; असामान्य रूप से अत्यधिक प्रसन्न व डींग मारने वाला होना; दूसरों पर असामान्य रूप से शक करना; आत्महत्या के विचार आना; असामान्य रूप से उदास महसूस करना; अपने व्यवहार को काले जादू से जोड़ना; और मानसिक विकास में देरी।
+- विश्व स्वास्थ्य संगठन: शीघ्र पहचान व प्रभावी उपचार ही वैश्विक उपचार-खाई को पाटने की कुंजी हैं — वर्तमान में अधिकांश मानसिक रोगियों को देखभाल नहीं मिल पाती।
+- यदि किसी व्यक्ति में ये कई संकेत एक साथ दिखें, तो **तुरंत सहायता लें** — सेवा-परिवारों के लिए, स्टेशन स्वास्थ्य संगठन से; व्यापक रूप से, भारत की **टेली-मानस हेल्पलाइन, 14416** (1800-89-14416 भी), मुफ़्त, गोपनीय, और 20 से अधिक भाषाओं में 24/7 उपलब्ध है।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन, राष्ट्रीय मानसिक स्वास्थ्य सर्वेक्षण (निम्हांस, 2015-16), प्रेस सूचना ब्यूरो, स्वास्थ्य एवं परिवार कल्याण मंत्रालय, टेली-मानस, निम्हांस (पोस्टर स्वयं) — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::
+
+::: {.callout-caution collapse="true" title="Note on this page"}
+This poster was supplied by the museum directly as a standalone scan
+(`scans/mental_health_features.png`), not a page from `scans/museum.pdf` —
+it is numbered `poster-00` so it sorts first in the Posters menu. The poster
+itself names its publisher as NIMHANS (National Institute of Mental Health
+and Neuro Sciences), Department of Health Education, reference DHE/2/2006.
+No officially-verifiable short video was found specifically on this topic
+at the time of writing, so none is linked here. The podcast audio is
+synthesized speech (macOS text-to-speech), not a studio recording.
+:::

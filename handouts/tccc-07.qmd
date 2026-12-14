@@ -1,0 +1,65 @@
+---
+title: "Fracture Management"
+subtitle: "TCCC Training Station — Splint What You Find, Check Before and After"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**The Training Station**
+This station documents fracture management, splinting an extremity fracture, practiced on a training limb alongside the real splinting equipment kept at the station. Good splinting reduces pain, limits further soft-tissue, vascular and nerve damage, and makes safe movement/evacuation of the casualty possible. The whole station is framed around one discipline: check PMS (pulse, movement, sensation) before splinting, and check it again after.
+
+**Treatment Items at This Station**
+A Cramer wire splint is a bendable wire-ladder splint, shaped by hand around the limb to hold the fracture still. A knee immobilizer/brace is a rigid device specifically for immobilizing a knee-joint injury. Generous padding, especially over bony prominences, is used with both to prevent pressure injury under the splint.
+
+**Recognize It**
+Deformity, swelling, pain, and inability to move or bear weight on the limb normally are the usual signs of a fracture. An open fracture (bone visible through a wound) needs the same bleeding control and wound dressing as any open wound, plus antibiotics. Checking PMS distal to the injury before any handling tells you whether the fracture is already affecting blood flow or nerve function.
+
+**Field Management Steps**
+Check PMS (pulse, movement, sensation) distal to the fracture before touching or moving the limb. Control any bleeding and dress any wound near the fracture site before splinting. Splint in a neutral position (or position of function) where possible, without forcing the limb straight. Remove rings, watches, or other constrictive items near the injury, since swelling is expected and they can cut in later. Pad the splint generously, especially over bony points, then immobilize the joint above and the joint below the fracture (a knee immobilizer for a knee-specific injury). Secure firmly enough to hold the limb still, but never so tight it cuts off circulation. Recheck PMS after splinting and compare it to the pre-splint baseline; if there's any decline in PMS, remove the splint and reapply it, checking that the limb isn't in a non-anatomic position and that the securing bandage isn't too tight. Give antibiotics for any open fracture.
+
+**Common Errors to Avoid**
+Splinting directly over an undressed wound; forgetting to immobilize both the joint above and the joint below the fracture; securing a splint so tightly it cuts off circulation, or skipping the post-splint PMS recheck.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**प्रशिक्षण स्टेशन**
+इस स्टेशन में फ्रैक्चर प्रबंधन दर्शाया गया है, एक अंग की फ्रैक्चर को स्प्लिंट करना, एक प्रशिक्षण अंग पर अभ्यास किया जाता है, स्टेशन पर रखी असली स्प्लिंटिंग सामग्री के साथ। पूरा स्टेशन एक अनुशासन पर आधारित है: स्प्लिंट लगाने से पहले पीएमएस (नाड़ी, हलचल, संवेदना) जांचें, और लगाने के बाद फिर से जांचें।
+
+**इस स्टेशन पर उपचार सामग्री**
+क्रैमर वायर स्प्लिंट एक मोड़ा जा सकने वाला वायर-लैडर स्प्लिंट है, जिसे हाथ से अंग के चारों ओर आकार देकर फ्रैक्चर को स्थिर रखा जाता है। नी इम्मोबिलाइज़र/ब्रेस घुटने के जोड़ की चोट को स्थिर करने के लिए एक कठोर उपकरण है। दोनों के साथ भरपूर पैडिंग, खासकर हड्डी वाले उभरे हिस्सों पर, स्प्लिंट के नीचे दबाव-चोट रोकने के लिए इस्तेमाल की जाती है।
+
+**पहचानें**
+विकृति, सूजन, दर्द, और अंग को सामान्य रूप से हिला न पाना या वज़न न डाल पाना फ्रैक्चर के सामान्य संकेत हैं। खुले फ्रैक्चर (घाव से हड्डी दिखना) के लिए किसी भी खुले घाव जैसा रक्तस्राव नियंत्रण और ड्रेसिंग चाहिए, साथ ही एंटीबायोटिक भी। चोट से नीचे पीएमएस को छूने से पहले जांचना बताता है कि फ्रैक्चर पहले से रक्त-प्रवाह या नस को प्रभावित तो नहीं कर रहा।
+
+**फील्ड प्रबंधन के चरण**
+अंग को छूने या हिलाने से पहले फ्रैक्चर से नीचे पीएमएस जांचें। स्प्लिंट लगाने से पहले फ्रैक्चर के पास रक्तस्राव रोकें और किसी घाव को ड्रेस करें। जहाँ तक संभव हो, अंग को ज़बरदस्ती सीधा किए बिना एक न्यूट्रल स्थिति (या कार्यात्मक स्थिति) में स्प्लिंट करें। चोट के पास अंगूठी, घड़ी, या अन्य कसी हुई वस्तुएं हटा दें। स्प्लिंट में भरपूर पैडिंग करें, फिर फ्रैक्चर के ऊपर वाले और नीचे वाले जोड़ को स्थिर करें। इतना कसकर बांधें कि अंग स्थिर रहे, पर इतना भी नहीं कि रक्त-प्रवाह रुक जाए। स्प्लिंट लगाने के बाद पीएमएस दोबारा जांचें; अगर पीएमएस में कोई गिरावट दिखे, तो स्प्लिंट हटाएं और फिर से लगाएं, यह जांचते हुए कि अंग गलत स्थिति में तो नहीं और बांधी गई पट्टी बहुत कसी हुई तो नहीं। किसी भी खुले फ्रैक्चर के लिए एंटीबायोटिक दें।
+
+**सामान्य गलतियाँ जिनसे बचें**
+बिना ड्रेस किए घाव के ऊपर सीधे स्प्लिंट लगा देना; फ्रैक्चर के ऊपर और नीचे दोनों जोड़ को स्थिर करना भूल जाना; स्प्लिंट इतना कसकर बांधना कि रक्त-प्रवाह रुक जाए, या स्प्लिंट के बाद पीएमएस दोबारा जांचना छोड़ देना।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- TCCC Guidelines. *Module 19: Fractures.* <https://tccc.org.ua/en/guide/module-19-fractures-cmc>
+- NAEMT. *Tactical Combat Casualty Care.* <https://www.naemt.org/education/naemt-tccc>
+
+*Prepared for the Arogya Sutra museum TCCC training cubicle. Informational only; not a substitute for current CoTCCC Guidelines or qualified medical training. The PMS check-before/check-after discipline, the joint-above-and-below immobilization rule, the neutral-position splinting guidance, and the open-fracture antibiotic step match the live TCCC Guidelines Module 19: Fractures page.*

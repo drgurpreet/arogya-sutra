@@ -1,0 +1,60 @@
+---
+title: "Nutrition Model 7: Fish, Walnut, Dates & Groundnuts"
+subtitle: "Omega-3 Fats and Affordable Protein"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+A display tray of plastic replicas of fish, walnut, dates and groundnuts — pairing a marine protein source with affordable, widely available plant foods. A teaching model only, grouping foods valued for their fat quality and as everyday, budget-friendly protein and energy sources.
+
+**Nutrition Benefits**
+Fatty fish is a good source of long-chain omega-3 fatty acids (DHA and EPA), important for vision and brain development, alongside good-quality protein (ICMR-NIN). Walnuts are a plant source of omega-3 (ALA) fatty acids, useful for vegetarians, as well as protein and healthy fats (ICMR-NIN). Groundnuts are a protein- and fat-rich food with a favourable unsaturated-fat profile, making them a widely used everyday oilseed (ICMR-NIN). Dates, a dried fruit, are among the foods ICMR-NIN lists as good sources of potassium.
+
+**Role in a Balanced Diet**
+Fish falls under the flesh foods group — non-vegetarians are advised 700–900g of fish, poultry or lean meat per week as a source of high-quality protein (ICMR-NIN). Walnuts and groundnuts count toward the 35g/day nuts & seeds target in the 'My Plate for the Day' model. Vegetarians who do not eat fatty fish can get their omega-3 (n-3 PUFA) mainly from green leafy vegetables, seeds and nuts such as walnuts and flax seeds (ICMR-NIN).
+
+**Enhancing Consumption**
+Include fish or other flesh food regularly through the week, spread across meals rather than eaten rarely in a large amount, to reach the 700–900g/week guidance. Use groundnuts as an affordable substitute for costlier nuts like cashew or almond when budget is a constraint — they offer a similar protein/healthy-fat benefit. Use dates as a wholesome substitute for refined sugar in snacks or desserts, in small portions given their calorie density.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह मछली, अखरोट, खजूर और मूंगफली की प्लास्टिक प्रतिकृतियों की एक प्रदर्शन ट्रे है — एक समुद्री प्रोटीन स्रोत को किफ़ायती, व्यापक रूप से उपलब्ध पौध-खाद्य पदार्थों के साथ जोड़ती है। यह केवल एक शिक्षण मॉडल है, जो उन खाद्य पदार्थों को समूहित करता है जिनकी वसा-गुणवत्ता और रोज़मर्रा, बजट-अनुकूल प्रोटीन व ऊर्जा स्रोत के रूप में सराहना की जाती है।
+
+**पोषण संबंधी लाभ**
+वसायुक्त मछली लंबी-श्रृंखला ओमेगा-3 वसा अम्ल (डीएचए और ईपीए) का अच्छा स्रोत है, जो दृष्टि और मस्तिष्क विकास के लिए महत्वपूर्ण है, साथ ही अच्छी गुणवत्ता का प्रोटीन भी देती है। अखरोट ओमेगा-3 (एएलए) वसा अम्ल का पौध-स्रोत है, जो शाकाहारियों के लिए उपयोगी है, साथ ही प्रोटीन और स्वस्थ वसा भी देता है। मूंगफली प्रोटीन और वसा से भरपूर खाद्य है जिसमें अनुकूल असंतृप्त-वसा प्रोफ़ाइल होती है, जिससे यह एक व्यापक रूप से उपयोग होने वाला रोज़मर्रा का तिलहन है। खजूर, एक सूखा मेवा/फल, उन खाद्य पदार्थों में शामिल है जिन्हें आईसीएमआर-एनआईएन पोटैशियम के अच्छे स्रोतों में गिनता है।
+
+**संतुलित आहार में भूमिका**
+मछली मांसाहारी खाद्य समूह में आती है — मांसाहारियों को उच्च-गुणवत्ता प्रोटीन के स्रोत के रूप में प्रति सप्ताह 700–900 ग्राम मछली, मुर्गी या पतला मांस लेने की सलाह दी जाती है। अखरोट और मूंगफली 'माई प्लेट फॉर द डे' मॉडल में प्रतिदिन 35 ग्राम मेवे व बीज के लक्ष्य में गिने जाते हैं। जो शाकाहारी वसायुक्त मछली नहीं खाते, वे मुख्यतः हरी पत्तेदार सब्ज़ियों, बीजों और मेवों जैसे अखरोट और अलसी के बीज से ओमेगा-3 (n-3 पीयूएफए) प्राप्त कर सकते हैं।
+
+**सेवन कैसे बढ़ाएं**
+सप्ताह में 700–900 ग्राम के लक्ष्य तक पहुंचने के लिए मछली या अन्य मांसाहारी खाद्य को सप्ताह भर नियमित रूप से, कई भोजनों में बांटकर शामिल करें, न कि कभी-कभार बड़ी मात्रा में। जब बजट एक बाधा हो, तो काजू या बादाम जैसे महंगे मेवों के बदले मूंगफली को किफ़ायती विकल्प के रूप में उपयोग करें — ये समान प्रोटीन/स्वस्थ-वसा लाभ देते हैं। नाश्ते या मिठाई में परिष्कृत चीनी के बजाय खजूर को एक स्वास्थ्यकर विकल्प के रूप में उपयोग करें, पर कैलोरी-सघनता के कारण थोड़ी मात्रा में।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- ICMR-NIN — Dietary Guidelines for Indians, 2024. <https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf>
+- ICMR-NIN — Dietary Guidelines for Indians booklet. <https://nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf>
+- WHO — Healthy diet. <https://www.who.int/news-room/fact-sheets/detail/healthy-diet>
+
+*Prepared for the Arogya Sutra museum resource page. Not a substitute for official dietary guidance.*

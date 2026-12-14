@@ -1,0 +1,74 @@
+[
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Fish, walnut, dates, groundnuts, quite a mix. What connects them?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Good fats and affordable protein, from both sea and plant sources."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "What does fatty fish give us?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Long-chain omega-3 fats, DHA and EPA, important for vision and brain development, plus good protein."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "And walnuts for vegetarians?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "A plant source of omega-3, called ALA, along with protein and healthy fat."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "Groundnuts seem like the budget option here."
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "Exactly, they're protein and fat-rich with a favourable fat profile, and a cheaper substitute for cashew or almond."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "How much fish should non-vegetarians eat?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "ICMR-NIN suggests about seven hundred to nine hundred grams of fish, poultry or lean meat a week."
+  },
+  {
+    "speaker": "Student (Aditi)",
+    "voice": "Tara",
+    "rate": 190,
+    "text": "And dates?"
+  },
+  {
+    "speaker": "Expert (Dr. Verma)",
+    "voice": "Aman",
+    "rate": 175,
+    "text": "A good source of potassium, and a wholesome substitute for refined sugar in small portions."
+  }
+]

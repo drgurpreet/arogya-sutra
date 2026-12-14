@@ -12,6 +12,8 @@ website:
         text: About
       - text: Posters
         menu:
+          - href: poster-00.qmd
+            text: "Features of Mental Disorders"
           - href: poster-01.qmd
             text: "Say No to Drugs"
           - href: poster-02.qmd
@@ -86,6 +88,48 @@ website:
             text: "Protection from Kala-azar"
           - href: poster-37.qmd
             text: "Rabies"
+      - text: Models
+        menu:
+          - href: model-01.qmd
+            text: "Thermal Fogging Machine"
+          - href: model-02.qmd
+            text: "Lifecycle of the Mosquito"
+          - href: model-03.qmd
+            text: "Nutrition Model 1: Papaya, Mango, Tomato & Orange"
+          - href: model-04.qmd
+            text: "Nutrition Model 2: Nuts, Oils & Seeds"
+          - href: model-05.qmd
+            text: "Nutrition Model 3: Oil, Ghee, Cabbage & Pumpkin"
+          - href: model-06.qmd
+            text: "Nutrition Model 4: Green Peas, Legumes, Pulses & Eggs"
+          - href: model-07.qmd
+            text: "Nutrition Model 5: Pulses & Coconut"
+          - href: model-08.qmd
+            text: "Nutrition Model 6: Liver, Egg & Papaya"
+          - href: model-09.qmd
+            text: "Nutrition Model 7: Fish, Walnut, Dates & Groundnuts"
+          - href: model-10.qmd
+            text: "Nutrition Model 8: Carrot, Cabbage & Cheese"
+          - href: model-11.qmd
+            text: "Nutrition Model 9: Pulses, Cashew Nuts, Groundnuts & Almonds"
+          - href: model-12.qmd
+            text: "Nutrition Model 10: Milk, Beans, Almond & Paneer"
+      - text: TCCC
+        menu:
+          - href: tccc-01.qmd
+            text: "Eye Injury"
+          - href: tccc-02.qmd
+            text: "Burns"
+          - href: tccc-03.qmd
+            text: "Hemostasis & Open Abdominal Injury"
+          - href: tccc-04.qmd
+            text: "Airway Management"
+          - href: tccc-05.qmd
+            text: "Open Chest Injury"
+          - href: tccc-06.qmd
+            text: "Hypothermia"
+          - href: tccc-07.qmd
+            text: "Fracture Management"
 
 format:
   html:

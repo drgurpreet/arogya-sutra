@@ -151,6 +151,50 @@ blockquote {
 }
 
 /* ============================================================
+   Food-photo grid (nutrition models — real CC0/public-domain
+   photos of each food item, instead of a single SVG tray)
+   ============================================================ */
+
+.food-photo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+  margin: 0.5em 0 0.5em 0;
+}
+
+.food-photo-grid figure {
+  margin: 0;
+  width: 160px;
+  text-align: center;
+}
+
+.food-photo-grid img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border: 1px solid var(--sho-border);
+  border-radius: 0.4rem;
+  box-shadow: 0 4px 16px rgba(29, 58, 74, 0.15);
+  background: var(--sho-surface);
+}
+
+.food-photo-grid figcaption {
+  margin-top: 0.4em;
+  font-family: "Source Serif 4", serif;
+  font-size: 0.9rem;
+  color: var(--sho-text);
+}
+
+.food-photo-grid figcaption .photo-credit {
+  display: block;
+  font-style: italic;
+  font-size: 0.75rem;
+  color: var(--sho-text-muted);
+  margin-top: 0.15em;
+}
+
+/* ============================================================
    Margin topic icon
    ============================================================ */
 

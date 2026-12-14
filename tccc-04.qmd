@@ -1,0 +1,288 @@
+---
+title: "Airway Management"
+subtitle: "TCCC Training Station — Chin Lift, Jaw Thrust, Then the Right Adjunct"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-lungs"></i>
+<span class="icon-caption">TCCC training station</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/tccc-04.svg){fig-alt="Illustrative schematic of the TCCC airway-management sequence — not a photograph of the museum's training mannequin. TCCC training cubicle, Station Health Organization, SMC 2 Wing Air Force." width="70%"}
+:::
+
+::: {.callout-note collapse="true" title="About this page"}
+This page documents one training station in the museum's TCCC (Tactical
+Combat Casualty Care) cubicle — a mannequin for chin-lift/jaw-thrust practice,
+alongside the real airway adjuncts used in the field and at higher levels of
+care. It is informational only; a separate, later phase will turn the TCCC
+cubicle into an interactive virtual training scenario.
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/tccc-04-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/tccc-04-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Trainee Airman:** Sir, why's there a mannequin for chin lift right here?
+
+**TCCC Instructor:** Because airway is the "A" in MARCH, right after bleeding control.
+
+**Trainee Airman:** What's the very first thing I try?
+
+**TCCC Instructor:** A chin lift or jaw thrust — simple manual maneuvers to open the airway.
+
+**Trainee Airman:** What if that's not enough?
+
+**TCCC Instructor:** Insert a nasopharyngeal tube, an NPA, through the nostril.
+
+**Trainee Airman:** Will an unconscious casualty tolerate that?
+
+**TCCC Instructor:** Yes — it's meant for an unconscious casualty; a casualty who's still conscious enough to resist generally won't tolerate it.
+
+**Trainee Airman:** What do I do once the airway's open?
+
+**TCCC Instructor:** Put him in the recovery position, so fluids can drain instead of being aspirated.
+
+**Trainee Airman:** What if the airway's still blocked after all that?
+
+**TCCC Instructor:** Then a surgical cricothyroidotomy is indicated.
+
+**Trainee Airman:** Is that something we jump to quickly?
+
+**TCCC Instructor:** No — never on an unconscious casualty without direct airway trauma, unless the NPA has already failed.
+
+**Trainee Airman:** What about this laryngoscope and endotracheal tube here?
+
+**TCCC Instructor:** Those are advanced airway tools, for trained personnel with the right equipment and time.
+
+**Trainee Airman:** So not right at the point of injury?
+
+**TCCC Instructor:** Right, that's typically done at a higher level of care, not under fire.
+
+**Trainee Airman:** And the Ambu bag?
+
+**TCCC Instructor:** That's for manually ventilating a casualty who isn't breathing adequately.
+
+**Trainee Airman:** When do we reach for the oxygen cylinder?
+
+**TCCC Instructor:** To maintain oxygen saturation, especially critical with a head injury.
+
+**Trainee Airman:** How do I know if there's even an airway problem?
+
+**TCCC Instructor:** A conscious, talking casualty needs no airway intervention at all.
+
+**Trainee Airman:** What are the warning signs?
+
+**TCCC Instructor:** Noisy or gurgling breathing, or an unconscious casualty who can't protect their own airway.
+
+**Trainee Airman:** Should I worry about the neck in a penetrating injury?
+
+**TCCC Instructor:** Spinal precautions aren't needed for penetrating trauma alone.
+
+**Trainee Airman:** What's a common mistake here?
+
+**TCCC Instructor:** Leaving an unconscious casualty flat on their back with no airway maneuver at all.
+
+**Trainee Airman:** Any other mistake?
+
+**TCCC Instructor:** Jumping straight to advanced tools under fire, instead of basic maneuvers and evacuation.
+
+**Trainee Airman:** So: chin lift or jaw thrust, then NPA, recovery position, cric only as a last resort?
+
+**TCCC Instructor:** Exactly — and the advanced kit once you're somewhere safer to use it.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/tccc-04-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/tccc-04-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**प्रशिक्षु एयरमैन:** सर, यहाँ चिन लिफ्ट के लिए मॉडल क्यों रखा है?
+
+**टीसीसीसी प्रशिक्षक:** क्योंकि वायुमार्ग मार्च का "ए" है — रक्तस्राव रोकने के ठीक बाद।
+
+**प्रशिक्षु एयरमैन:** सबसे पहले मैं क्या आज़माऊं?
+
+**टीसीसीसी प्रशिक्षक:** चिन लिफ्ट या जॉ थ्रस्ट — वायुमार्ग खोलने के सरल हाथ से किए जाने वाले तरीके।
+
+**प्रशिक्षु एयरमैन:** अगर यह काफी न हो तो?
+
+**टीसीसीसी प्रशिक्षक:** नाक के रास्ते एक नैज़ोफैरिंजियल ट्यूब, यानी एनपीए, डालें।
+
+**प्रशिक्षु एयरमैन:** क्या बेहोश घायल इसे सहन कर पाएगा?
+
+**टीसीसीसी प्रशिक्षक:** हाँ — यह बेहोश घायल के लिए है; जो घायल विरोध करने लायक होश में है, वह आमतौर पर इसे सहन नहीं कर पाता।
+
+**प्रशिक्षु एयरमैन:** वायुमार्ग खुलने के बाद क्या करूं?
+
+**टीसीसीसी प्रशिक्षक:** उसे रिकवरी पोज़िशन में लिटाएं, ताकि तरल पदार्थ फेफड़ों में जाने की बजाय बाहर बह सके।
+
+**प्रशिक्षु एयरमैन:** अगर इसके बाद भी वायुमार्ग बंद रहे तो?
+
+**टीसीसीसी प्रशिक्षक:** तब सर्जिकल क्रिकोथायरॉइडोटॉमी ज़रूरी हो जाती है।
+
+**प्रशिक्षु एयरमैन:** क्या हम जल्दी से इस पर चले जाते हैं?
+
+**टीसीसीसी प्रशिक्षक:** नहीं — बिना सीधी वायुमार्ग चोट वाले बेहोश घायल पर कभी नहीं, जब तक एनपीए असफल न हो चुका हो।
+
+**प्रशिक्षु एयरमैन:** यह लैरिंजोस्कोप और एंडोट्रेकियल ट्यूब किसलिए हैं?
+
+**टीसीसीसी प्रशिक्षक:** ये उन्नत वायुमार्ग उपकरण हैं, प्रशिक्षित व्यक्ति और सही समय-उपकरण होने पर।
+
+**प्रशिक्षु एयरमैन:** तो चोट लगने के तुरंत बाद नहीं?
+
+**टीसीसीसी प्रशिक्षक:** सही, यह आमतौर पर देखभाल के उच्च स्तर पर होता है, गोलीबारी के बीच नहीं।
+
+**प्रशिक्षु एयरमैन:** और एम्बु बैग?
+
+**टीसीसीसी प्रशिक्षक:** यह ऐसे घायल को हाथ से सांस देने के लिए है जो ठीक से सांस नहीं ले पा रहा।
+
+**प्रशिक्षु एयरमैन:** ऑक्सीजन सिलेंडर कब इस्तेमाल करें?
+
+**टीसीसीसी प्रशिक्षक:** ऑक्सीजन का स्तर बनाए रखने के लिए, खासकर सिर की चोट में यह बहुत ज़रूरी है।
+
+**प्रशिक्षु एयरमैन:** मुझे कैसे पता चले कि वायुमार्ग में समस्या है?
+
+**टीसीसीसी प्रशिक्षक:** जो घायल होश में है और बात कर रहा है, उसे किसी वायुमार्ग हस्तक्षेप की ज़रूरत नहीं।
+
+**प्रशिक्षु एयरमैन:** चेतावनी के संकेत क्या हैं?
+
+**टीसीसीसी प्रशिक्षक:** शोर भरी या गुड़गुड़ाती सांस, या ऐसा बेहोश घायल जो अपना वायुमार्ग खुद सुरक्षित न रख सके।
+
+**प्रशिक्षु एयरमैन:** क्या भेदने वाली चोट में गर्दन की चिंता करनी चाहिए?
+
+**टीसीसीसी प्रशिक्षक:** केवल भेदने वाली चोट में स्पाइन सावधानी ज़रूरी नहीं।
+
+**प्रशिक्षु एयरमैन:** यहाँ आम गलती क्या है?
+
+**टीसीसीसी प्रशिक्षक:** बेहोश घायल को बिना किसी वायुमार्ग उपाय के सीधा पीठ के बल लिटाए रखना।
+
+**प्रशिक्षु एयरमैन:** और कोई गलती?
+
+**टीसीसीसी प्रशिक्षक:** गोलीबारी के बीच सीधे उन्नत उपकरणों पर कूद पड़ना, बुनियादी तरीकों और निकासी की बजाय।
+
+**प्रशिक्षु एयरमैन:** तो: चिन लिफ्ट या जॉ थ्रस्ट, फिर एनपीए, रिकवरी पोज़िशन, क्रिक सिर्फ आख़िरी विकल्प के रूप में?
+
+**टीसीसीसी प्रशिक्षक:** बिल्कुल सही — और उन्नत किट सुरक्षित जगह पहुंचने पर।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/tccc-04.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**The Training Station**
+
+- This station uses an **airway-training mannequin** — not a real patient — paired with the real airway adjuncts used to open and maintain an airway in the field and at higher levels of care.
+- Airway is the **"A" in TCCC's MARCH sequence**, addressed immediately after massive hemorrhage is controlled.
+- The station lets trainees progress from basic manual airway maneuvers through to the advanced equipment (endotracheal tube, laryngoscope, bag-valve-mask, oxygen) used once a casualty reaches more capable care.
+
+**Treatment Items at This Station**
+
+- **Mannequin for chin-lift/jaw-thrust practice:** lets a trainee practise the manual airway-opening maneuvers used first on any casualty with a compromised airway.
+- **Nasopharyngeal tube (NPA):** a soft tube inserted through the nostril, used on an **unconscious** casualty when basic maneuvers alone aren't enough; it is not well tolerated by a casualty who is still conscious enough to resist it.
+- **Endotracheal tube:** a definitive airway tube placed into the trachea; an advanced-care adjunct, used by trained personnel once equipment and time permit, rather than in the immediate Care Under Fire phase.
+- **Laryngoscope:** the instrument used to visualize the airway for endotracheal tube placement.
+- **Ambu bag (bag-valve-mask):** used to manually ventilate a casualty who isn't breathing adequately on their own.
+- **Oxygen cylinder:** supplies supplemental oxygen, used to maintain oxygen saturation, particularly important for casualties with a traumatic brain injury.
+
+**Recognize It**
+
+- Altered mental status in a casualty — a common cause of airway compromise — can itself come from brain injury, shock, hypoxia, or pain medication.
+- No airway problem in a conscious, talking casualty: **no airway intervention is needed**.
+- Obstruction or impending obstruction: noisy breathing, gurgling, or an unconscious casualty who cannot protect their own airway.
+
+**Field Management Steps (per TCCC Guidelines)**
+
+- Secure the casualty's weapon/sensitive items first if their mental status is altered.
+- An **unconscious casualty with no obstruction**: open the airway with a chin lift or jaw thrust, or insert an NPA, then place in the **recovery position**.
+- A casualty with **obstruction or impending obstruction**: allow a conscious casualty to sit up or adopt whatever position protects their airway best; use chin lift/jaw thrust and suction if available; if unconscious, use an NPA, then recovery position.
+- If these basic measures fail, a **surgical cricothyroidotomy** is indicated — this is not performed on an unconscious casualty without direct airway trauma unless basic airway adjuncts have already failed.
+- Where equipment and trained personnel allow (typically at a higher role of care, not under fire), definitive airway management with an endotracheal tube, laryngoscope, bag-valve-mask and supplemental oxygen may be used.
+- Reassess the airway continually, especially with facial, neck, or inhalation injuries.
+
+**Common Errors to Avoid**
+
+- Leaving an unconscious casualty on their back without an airway maneuver or recovery position.
+- Attempting advanced airway techniques (intubation) under fire, when basic maneuvers plus evacuation are the priority.
+- Forgetting to recheck the airway after moving or repositioning the casualty.
+
+**Sources:** [TCCC Guidelines — Airway Management (Tactical Field Care)](https://tccc.org.ua/en/guide/tfc-airway) · [NAEMT — Tactical Combat Casualty Care](https://www.naemt.org/education/naemt-tccc)
+
+This page is informational and for training-familiarisation purposes; it is
+not a substitute for current CoTCCC Guidelines for Medical Personnel or
+qualified medical training. The basic chin-lift/jaw-thrust/NPA/recovery-
+position sequence above is confirmed directly against the live TCCC
+Guidelines Airway page, which also names the Cric-Key as its preferred
+surgical cricothyroidotomy technique. That source's featured Tactical Field
+Care adjunct is actually an extraglottic airway device (not named as a
+station item here), with the NPA positioned as the fallback for an
+unconscious casualty who doesn't tolerate it — reflected in the NPA
+description above. The "advanced adjuncts belong to a higher role of
+care" framing reflects general TCCC course structure rather than one
+directly quoted sentence; the endotracheal tube, laryngoscope, bag-valve-
+mask, and oxygen cylinder are not themselves named on the cited Airway
+page.
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**प्रशिक्षण स्टेशन**
+
+- इस स्टेशन में एक **वायुमार्ग-प्रशिक्षण मॉडल** है — असली रोगी नहीं — साथ में मैदान और देखभाल के उच्च स्तर पर वायुमार्ग खोलने और बनाए रखने में उपयोग होने वाली असली सामग्री भी है।
+- वायुमार्ग टीसीसीसी के **मार्च (MARCH) क्रम का "ए"** है, जिसे भारी रक्तस्राव नियंत्रित होने के तुरंत बाद संभाला जाता है।
+- यह स्टेशन प्रशिक्षुओं को बुनियादी हाथ से किए जाने वाले वायुमार्ग उपायों से लेकर उन्नत उपकरण (एंडोट्रेकियल ट्यूब, लैरिंजोस्कोप, बैग-वाल्व-मास्क, ऑक्सीजन) तक, जो घायल को अधिक सक्षम देखभाल मिलने पर उपयोग होते हैं, क्रमवार सीखने देता है।
+
+**इस स्टेशन पर उपचार सामग्री**
+
+- **चिन-लिफ्ट/जॉ-थ्रस्ट अभ्यास के लिए मॉडल:** प्रशिक्षु को किसी भी बाधित वायुमार्ग वाले घायल पर सबसे पहले उपयोग होने वाले हाथ से वायुमार्ग खोलने के तरीकों का अभ्यास करने देता है।
+- **नैज़ोफैरिंजियल ट्यूब (एनपीए):** नाक के रास्ते डाली जाने वाली नरम ट्यूब, **बेहोश** घायल पर उपयोग होती है जब बुनियादी तरीके काफी न हों; जो घायल विरोध करने लायक होश में है, वह इसे ठीक से सहन नहीं कर पाता।
+- **एंडोट्रेकियल ट्यूब:** श्वास नली में रखी जाने वाली निश्चित वायुमार्ग ट्यूब; एक उन्नत देखभाल उपकरण, जिसे प्रशिक्षित व्यक्ति उपकरण और समय मिलने पर उपयोग करता है, न कि गोलीबारी के बीच की तुरंत देखभाल में।
+- **लैरिंजोस्कोप:** एंडोट्रेकियल ट्यूब लगाने के लिए वायुमार्ग देखने का उपकरण।
+- **एम्बु बैग (बैग-वाल्व-मास्क):** ऐसे घायल को हाथ से सांस देने के लिए जो खुद ठीक से सांस नहीं ले पा रहा।
+- **ऑक्सीजन सिलेंडर:** ऑक्सीजन का स्तर बनाए रखने के लिए सप्लीमेंटल ऑक्सीजन देता है, सिर की चोट वाले घायल के लिए विशेष रूप से ज़रूरी।
+
+**पहचानें**
+
+- घायल में मानसिक स्थिति में बदलाव — वायुमार्ग बाधित होने का एक सामान्य कारण — खुद सिर की चोट, शॉक, ऑक्सीजन की कमी, या दर्द की दवा से हो सकता है।
+- होश में और बात कर रहे घायल में वायुमार्ग की कोई समस्या नहीं: **किसी वायुमार्ग हस्तक्षेप की ज़रूरत नहीं**।
+- रुकावट या संभावित रुकावट: शोर भरी सांस, गुड़गुड़ाहट, या ऐसा बेहोश घायल जो अपना वायुमार्ग खुद सुरक्षित न रख सके।
+
+**फील्ड प्रबंधन के चरण (टीसीसीसी निर्देशों के अनुसार)**
+
+- अगर मानसिक स्थिति बदली हो, तो पहले घायल का हथियार/संवेदनशील सामान सुरक्षित करें।
+- **बिना रुकावट वाला बेहोश घायल:** चिन लिफ्ट या जॉ थ्रस्ट से वायुमार्ग खोलें, या एनपीए डालें, फिर **रिकवरी पोज़िशन** में लिटाएं।
+- **रुकावट या संभावित रुकावट वाला घायल:** होश में हो तो उसे बैठने दें या जो भी स्थिति वायुमार्ग को सबसे अच्छी तरह सुरक्षित रखे अपनाने दें; चिन लिफ्ट/जॉ थ्रस्ट और उपलब्ध हो तो सक्शन करें; बेहोश हो तो एनपीए का उपयोग करें, फिर रिकवरी पोज़िशन।
+- अगर ये बुनियादी उपाय असफल हों, तो **सर्जिकल क्रिकोथायरॉइडोटॉमी** ज़रूरी है — यह बिना सीधी वायुमार्ग चोट वाले बेहोश घायल पर तब तक नहीं किया जाता जब तक बुनियादी वायुमार्ग उपाय असफल न हो चुके हों।
+- जहाँ उपकरण और प्रशिक्षित व्यक्ति उपलब्ध हों (आमतौर पर देखभाल के उच्च स्तर पर, गोलीबारी में नहीं), वहाँ एंडोट्रेकियल ट्यूब, लैरिंजोस्कोप, बैग-वाल्व-मास्क और सप्लीमेंटल ऑक्सीजन से निश्चित वायुमार्ग प्रबंधन किया जा सकता है।
+- विशेष रूप से चेहरे, गर्दन, या सांस की नली की चोट में वायुमार्ग की लगातार पुनः जांच करें।
+
+**सामान्य गलतियाँ जिनसे बचें**
+
+- बेहोश घायल को बिना किसी वायुमार्ग उपाय या रिकवरी पोज़िशन के छोड़ देना।
+- गोलीबारी के बीच बुनियादी तरीकों और निकासी की बजाय सीधे उन्नत वायुमार्ग तकनीकों (इंट्यूबेशन) पर जाना।
+- घायल को हिलाने या स्थिति बदलने के बाद वायुमार्ग की फिर से जांच करना भूल जाना।
+
+**स्रोत:** टीसीसीसी निर्देश, नाएम्ट (NAEMT) — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

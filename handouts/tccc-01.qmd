@@ -1,0 +1,65 @@
+---
+title: "Eye Injury"
+subtitle: "TCCC Training Station — Rigid Shield, Not a Pressure Patch"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**The Training Station**
+This station uses a training mannequin/model simulating an eye injury, not a real patient, paired with the actual kit items used to treat one in the field. It lets trainee airmen practise recognising and immediately managing an eye injury the way they would during real Tactical Combat Casualty Care (TCCC). Eye injuries in combat commonly come from fragments, blast, or blunt trauma, and mismanaging the first few minutes can cost a casualty their sight.
+
+**Treatment Items at This Station**
+An orthoptic eye patch is kept at the station as a soft, padded eye covering; for a suspected globe injury current TCCC guidance instead calls for a rigid eye shield rather than a soft/pressure patch, since pressure on an open globe can push its contents out through the wound. A gauze piece is general wound-covering material kept alongside the patch. Micropore tape secures the patch/gauze in place (taped across the forehead and cheek, not pressed onto the eye itself). An antibiotic is displayed as a general infection-prevention item; current TCCC guidance for combat eye-injury infection prevention specifies an oral or IV/IM antibiotic (400 mg moxifloxacin, from the Combat Wound Medication Pack).
+
+**Recognize It**
+Pain, blurred or lost vision, a visible laceration, blood in the front of the eye, an irregular pupil, or a visible foreign body. Do a rapid field visual-acuity check and record it — reading print, counting fingers, detecting hand motion, or telling light from dark — without forcing a swollen eye open.
+
+**Field Management Steps**
+Cover the injured eye with a rigid eye shield, never a pressure patch directly on the eye; pressure can push the eye's own contents out through the wound and cause permanent vision loss. Shield only the injured eye unless both are clearly injured. If an object is impaled in the eye, do not remove it; cut a hole in the shield so it fits through, or use an improvised shield if a standard one can't be fitted. Give the oral antibiotic if the casualty can swallow, IV/IM if not. Document every finding and action, and evacuate for ophthalmology review.
+
+**Common Errors to Avoid**
+Applying a pressure dressing directly against the globe; trying to remove an impaled object or forcing a swollen eye open; treating a minor-looking eye injury as low priority.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**प्रशिक्षण स्टेशन**
+इस स्टेशन में आँख की चोट को दर्शाने वाला एक प्रशिक्षण मॉडल है, असली रोगी नहीं, साथ में वे असली उपचार सामग्री भी हैं जो मैदान में उपयोग होती हैं। यह प्रशिक्षु एयरमैन को वास्तविक टीसीसीसी की तरह आँख की चोट को पहचानने और तुरंत संभालने का अभ्यास करने देता है।
+
+**इस स्टेशन पर उपचार सामग्री**
+ऑर्थोप्टिक आई पैड स्टेशन पर एक नरम, गद्देदार आँख ढकने वाली सामग्री के रूप में रखा गया है; संदिग्ध नेत्रगोलक चोट के लिए मौजूदा टीसीसीसी निर्देश नरम/दबाव वाले पैड की बजाय एक सख्त आई शील्ड की सलाह देते हैं, क्योंकि खुले नेत्रगोलक पर दबाव उसकी भीतरी सामग्री को घाव से बाहर धकेल सकता है। गॉज़ पीस पैड के साथ रखी गई सामान्य घाव-ढकने की सामग्री है। माइक्रोपोर टेप पैड/गॉज़ को जगह पर बाँधने के लिए उपयोग होता है (माथे और गाल पर टेप, आँख पर सीधे नहीं)। एंटीबायोटिक एक सामान्य संक्रमण-रोकथाम सामग्री के रूप में प्रदर्शित है; मौजूदा टीसीसीसी निर्देश मुंह से या नस/मांसपेशी में दी जाने वाली एंटीबायोटिक (400 मि.ग्रा. मोक्सीफ्लॉक्सासिन) की सलाह देते हैं।
+
+**पहचानें**
+दर्द, धुंधली या खोई हुई नज़र, दिखता हुआ कटाव, आँख के सामने खून, असामान्य पुतली, या फंसी हुई कोई बाहरी वस्तु। एक त्वरित फील्ड दृष्टि-जांच करें, सूजी हुई आँख को ज़बरदस्ती न खोलें।
+
+**फील्ड प्रबंधन के चरण**
+चोटिल आँख को सख्त आई शील्ड से ढकें, कभी भी सीधे दबाव वाली ड्रेसिंग से नहीं। केवल चोटिल आँख को ढकें। आँख में फंसी वस्तु को न निकालें, शील्ड में उसके लिए जगह काटें। मुंह से ली जाने वाली एंटीबायोटिक दें यदि घायल निगल सकता हो। हर जांच और कार्रवाई दर्ज करें, और नेत्र-विशेषज्ञ के पास भेजें।
+
+**सामान्य गलतियाँ जिनसे बचें**
+आँख पर सीधे दबाव वाली ड्रेसिंग लगाना; फंसी वस्तु को निकालने की कोशिश करना; मामूली दिखने वाली आँख की चोट को कम गंभीर मान लेना।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- TCCC Guidelines. *Module: Eye Injuries.* <https://tccc.org.ua/en/guide/module-14-eye-injuries-cmc>
+- NAEMT. *Tactical Combat Casualty Care.* <https://www.naemt.org/education/naemt-tccc>
+
+*Prepared for the Arogya Sutra museum TCCC training cubicle. Informational only; not a substitute for current CoTCCC Guidelines or qualified medical training.*

@@ -1,0 +1,16 @@
+[
+  {"speaker": "Student", "voice": "Tara", "rate": 190, "text": "This poster shows nine little pictures of people acting differently. What's it actually about?"},
+  {"speaker": "Expert", "voice": "Aman", "rate": 175, "text": "It's a NIMHANS poster on the early warning signs of mental disorders, changes in behaviour everyone should notice."},
+  {"speaker": "Student", "voice": "Tara", "rate": 190, "text": "How common are mental disorders, really?"},
+  {"speaker": "Expert", "voice": "Aman", "rate": 175, "text": "Very common. The WHO says nearly one in seven people worldwide live with one."},
+  {"speaker": "Student", "voice": "Tara", "rate": 190, "text": "What kind of behaviour changes should worry us?"},
+  {"speaker": "Expert", "voice": "Aman", "rate": 175, "text": "Sudden mood change, withdrawing from people, unusual suspicion, or hearing voices others don't hear."},
+  {"speaker": "Student", "voice": "Tara", "rate": 190, "text": "The poster also shows someone blaming it on black magic. Why include that?"},
+  {"speaker": "Expert", "voice": "Aman", "rate": 175, "text": "Because real symptoms are sometimes wrongly blamed on supernatural causes, and that delays treatment."},
+  {"speaker": "Student", "voice": "Tara", "rate": 190, "text": "So what should someone do if they notice these signs?"},
+  {"speaker": "Expert", "voice": "Aman", "rate": 175, "text": "Don't ignore it. Seek help right away, from a doctor, not a quick fix."},
+  {"speaker": "Student", "voice": "Tara", "rate": 190, "text": "Where can people in India actually call?"},
+  {"speaker": "Expert", "voice": "Aman", "rate": 175, "text": "Tele-MANAS, 14416, anytime, free, and confidential."},
+  {"speaker": "Student", "voice": "Tara", "rate": 190, "text": "That's reassuring. Does getting help early really change things?"},
+  {"speaker": "Expert", "voice": "Aman", "rate": 175, "text": "Absolutely. Most mental disorders are treatable once they're recognized early."}
+]

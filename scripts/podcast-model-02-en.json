@@ -1,0 +1,14 @@
+[
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "How many stages does a mosquito go through before it can bite?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Four: egg, larva, pupa, and then the flying adult."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Which stages actually live in water?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "The first three. Egg, larva, and pupa all develop in water."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "How fast does this happen?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "For a dengue-carrying Aedes mosquito, egg to adult can take as little as seven to ten days."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "So only the adult actually bites?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Right, and only the female. She needs blood to make her eggs."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Why does this model matter for disease control?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Because every control method targets a different stage, emptying water hits the first three, fogging only hits the adult."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What's the easiest thing people can do at home?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Check for standing water every week, that one habit breaks the cycle before it ever reaches a biting adult."}
+]

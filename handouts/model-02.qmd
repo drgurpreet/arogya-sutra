@@ -1,0 +1,61 @@
+---
+title: "Lifecycle of the Mosquito"
+subtitle: "Egg, Larva, Pupa, Adult — the Biology Behind Every Vector-Control Poster"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+This is a four-stage model of the mosquito life cycle — egg, larva, pupa, and adult — showing how a mosquito develops from egg to flying, biting adult. It is a simplified teaching model; real timings vary by species and by conditions such as temperature and water availability.
+
+**How It Works**
+An egg is laid in or near water and hatches within days to weeks once wet, depending on the species. The larva ("wriggler") lives in water, feeds and moults several times; an Aedes larva can reach the pupal stage in as few as about 5 days under warm conditions. The pupa ("tumbler") is a short, non-feeding resting stage in water, developing into a flying adult in about 2–3 days. The adult emerges at the water surface and flies away; only the adult female bites, taking a blood meal to develop her eggs. Egg-to-adult takes roughly 7–10 days for Aedes (the dengue vector) and Culex, and about 10–14 days for Anopheles (the malaria vector) under favourable conditions.
+
+**Role in Vector-Borne Disease Control**
+The first three stages — egg, larva, and pupa — all happen in water, which is exactly why removing or treating standing water ("source reduction") is the single most effective way to break the cycle. Aedes aegypti breeds in small clean-water containers; Anopheles prefers larger, often cleaner water bodies. Fogging only ever reaches the adult stage — it cannot touch eggs, larvae, or pupae sitting in water.
+
+**Key Takeaway for Visitors**
+Every control measure on the museum's vector-control posters targets one or more of these four stages: emptying containers and source reduction hit the water-based stages; larvicides target larvae; insecticide-treated nets and fogging target only the adult. Checking your home and surroundings weekly for standing water breaks the cycle before it ever reaches the biting, disease-spreading adult stage.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह मच्छर के जीवन-चक्र के चार चरणों, अंडा, लार्वा, प्यूपा, और वयस्क का मॉडल है, जो दिखाता है कि मच्छर अंडे से उड़ने और काटने वाले वयस्क तक कैसे विकसित होता है। यह एक सरल शिक्षण मॉडल है।
+
+**यह कैसे काम करता है**
+अंडा पानी में या उसके पास दिया जाता है, भीगने के बाद कुछ दिनों से हफ्तों में फूटता है। लार्वा पानी में रहता है, कई बार अपनी त्वचा बदलता है, और गर्म परिस्थितियों में एडीज़ लार्वा लगभग पांच दिनों में प्यूपा चरण तक पहुंच सकता है। प्यूपा पानी में एक छोटा, बिना भोजन का विश्राम चरण है, जो लगभग दो से तीन दिनों में उड़ने वाले वयस्क में बदल जाता है। वयस्क पानी की सतह से निकलकर उड़ जाता है, केवल वयस्क मादा काटती है।
+
+**रोग नियंत्रण में भूमिका**
+पहले तीन चरण, अंडा, लार्वा, और प्यूपा, सभी पानी में होते हैं, इसीलिए रुके हुए पानी को हटाना चक्र तोड़ने का सबसे प्रभावी तरीका है। फॉगिंग केवल वयस्क चरण तक पहुंचती है, पानी में बैठे अंडे, लार्वा, या प्यूपा को यह छू भी नहीं सकती।
+
+**दर्शकों के लिए मुख्य सीख**
+अपने घर और आस-पास साप्ताहिक रूप से रुके हुए पानी की जांच करना, चक्र को काटने वाले वयस्क चरण तक पहुंचने से पहले ही तोड़ देता है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- CDC. *Life Cycle of Aedes Mosquitoes.* <https://www.cdc.gov/mosquitoes/about/life-cycle-of-aedes-mosquitoes.html>
+- CDC. *Life Cycle of Anopheles Mosquitoes.* <https://www.cdc.gov/mosquitoes/about/life-cycle-of-anopheles-mosquitoes.html>
+- CDC. *Culex Mosquitoes.* <https://www.cdc.gov/mosquitoes/about/culex-mosquitoes.html>
+- EPA. *Mosquito life cycle.* <https://www.epa.gov/node/10903>
+
+*Prepared for the Arogya Sutra museum resource page. Not a substitute for official vector-control guidance.*

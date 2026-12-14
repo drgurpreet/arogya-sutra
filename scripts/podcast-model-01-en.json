@@ -1,0 +1,14 @@
+[
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Why does the museum have a fogging machine on display?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "It shows how we kill adult mosquitoes quickly during a dengue or malaria outbreak."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "How does it actually make the fog?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "It heats an oil-based insecticide mix until it vaporizes into very fine droplets, under thirty microns across."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Does fogging alone solve the mosquito problem?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "No. It only kills flying adults, it does nothing to eggs or larvae sitting in water."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "So when is fogging actually used?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Mainly for emergency outbreak response, timed to early morning or dusk when mosquitoes are most active."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Is it safe for people nearby?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Only trained operators run it, and people with breathing problems should avoid the sprayed area."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What should visitors take away from this model?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Fogging buys time, breaking the mosquito's breeding cycle is what actually wins the fight."}
+]

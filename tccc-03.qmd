@@ -1,0 +1,291 @@
+---
+title: "Hemostasis & Open Abdominal Injury"
+subtitle: "TCCC Training Station — Tourniquet High and Tight, Never Push Bowel Back In"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-droplet-half"></i>
+<span class="icon-caption">TCCC training station</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/tccc-03.svg){fig-alt="Illustrative schematic of tourniquet placement and abdominal-evisceration care — not a photograph of the museum's training mannequin. TCCC training cubicle, Station Health Organization, SMC 2 Wing Air Force." width="70%"}
+:::
+
+::: {.callout-note collapse="true" title="About this page"}
+This page documents one training station in the museum's TCCC (Tactical
+Combat Casualty Care) cubicle — a hemorrhage-control and open-abdominal-wound
+training setup, alongside the real tourniquet, dressings, and medicines used
+to treat these injuries. It is informational only; a separate, later phase
+will turn the TCCC cubicle into an interactive virtual training scenario.
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/tccc-03-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/tccc-03-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Trainee Airman:** Sir, why's this station got both a tourniquet and gauze for a stomach wound?
+
+**TCCC Instructor:** Because hemorrhage control is the very first thing in TCCC — the "M" in MARCH.
+
+**Trainee Airman:** What's MARCH again?
+
+**TCCC Instructor:** Massive hemorrhage, airway, respiration, circulation, hypothermia and head injury — in that order.
+
+**Trainee Airman:** So bleeding comes before even the airway?
+
+**TCCC Instructor:** Yes. Uncontrolled bleeding is the leading cause of preventable death in combat.
+
+**Trainee Airman:** How do I stop life-threatening limb bleeding?
+
+**TCCC Instructor:** Apply a CAT tourniquet high and tight, directly on the skin, two to three inches above the wound.
+
+**Trainee Airman:** How tight is tight enough?
+
+**TCCC Instructor:** Tight enough that the bleeding stops and the pulse below it disappears.
+
+**Trainee Airman:** What if one tourniquet isn't enough?
+
+**TCCC Instructor:** Add a second one, side by side with the first.
+
+**Trainee Airman:** And if the bleeding's somewhere a tourniquet can't go?
+
+**TCCC Instructor:** Pack the wound with gauze and hold firm direct pressure for at least three minutes.
+
+**Trainee Airman:** Now what about this open abdominal wound model?
+
+**TCCC Instructor:** That's a different injury pattern — penetrating trauma with the bowel exposed.
+
+**Trainee Airman:** Do I push the bowel back in?
+
+**TCCC Instructor:** Never. That risks spilling contaminated contents further into the abdomen.
+
+**Trainee Airman:** So what do I actually do?
+
+**TCCC Instructor:** Control any external bleeding first, then cover the exposed contents with a moist, sterile dressing.
+
+**Trainee Airman:** Why moist?
+
+**TCCC Instructor:** A dry dressing can stick to and damage the exposed tissue.
+
+**Trainee Airman:** What holds the dressing in place?
+
+**TCCC Instructor:** Secure it with an occlusive layer, like the sterile adhesive bandage or a roller bandage.
+
+**Trainee Airman:** Do we give antibiotics here too?
+
+**TCCC Instructor:** Yes, the oral antibiotic from the kit, if the casualty can swallow.
+
+**Trainee Airman:** What about gloves?
+
+**TCCC Instructor:** Always glove up before touching any open wound.
+
+**Trainee Airman:** When can I loosen a tourniquet once it's on?
+
+**TCCC Instructor:** Only once the casualty isn't in shock and you can closely watch the wound for rebleeding.
+
+**Trainee Airman:** What's a common mistake at this station?
+
+**TCCC Instructor:** Applying the tourniquet too loosely, so bleeding continues underneath it.
+
+**Trainee Airman:** Anything else?
+
+**TCCC Instructor:** Trying to tuck the bowel back in — never do that, just cover and evacuate fast.
+
+**Trainee Airman:** Control bleeding first, tourniquet high and tight, never reduce the bowel, cover it moist and go?
+
+**TCCC Instructor:** That's the whole station. Well done.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/tccc-03-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/tccc-03-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**प्रशिक्षु एयरमैन:** सर, इस स्टेशन में पेट के घाव के लिए टूर्निकेट और गॉज़ दोनों क्यों हैं?
+
+**टीसीसीसी प्रशिक्षक:** क्योंकि रक्तस्राव रोकना टीसीसीसी में सबसे पहला कदम है — मार्च (MARCH) का "एम"।
+
+**प्रशिक्षु एयरमैन:** मार्च क्या है, फिर से बताइए?
+
+**टीसीसीसी प्रशिक्षक:** मैसिव हेमरेज, एयरवे, रेस्पिरेशन, सर्कुलेशन, और हाइपोथर्मिया/हेड इंजरी — इसी क्रम में।
+
+**प्रशिक्षु एयरमैन:** तो खून बहना वायुमार्ग से भी पहले आता है?
+
+**टीसीसीसी प्रशिक्षक:** हाँ। युद्ध में रोकी जा सकने वाली मौतों का सबसे बड़ा कारण अनियंत्रित रक्तस्राव है।
+
+**प्रशिक्षु एयरमैन:** जानलेवा अंग-रक्तस्राव कैसे रोकें?
+
+**टीसीसीसी प्रशिक्षक:** सीएटी टूर्निकेट को ऊँचा और कसकर, सीधे त्वचा पर, घाव से दो-तीन इंच ऊपर लगाएं।
+
+**प्रशिक्षु एयरमैन:** कितना कसना काफी है?
+
+**टीसीसीसी प्रशिक्षक:** इतना कि रक्तस्राव रुक जाए और नीचे की नाड़ी महसूस न हो।
+
+**प्रशिक्षु एयरमैन:** अगर एक टूर्निकेट काफी न हो तो?
+
+**टीसीसीसी प्रशिक्षक:** पहले के साथ-साथ एक दूसरा टूर्निकेट लगाएं।
+
+**प्रशिक्षु एयरमैन:** और अगर रक्तस्राव ऐसी जगह हो जहाँ टूर्निकेट न लग सके?
+
+**टीसीसीसी प्रशिक्षक:** घाव में गॉज़ भरें और कम से कम तीन मिनट तक सीधा दबाव बनाए रखें।
+
+**प्रशिक्षु एयरमैन:** अब इस पेट के घाव के मॉडल के बारे में बताइए।
+
+**टीसीसीसी प्रशिक्षक:** यह अलग तरह की चोट है — ऐसी चोट जिसमें आंतें बाहर आ जाती हैं।
+
+**प्रशिक्षु एयरमैन:** क्या आंतों को वापस अंदर धकेलें?
+
+**टीसीसीसी प्रशिक्षक:** कभी नहीं। इससे पेट के अंदर दूषित सामग्री और फैल सकती है।
+
+**प्रशिक्षु एयरमैन:** तो क्या करना चाहिए?
+
+**टीसीसीसी प्रशिक्षक:** पहले बाहरी रक्तस्राव रोकें, फिर बाहर आई सामग्री को नम, स्टेराइल ड्रेसिंग से ढकें।
+
+**प्रशिक्षु एयरमैन:** नम क्यों?
+
+**टीसीसीसी प्रशिक्षक:** सूखी ड्रेसिंग बाहर आई ऊतक से चिपककर उसे नुकसान पहुंचा सकती है।
+
+**प्रशिक्षु एयरमैन:** ड्रेसिंग को जगह पर क्या रखता है?
+
+**टीसीसीसी प्रशिक्षक:** स्टेराइल एडहेसिव बैंडेज या रोलर बैंडेज जैसी एक सीलबंद परत से इसे सुरक्षित करें।
+
+**प्रशिक्षु एयरमैन:** क्या यहाँ एंटीबायोटिक भी दी जाती है?
+
+**टीसीसीसी प्रशिक्षक:** हाँ, किट की मुंह से ली जाने वाली एंटीबायोटिक, अगर घायल निगल सकता हो।
+
+**प्रशिक्षु एयरमैन:** दस्तानों के बारे में क्या?
+
+**टीसीसीसी प्रशिक्षक:** किसी भी खुले घाव को छूने से पहले हमेशा दस्ताने पहनें।
+
+**प्रशिक्षु एयरमैन:** टूर्निकेट कब ढीला किया जा सकता है?
+
+**टीसीसीसी प्रशिक्षक:** केवल तभी जब घायल शॉक में न हो और आप दोबारा रक्तस्राव के लिए घाव पर करीबी नज़र रख सकें।
+
+**प्रशिक्षु एयरमैन:** इस स्टेशन पर आम गलती क्या है?
+
+**टीसीसीसी प्रशिक्षक:** टूर्निकेट को बहुत ढीला लगाना, जिससे नीचे रक्तस्राव जारी रहता है।
+
+**प्रशिक्षु एयरमैन:** और कुछ?
+
+**टीसीसीसी प्रशिक्षक:** आंतों को वापस अंदर दबाने की कोशिश करना — कभी मत करो, बस ढको और जल्दी भेजो।
+
+**प्रशिक्षु एयरमैन:** पहले रक्तस्राव रोको, टूर्निकेट ऊँचा-कसकर, आंतें कभी वापस मत दबाओ, नम ढककर भेज दो?
+
+**टीसीसीसी प्रशिक्षक:** यही पूरा स्टेशन है। बहुत बढ़िया।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/tccc-03.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**The Training Station**
+
+- This station uses a training model simulating severe external bleeding and an **open abdominal wound (evisceration)** — not a real patient — paired with the real hemorrhage-control kit used to manage it.
+- Massive hemorrhage is the first priority in TCCC's **MARCH** sequence (Massive hemorrhage, Airway, Respiration, Circulation, Hypothermia/Head injury), because uncontrolled bleeding is the leading cause of preventable death in combat.
+- Penetrating abdominal wounds with evisceration (protruding bowel) are a distinct, less common but still life-threatening injury pattern trainees must recognize alongside pure hemorrhage control.
+
+**Treatment Items at This Station**
+
+- **CAT (Combat Application Tourniquet):** a windlass-style tourniquet for life-threatening limb bleeding, applied high and tight directly to the skin.
+- **Gauze pad:** used to pack a wound or as a hemostatic-dressing base for direct pressure.
+- **Sterile adhesive bandage:** secures a dressing over a smaller wound.
+- **Gloves:** standard precaution before handling any wound.
+- **Crepe bandage / roller bandage:** holds a dressing firmly in place, including over a packed wound.
+- **Oral antibiotic:** given from the Combat Wound Medication Pack for penetrating wounds, including abdominal wounds, to reduce infection risk.
+
+**Recognize It**
+
+- Life-threatening external bleeding: spurting or pooling blood, a soaked dressing, or a traumatic amputation.
+- Open abdominal wound: a visible penetrating wound to the abdomen, possibly with bowel or other abdominal contents protruding through it.
+- Signs of shock accompanying either injury: pale, cool, clammy skin; a weak or absent peripheral pulse; altered mental status.
+
+**Field Management Steps (per TCCC Guidelines)**
+
+- For life-threatening limb bleeding: apply a tourniquet directly to the skin, **2–3 inches above** the bleeding site ("high and tight"); tighten until bleeding stops and the distal pulse is gone.
+- If bleeding continues, apply a **second tourniquet side-by-side** with the first.
+- For bleeding not controlled by a tourniquet (junctional or truncal wounds): pack the wound with hemostatic gauze and hold **firm direct pressure for at least 3 minutes**.
+- For an open abdominal wound with evisceration: control any external bleeding first; **never try to push protruding bowel back inside**; cover the exposed contents with a **moist, sterile dressing** and secure it with an occlusive layer.
+- Give the Combat Wound Medication Pack's oral antibiotic if the casualty can swallow (standard practice for penetrating wounds); document on the casualty card and evacuate.
+- Reassess regularly; a tourniquet should only be converted to a pressure dressing once the casualty is not in shock, the wound can be closely monitored, and it isn't controlling bleeding from a traumatic amputation.
+
+**Common Errors to Avoid**
+
+- Applying a tourniquet too loosely (bleeding continues) or placing it over a joint instead of above it.
+- Attempting to push protruding abdominal organs back into the wound.
+- Removing a hemostatic dressing too early to "check" the wound, before the full direct-pressure hold time.
+
+**Sources:** [TCCC Guidelines — Hemorrhage Control](https://tccc.org.ua/en/guide/tfc-hemorrhage-control) · [NAEMT — Tactical Combat Casualty Care](https://www.naemt.org/education/naemt-tccc)
+
+This page is informational and for training-familiarisation purposes; it is
+not a substitute for current CoTCCC Guidelines for Medical Personnel or
+qualified medical training. The tourniquet/hemostatic-gauze guidance above is
+confirmed directly against the live TCCC Guidelines Hemorrhage Control page.
+The open-abdominal-wound skill card's own PDF could not be fetched directly
+(file-size limit); the evisceration steps above (control bleeding, never
+reduce protruding bowel, cover with a moist sterile dressing) reflect
+well-established TCCC/NAEMT teaching rather than a directly quoted primary
+source — check the primary CoTCCC skill card where exact wording matters.
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**प्रशिक्षण स्टेशन**
+
+- इस स्टेशन में गंभीर बाहरी रक्तस्राव और **खुले पेट के घाव (आंतें बाहर आना)** को दर्शाने वाला एक प्रशिक्षण मॉडल है — असली रोगी नहीं — साथ में इनके उपचार में उपयोग होने वाली असली रक्तस्राव-नियंत्रण सामग्री भी है।
+- टीसीसीसी के **मार्च (MARCH)** क्रम (मैसिव हेमरेज, एयरवे, रेस्पिरेशन, सर्कुलेशन, हाइपोथर्मिया/हेड इंजरी) में भारी रक्तस्राव सबसे पहली प्राथमिकता है, क्योंकि अनियंत्रित रक्तस्राव युद्ध में रोकी जा सकने वाली मौतों का सबसे बड़ा कारण है।
+- आंतें बाहर आने वाली पेट की भेदने वाली चोटें एक अलग, कम सामान्य पर फिर भी जानलेवा चोट पैटर्न हैं, जिन्हें प्रशिक्षुओं को सामान्य रक्तस्राव-नियंत्रण के साथ पहचानना ज़रूरी है।
+
+**इस स्टेशन पर उपचार सामग्री**
+
+- **सीएटी टूर्निकेट:** जानलेवा अंग-रक्तस्राव के लिए एक विंडलास-शैली का टूर्निकेट, जो ऊँचा और कसकर सीधे त्वचा पर लगाया जाता है।
+- **गॉज़ पैड:** घाव भरने या सीधे दबाव के लिए हीमोस्टैटिक ड्रेसिंग आधार के रूप में उपयोग होता है।
+- **स्टेराइल एडहेसिव बैंडेज:** छोटे घाव पर ड्रेसिंग को सुरक्षित करता है।
+- **दस्ताने:** किसी भी घाव को संभालने से पहले सामान्य सावधानी।
+- **क्रेप बैंडेज / रोलर बैंडेज:** ड्रेसिंग को मज़बूती से जगह पर रखता है, भरे हुए घाव पर भी।
+- **मुंह से ली जाने वाली एंटीबायोटिक:** भेदने वाली चोटों सहित पेट की चोटों में संक्रमण का खतरा कम करने के लिए कॉम्बैट वुंड मेडिकेशन पैक से दी जाती है।
+
+**पहचानें**
+
+- जानलेवा बाहरी रक्तस्राव: तेज़ी से बहता या जमा होता खून, भीगी हुई ड्रेसिंग, या किसी अंग का कटना।
+- खुला पेट का घाव: पेट में दिखता हुआ भेदने वाला घाव, जिसमें आंतें या पेट की अन्य सामग्री बाहर दिख सकती है।
+- किसी भी चोट के साथ शॉक के संकेत: पीली, ठंडी, चिपचिपी त्वचा; कमज़ोर या गायब नाड़ी; मानसिक स्थिति में बदलाव।
+
+**फील्ड प्रबंधन के चरण (टीसीसीसी निर्देशों के अनुसार)**
+
+- जानलेवा अंग-रक्तस्राव के लिए: टूर्निकेट सीधे त्वचा पर, घाव से **2-3 इंच ऊपर** लगाएं ("ऊँचा और कसकर"); तब तक कसें जब तक रक्तस्राव रुके और नीचे की नाड़ी महसूस न हो।
+- अगर रक्तस्राव जारी रहे, तो पहले के साथ-साथ एक **दूसरा टूर्निकेट** लगाएं।
+- जहाँ टूर्निकेट से रक्तस्राव न रुके (जंक्शनल या धड़ की चोटें): घाव में हीमोस्टैटिक गॉज़ भरें और कम से कम **3 मिनट तक सीधा दबाव** बनाए रखें।
+- आंतें बाहर आई खुली पेट की चोट के लिए: पहले बाहरी रक्तस्राव रोकें; **आंतों को कभी वापस अंदर धकेलने की कोशिश न करें**; बाहर आई सामग्री को **नम, स्टेराइल ड्रेसिंग** से ढकें और एक सीलबंद परत से सुरक्षित करें।
+- अगर घायल निगल सकता हो, तो कॉम्बैट वुंड मेडिकेशन पैक की मुंह से ली जाने वाली एंटीबायोटिक दें; कैज़ुअल्टी कार्ड पर दर्ज करें और निकासी करें।
+- नियमित रूप से पुनः जांच करें; टूर्निकेट को दबाव-ड्रेसिंग में तभी बदलें जब घायल शॉक में न हो, घाव पर करीबी नज़र रखी जा सके, और यह किसी कटे अंग के रक्तस्राव को नियंत्रित न कर रहा हो।
+
+**सामान्य गलतियाँ जिनसे बचें**
+
+- टूर्निकेट को बहुत ढीला लगाना (रक्तस्राव जारी रहना) या इसे जोड़ के ऊपर की बजाय जोड़ पर लगाना।
+- पेट से बाहर आई सामग्री को घाव में वापस धकेलने की कोशिश करना।
+- पूरे दबाव-समय से पहले ही "जांचने" के लिए हीमोस्टैटिक ड्रेसिंग हटा देना।
+
+**स्रोत:** टीसीसीसी निर्देश, नाएम्ट (NAEMT) — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

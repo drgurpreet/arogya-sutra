@@ -1,0 +1,68 @@
+---
+title: "Poster 0 — Features of Mental Disorders"
+subtitle: "Know the Signs, Seek Help Early"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**Problem Statement / Epidemiology**
+WHO (2023 Global Burden of Disease data): nearly 1 in 7 people worldwide, about 1.2 billion, live with a mental disorder; anxiety and depressive disorders are the most common. India's National Mental Health Survey (NIMHANS, 2015-16): an estimated 10.56% of Indians have a current mental morbidity, 13.7% over a lifetime. The treatment gap is large: government estimates put it at roughly 70-92% of people with a mental disorder not receiving adequate care. Many disorders first show up as a noticeable change in someone's usual behaviour, exactly what this poster, from NIMHANS' own "Features of Mental Disorders" series, teaches people to watch for.
+
+**Epidemiological Triad / Web of Causation**
+WHO frames mental disorders as biopsychosocial, not single-cause: biological vulnerability (genetics, brain chemistry), psychological factors (past trauma, coping style), and social context (stress, isolation, poverty) interact. Host: individual vulnerability, family history, past trauma, substance use, chronic illness. Environment: stigma, limited access to services, social isolation, disaster or conflict exposure. No single cause explains a mental disorder, which is also why the poster pointedly contrasts real warning signs with "behaviour attributed to black magic," a traditional misattribution that delays care.
+
+**Risk Factors & Outcomes**
+Risk factors: family history of mental illness, major loss or life stress, substance use, chronic physical illness, social isolation. Globally, only about one-third of people with depression and 40% of people with psychosis receive formal mental health care (WHO), most people with a mental disorder still go without. Left unrecognized, or wrongly attributed to supernatural causes, symptoms can progress to severe impairment, risk of self-harm, or exclusion from family and community life.
+
+**Primary Prevention**
+Recognizing early behaviour change, exactly what this poster's nine panels illustrate, is itself a form of prevention: catching a problem before it worsens. India's National Mental Health Programme (1982) and the District Mental Health Programme bring psychiatric care closer to the community, from 4 districts at launch to 767 districts today (PIB). Reducing stigma and treating mental illness as a medical condition, not a moral failing or supernatural affliction, is itself protective.
+
+**Early Diagnosis & Treatment**
+The poster illustrates nine behaviour changes to watch for: behaving in a strange manner; becoming moody and withdrawn; seeing or hearing things others do not; being unusually cheerful and boastful; being abnormally suspicious of others; having suicidal tendencies; feeling unusually sad; attributing one's own behaviour to black magic; and delayed mental development. If you notice several of these signs together in someone, seek help promptly, for service families, through the Station Health Organisation; more widely, India's Tele-MANAS helpline, 14416 (also 1800-89-14416), is free, confidential, and available 24/7 in more than 20 languages.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+{\large\bfseries हिन्दी}\par\vspace{0.5em}
+```
+
+**समस्या विवरण / महामारी विज्ञान**
+विश्व स्वास्थ्य संगठन के 2023 के वैश्विक रोग भार आंकड़ों के अनुसार, विश्व भर में लगभग हर 7 में से 1 व्यक्ति, करीब 1.2 अरब लोग, किसी न किसी मानसिक विकार के साथ जी रहे हैं; चिंता व अवसाद सबसे आम हैं। भारत के राष्ट्रीय मानसिक स्वास्थ्य सर्वेक्षण, निम्हांस, 2015-16 के अनुसार अनुमानतः 10.56% भारतीयों में वर्तमान मानसिक रुग्णता पाई गई, आजीवन दर 13.7% है। उपचार की खाई बहुत बड़ी है, सरकारी अनुमान के अनुसार लगभग 70-92% मानसिक रोगियों को उचित देखभाल नहीं मिल पाती। कई मानसिक विकार सबसे पहले किसी व्यक्ति के सामान्य व्यवहार में बदलाव के रूप में दिखते हैं, यही इस पोस्टर में सिखाया गया है।
+
+**महामारी विज्ञान त्रिकोण / कारणता जाल**
+विश्व स्वास्थ्य संगठन का मॉडल जैव-मनो-सामाजिक है, एकल-कारण नहीं, जैविक संवेदनशीलता, मानसिक कारक, और सामाजिक परिवेश परस्पर प्रभाव डालते हैं। व्यक्ति: पारिवारिक इतिहास, पूर्व आघात, नशा, दीर्घकालिक बीमारी। परिवेश: कलंक, देखभाल तक पहुंच की कमी, सामाजिक अलगाव, आपदा व संघर्ष का सामना। किसी एक कारण से मानसिक विकार नहीं होता, इसीलिए पोस्टर असली चेतावनी-संकेतों की तुलना व्यवहार को काले जादू से जोड़ने जैसी पारंपरिक भ्रांति से करता है, जो देखभाल में देरी करवाती है।
+
+**जोखिम कारक एवं परिणाम**
+जोखिम कारक: मानसिक बीमारी का पारिवारिक इतिहास, बड़ी हानि या जीवन-तनाव, नशा, दीर्घकालिक शारीरिक बीमारी, सामाजिक अलगाव। विश्व स्तर पर, अवसाद से ग्रस्त केवल एक-तिहाई लोगों और मनोविकृति से ग्रस्त केवल 40% लोगों को ही औपचारिक मानसिक स्वास्थ्य देखभाल मिल पाती है, अधिकांश मानसिक रोगी अब भी देखभाल से वंचित हैं। यदि पहचान न हो, या गलत कारण मान लिया जाए, तो लक्षण गंभीर क्षति, आत्म-हानि के खतरे, या परिवार व समाज से बहिष्कार तक पहुंच सकते हैं।
+
+**प्राथमिक रोकथाम**
+प्रारंभिक व्यवहार-परिवर्तन को पहचानना, ठीक वही जो इस पोस्टर के नौ चित्र दिखाते हैं, स्वयं में एक रोकथाम है। भारत का राष्ट्रीय मानसिक स्वास्थ्य कार्यक्रम, 1982, और जिला मानसिक स्वास्थ्य कार्यक्रम मनोरोग देखभाल को समुदाय के करीब लाते हैं, शुरुआत में 4 जिलों से बढ़कर आज 767 जिलों तक। कलंक को कम करना और मानसिक बीमारी को एक चिकित्सीय स्थिति मानना स्वयं में सुरक्षा-कारक है।
+
+**शीघ्र पहचान एवं उपचार**
+पोस्टर नौ व्यवहार-परिवर्तन दर्शाता है: अजीब ढंग से व्यवहार करना; उदास व अलग-थलग हो जाना; ऐसी चीज़ें देखना व सुनना जो दूसरे नहीं देख व सुन पाते; असामान्य रूप से अत्यधिक प्रसन्न व डींग मारने वाला होना; दूसरों पर असामान्य रूप से शक करना; आत्महत्या के विचार आना; असामान्य रूप से उदास महसूस करना; अपने व्यवहार को काले जादू से जोड़ना; और मानसिक विकास में देरी। यदि किसी व्यक्ति में ये कई संकेत एक साथ दिखें, तो तुरंत सहायता लें, सेवा-परिवारों के लिए स्टेशन स्वास्थ्य संगठन से; व्यापक रूप से, भारत की टेली-मानस हेल्पलाइन, 14416, मुफ़्त, गोपनीय, और 20 से अधिक भाषाओं में 24/7 उपलब्ध है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- WHO. *Mental disorders* (fact sheet). <https://www.who.int/news-room/fact-sheets/detail/mental-disorders>
+- National Mental Health Survey of India, 2015-16: Summary Report (NIMHANS). <https://ruralindiaonline.org/en/library/resource/national-mental-health-survey-of-india-2015-16-summary/>
+- PIB, GoI. *Mental Health Programme / Tele-MANAS backgrounder* (treatment gap, DMHP district coverage). <https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188003>
+- MoHFW, GoI. *Tele-MANAS* — toll-free 14416 / 1800-89-14416, 24/7, 20+ languages. <https://telemanas.mohfw.gov.in/home>
+- NIMHANS. *Features of Mental Disorders* (Department of Health Education, DHE/2/2006) — the poster itself.
+
+*Prepared for the Station Health Organization museum resource page. If you or someone you know is in crisis, call Tele-MANAS (14416) immediately. Not a substitute for clinical advice.*

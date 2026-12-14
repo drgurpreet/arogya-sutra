@@ -1,0 +1,280 @@
+---
+title: "Open Chest Injury"
+subtitle: "TCCC Training Station — Vented Seal First, Watch for Tension Pneumothorax"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-activity"></i>
+<span class="icon-caption">TCCC training station</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/tccc-05.svg){fig-alt="Illustrative schematic of a vented chest seal and needle-decompression landmark — not a photograph of the museum's training mannequin. TCCC training cubicle, Station Health Organization, SMC 2 Wing Air Force." width="70%"}
+:::
+
+::: {.callout-note collapse="true" title="About this page"}
+This page documents one training station in the museum's TCCC (Tactical
+Combat Casualty Care) cubicle — a model showing an open chest injury with a
+fractured rib, alongside the real chest seal, medication, and equipment used
+to manage it. It is informational only; a separate, later phase will turn
+the TCCC cubicle into an interactive virtual training scenario.
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/tccc-05-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/tccc-05-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Trainee Airman:** Sir, why's there a model with a broken rib and a chest seal?
+
+**TCCC Instructor:** Because an open chest wound is a true emergency — air can enter the chest directly.
+
+**Trainee Airman:** What do I do the moment I see it?
+
+**TCCC Instructor:** Cover it immediately with a vented chest seal.
+
+**Trainee Airman:** Why vented, not a regular one?
+
+**TCCC Instructor:** A vented seal lets trapped air escape but still stops more air going in.
+
+**Trainee Airman:** What if I don't have a vented seal?
+
+**TCCC Instructor:** Use a non-vented one, only as a fallback.
+
+**Trainee Airman:** What am I watching for afterward?
+
+**TCCC Instructor:** A tension pneumothorax — it can develop even after the seal's on.
+
+**Trainee Airman:** What are the warning signs?
+
+**TCCC Instructor:** Worsening breathing trouble, no breath sounds on that side, or shock.
+
+**Trainee Airman:** What do I do first if I suspect it?
+
+**TCCC Instructor:** Burp the seal — lift one edge briefly to let trapped air out, then reseal it.
+
+**Trainee Airman:** And if burping doesn't fix it?
+
+**TCCC Instructor:** Then needle decompression, on the injured side.
+
+**Trainee Airman:** Where exactly do I put the needle?
+
+**TCCC Instructor:** Either the second rib space at the mid-clavicular line, or the fifth space at the anterior axillary line.
+
+**Trainee Airman:** Does the fractured rib change what I do?
+
+**TCCC Instructor:** Not directly — it's managed mostly with pain control and watching the breathing.
+
+**Trainee Airman:** What about the IV antibiotic here?
+
+**TCCC Instructor:** That's for the penetrating wound, once IV access is established.
+
+**Trainee Airman:** Why syringes and gloves at this station?
+
+**TCCC Instructor:** Standard precautions, and syringes to give that IV medication.
+
+**Trainee Airman:** How often do I recheck the casualty?
+
+**TCCC Instructor:** Continuously — a tension pneumothorax can develop any time after the first seal.
+
+**Trainee Airman:** What if decompression works and then fails again later?
+
+**TCCC Instructor:** Repeat it at the same site with a fresh needle.
+
+**Trainee Airman:** What's a common mistake here?
+
+**TCCC Instructor:** Using a non-vented seal when a vented one was available.
+
+**Trainee Airman:** Any other mistake?
+
+**TCCC Instructor:** Forgetting to keep reassessing after the first seal goes on.
+
+**Trainee Airman:** So: vented seal first, watch for tension pneumothorax, burp then decompress if needed?
+
+**TCCC Instructor:** Exactly — that's the whole station.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/tccc-05-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/tccc-05-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**प्रशिक्षु एयरमैन:** सर, यहाँ टूटी पसली और चेस्ट सील वाला मॉडल क्यों है?
+
+**टीसीसीसी प्रशिक्षक:** क्योंकि छाती का खुला घाव एक सच्ची आपात स्थिति है — हवा सीधे छाती में जा सकती है।
+
+**प्रशिक्षु एयरमैन:** देखते ही मुझे सबसे पहले क्या करना चाहिए?
+
+**टीसीसीसी प्रशिक्षक:** इसे तुरंत एक वेंटेड चेस्ट सील से ढकें।
+
+**प्रशिक्षु एयरमैन:** वेंटेड ही क्यों, साधारण क्यों नहीं?
+
+**टीसीसीसी प्रशिक्षक:** वेंटेड सील फंसी हुई हवा को बाहर निकलने देती है, पर और हवा अंदर जाने से रोकती है।
+
+**प्रशिक्षु एयरमैन:** अगर वेंटेड सील न हो तो?
+
+**टीसीसीसी प्रशिक्षक:** सिर्फ विकल्प के तौर पर बिना वेंट वाली सील इस्तेमाल करें।
+
+**प्रशिक्षु एयरमैन:** इसके बाद मुझे क्या देखते रहना है?
+
+**टीसीसीसी प्रशिक्षक:** टेंशन न्यूमोथोरैक्स — सील लगने के बाद भी यह विकसित हो सकता है।
+
+**प्रशिक्षु एयरमैन:** इसके चेतावनी संकेत क्या हैं?
+
+**टीसीसीसी प्रशिक्षक:** सांस लेने में बिगड़ती तकलीफ, उस तरफ सांस की आवाज़ न आना, या शॉक।
+
+**प्रशिक्षु एयरमैन:** शक होने पर मैं सबसे पहले क्या करूं?
+
+**टीसीसीसी प्रशिक्षक:** सील को "बर्प" करें — एक किनारा थोड़ी देर उठाकर फंसी हवा निकलने दें, फिर वापस बंद करें।
+
+**प्रशिक्षु एयरमैन:** और अगर बर्प करने से ठीक न हो?
+
+**टीसीसीसी प्रशिक्षक:** फिर घायल वाली तरफ नीडल डीकंप्रेशन करें।
+
+**प्रशिक्षु एयरमैन:** सुई कहाँ लगाऊं?
+
+**टीसीसीसी प्रशिक्षक:** या तो दूसरी पसली के स्थान पर मिड-क्लैविकुलर लाइन पर, या पांचवीं जगह पर एंटीरियर एक्सिलरी लाइन पर।
+
+**प्रशिक्षु एयरमैन:** क्या टूटी पसली से मेरा तरीका बदल जाता है?
+
+**टीसीसीसी प्रशिक्षक:** सीधे नहीं — इसे मुख्यतः दर्द नियंत्रण और सांस पर नज़र रखकर संभाला जाता है।
+
+**प्रशिक्षु एयरमैन:** यहाँ आईवी एंटीबायोटिक किसलिए है?
+
+**टीसीसीसी प्रशिक्षक:** यह भेदने वाले घाव के लिए है, आईवी पहुंच स्थापित होने के बाद।
+
+**प्रशिक्षु एयरमैन:** सिरिंज और दस्ताने इस स्टेशन पर क्यों?
+
+**टीसीसीसी प्रशिक्षक:** सामान्य सावधानी के लिए, और सिरिंज वह आईवी दवा देने के लिए।
+
+**प्रशिक्षु एयरमैन:** घायल की दोबारा जांच कितनी बार करूं?
+
+**टीसीसीसी प्रशिक्षक:** लगातार — पहली सील लगने के बाद कभी भी टेंशन न्यूमोथोरैक्स बन सकता है।
+
+**प्रशिक्षु एयरमैन:** अगर डीकंप्रेशन काम कर जाए पर बाद में फिर फेल हो जाए?
+
+**टीसीसीसी प्रशिक्षक:** उसी जगह पर एक नई सुई से फिर से करें।
+
+**प्रशिक्षु एयरमैन:** यहाँ आम गलती क्या है?
+
+**टीसीसीसी प्रशिक्षक:** वेंटेड सील उपलब्ध होने पर भी बिना वेंट वाली सील लगाना।
+
+**प्रशिक्षु एयरमैन:** और कोई गलती?
+
+**टीसीसीसी प्रशिक्षक:** पहली सील लगने के बाद दोबारा जांच करना भूल जाना।
+
+**प्रशिक्षु एयरमैन:** तो: पहले वेंटेड सील, टेंशन न्यूमोथोरैक्स पर नज़र, ज़रूरत पड़े तो बर्प फिर डीकंप्रेशन?
+
+**टीसीसीसी प्रशिक्षक:** बिल्कुल सही — यही पूरा स्टेशन है।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/tccc-05.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**The Training Station**
+
+- This station uses a **model showing an open chest injury with a fractured rib** — not a real patient — paired with the real seal, medication, and equipment used to manage a penetrating chest wound.
+- Respiration is the **"R" in TCCC's MARCH sequence**, treated immediately after massive hemorrhage and airway.
+- An open ("sucking") chest wound lets air enter the chest cavity directly, which can collapse a lung and, if untreated, progress to a life-threatening **tension pneumothorax**.
+
+**Treatment Items at This Station**
+
+- **Model showing open chest injury with fractured rib:** lets trainees practise recognising and sealing a penetrating chest wound.
+- **Chest seal dressing:** an adhesive seal applied over the wound to stop air entering the chest cavity, ideally a vented design.
+- **IV antibiotic:** given for penetrating torso trauma, once IV access is established.
+- **Gloves:** standard precaution before handling the wound.
+- **Syringes:** used to administer IV medication.
+
+**Recognize It**
+
+- A visible penetrating wound to the chest, sometimes with an audible "sucking" sound as the casualty breathes.
+- A fractured rib may accompany the wound and cause pain with breathing; watch for a "flail" segment moving opposite the rest of the chest wall.
+- Signs of a developing **tension pneumothorax**: worsening or severe difficulty breathing, absent or markedly decreased breath sounds on the injured side, a falling oxygen level, or shock.
+
+**Field Management Steps (per TCCC Guidelines)**
+
+- Cover every open or sucking chest wound immediately with a **vented chest seal**; use a non-vented seal only if no vented seal is available.
+- Continuously monitor the casualty for a **delayed tension pneumothorax**.
+- If signs of tension pneumothorax appear, first **"burp" the seal** — lift one edge briefly to let trapped air escape, then reseal it.
+- If burping doesn't resolve it, perform a **needle decompression** on the injured side, at either the **2nd intercostal space in the mid-clavicular line** or the **5th intercostal space in the anterior axillary line**.
+- Give IV antibiotics for penetrating torso trauma once IV access is established.
+- Reassess continually; if a successful decompression later fails again, repeat at the same site with a new needle/catheter.
+
+**Common Errors to Avoid**
+
+- Using a non-vented seal when a vented one is available.
+- Missing a developing tension pneumothorax because the casualty wasn't reassessed after the initial seal was applied.
+- Inserting a decompression needle too far medially (close to the nipple line) when using the mid-clavicular site.
+
+**Sources:** [TCCC Guidelines — Respiration / Chest Trauma](https://tccc.org.ua/en/guide/tfc-respiration-chest-trauma) · [NAEMT — Tactical Combat Casualty Care](https://www.naemt.org/education/naemt-tccc)
+
+This page is informational and for training-familiarisation purposes; it is
+not a substitute for current CoTCCC Guidelines for Medical Personnel or
+qualified medical training. The vented-seal recommendation, the burp-then-
+decompress sequence, and the two needle-decompression landmarks above are
+confirmed directly against the live TCCC Guidelines Respiration/Chest
+Trauma page. The IV-antibiotic step for penetrating torso trauma is
+standard TCCC teaching carried over from a separate antibiotics module —
+it is not itself stated on the cited Respiration/Chest Trauma page.
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**प्रशिक्षण स्टेशन**
+
+- इस स्टेशन में **टूटी पसली के साथ छाती की खुली चोट दिखाने वाला मॉडल** है — असली रोगी नहीं — साथ में भेदने वाले छाती के घाव के प्रबंधन में उपयोग होने वाली असली सील, दवा और उपकरण भी हैं।
+- रेस्पिरेशन टीसीसीसी के **मार्च (MARCH) क्रम का "आर"** है, जिसे भारी रक्तस्राव और वायुमार्ग के तुरंत बाद संभाला जाता है।
+- छाती का खुला ("सकिंग") घाव हवा को सीधे छाती की गुहा में जाने देता है, जिससे फेफड़ा पिचक सकता है और अगर इलाज न हो तो जानलेवा **टेंशन न्यूमोथोरैक्स** बन सकता है।
+
+**इस स्टेशन पर उपचार सामग्री**
+
+- **टूटी पसली के साथ छाती की खुली चोट दिखाने वाला मॉडल:** प्रशिक्षुओं को भेदने वाले छाती के घाव को पहचानने और सील करने का अभ्यास कराता है।
+- **चेस्ट सील ड्रेसिंग:** छाती की गुहा में हवा जाने से रोकने के लिए घाव पर लगाई जाने वाली चिपकने वाली सील, आदर्श रूप से वेंटेड डिज़ाइन की।
+- **आईवी एंटीबायोटिक:** आईवी पहुंच स्थापित होने के बाद भेदने वाली धड़ की चोट के लिए दी जाती है।
+- **दस्ताने:** घाव को संभालने से पहले सामान्य सावधानी।
+- **सिरिंज:** आईवी दवा देने के लिए उपयोग होती है।
+
+**पहचानें**
+
+- छाती में दिखता हुआ भेदने वाला घाव, कभी-कभी घायल के सांस लेने पर "सकिंग" आवाज़ के साथ।
+- साथ में टूटी पसली हो सकती है जिससे सांस लेने में दर्द होता है; देखें कि क्या कोई हिस्सा बाकी छाती की दीवार के उल्टी दिशा में हिल रहा है ("फ्लेल")।
+- विकसित होते **टेंशन न्यूमोथोरैक्स** के संकेत: बिगड़ती या गंभीर सांस की तकलीफ, चोट वाली तरफ सांस की आवाज़ न आना या बहुत कम होना, ऑक्सीजन का स्तर गिरना, या शॉक।
+
+**फील्ड प्रबंधन के चरण (टीसीसीसी निर्देशों के अनुसार)**
+
+- हर खुले या सकिंग छाती के घाव को तुरंत एक **वेंटेड चेस्ट सील** से ढकें; वेंटेड सील उपलब्ध न होने पर ही बिना वेंट वाली सील का उपयोग करें।
+- घायल में **देर से बनने वाले टेंशन न्यूमोथोरैक्स** के लिए लगातार निगरानी रखें।
+- अगर टेंशन न्यूमोथोरैक्स के संकेत दिखें, तो पहले **सील को "बर्प" करें** — एक किनारा थोड़ी देर उठाकर फंसी हवा निकलने दें, फिर वापस बंद करें।
+- अगर बर्प करने से ठीक न हो, तो घायल वाली तरफ **नीडल डीकंप्रेशन** करें, या तो **दूसरी पसली के स्थान पर मिड-क्लैविकुलर लाइन** पर, या **पांचवीं जगह पर एंटीरियर एक्सिलरी लाइन** पर।
+- आईवी पहुंच स्थापित होने के बाद भेदने वाली धड़ की चोट के लिए आईवी एंटीबायोटिक दें।
+- लगातार पुनः जांच करें; अगर सफल डीकंप्रेशन बाद में फिर फेल हो जाए, तो उसी जगह पर एक नई सुई से फिर से करें।
+
+**सामान्य गलतियाँ जिनसे बचें**
+
+- वेंटेड सील उपलब्ध होने पर भी बिना वेंट वाली सील लगाना।
+- पहली सील लगने के बाद दोबारा जांच न करने से विकसित होते टेंशन न्यूमोथोरैक्स को नज़रअंदाज़ करना।
+- मिड-क्लैविकुलर साइट पर सुई को निप्पल लाइन के बहुत पास लगाना।
+
+**स्रोत:** टीसीसीसी निर्देश, नाएम्ट (NAEMT) — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

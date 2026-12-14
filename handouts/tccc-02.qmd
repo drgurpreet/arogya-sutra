@@ -1,0 +1,66 @@
+---
+title: "Burns"
+subtitle: "TCCC Training Station — Cool It, Cover It Dry, Keep Him Warm"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**The Training Station**
+This station uses a burns-arm training model, alongside the real dressings and medicines used to treat a burn, to train airmen in TCCC-based burn management. Burns are a leading cause of combat casualties and also occur in everyday accidents, so the skills practised here carry well beyond the battlefield.
+
+**Treatment Items at This Station**
+A burns model shows a burn injury for hands-on assessment and dressing practice. A gauze piece is the standard first-aid covering, clean and dry, applied at the point of injury. IV fluids are for starting fluid resuscitation in larger burns, once IV/IO access is established. Antibiotics and syringes are systemic infection-prevention medication and the equipment to administer it, typically used once the casualty reaches further care rather than at the very first point of injury.
+
+**Recognize It**
+Estimate the burn's size as a percentage of Total Body Surface Area (percent TBSA): the casualty's own palm with fingers is about 1 percent for smaller burns; the Rule of Nines (head about 9 percent, each arm about 9 percent, front and back of trunk about 18 percent each, each leg about 18 percent) is used for larger burns. Only second- and third-degree burns count toward percent TBSA for fluid calculations; superficial first-degree burns are excluded. Look for airway involvement with facial or neck burns.
+
+**Field Management Steps**
+Stop the burning process, then cover the wound with a clean, dry dressing; avoid wet dressings, which risk hypothermia. Actively keep the casualty warm. For burns over roughly 20 percent TBSA, start IV/IO fluids using the Rule of Ten: 10 mL per hour for every 1 percent TBSA burned (a 30 percent burn starts at roughly 300 mL/hour). Reassess the airway continually. Once the wound can be properly cleaned, a topical antimicrobial such as SSD cream is applied per local protocol.
+
+**Common Errors to Avoid**
+Applying ice, butter, or home remedies; leaving a burn wrapped in wet dressings; forgetting to recheck the airway in a facial/neck burn.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**प्रशिक्षण स्टेशन**
+इस स्टेशन में एक बाजू का जलन मॉडल है, साथ में वे असली ड्रेसिंग और दवाइयां जो जलने के उपचार में उपयोग होती हैं। विस्फोट, आग और गर्मी से जलना युद्ध की चोटों का एक प्रमुख कारण है, और यह रोज़मर्रा की दुर्घटनाओं में भी होता है।
+
+**इस स्टेशन पर उपचार सामग्री**
+बर्न्स मॉडल जलन की चोट दिखाता है, जांच और ड्रेसिंग के अभ्यास के लिए। गॉज़ पीस चोट के समय लगाई जाने वाली मानक, साफ़ और सूखी प्राथमिक ड्रेसिंग है। आईवी तरल बड़ी जलन में तरल पुनःपूर्ति शुरू करने के लिए हैं, आईवी/आईओ पहुंच स्थापित होने के बाद। एंटीबायोटिक और सिरिंज प्रणालीगत संक्रमण-रोकथाम दवा और उसे देने के उपकरण हैं, जो आमतौर पर घायल को आगे की देखभाल मिलने पर उपयोग होते हैं, चोट लगने के तुरंत बाद नहीं।
+
+**पहचानें**
+जलन के आकार का अंदाज़ा कुल शरीर की सतह के प्रतिशत से लगाएं, छोटी जलन के लिए घायल की अपनी हथेली लगभग एक प्रतिशत मानी जाती है, बड़ी जलन के लिए रूल ऑफ नाइन उपयोग होता है, सिर नौ प्रतिशत, हर बाजू नौ, हर पैर अठारह। हल्की, पहली डिग्री की जलन तरल-गणना में शामिल नहीं होती।
+
+**फील्ड प्रबंधन के चरण**
+पहले जलने की प्रक्रिया रोकें, फिर घाव को साफ़ और सूखी ड्रेसिंग से ढकें। घायल को सक्रिय रूप से गर्म रखें। लगभग बीस प्रतिशत टीबीएसए से अधिक जलन पर तरल पुनःपूर्ति शुरू करें, रूल ऑफ टेन के अनुसार, हर एक प्रतिशत जलन के लिए दस मिलीलीटर प्रति घंटा। वायुमार्ग की लगातार पुनः जांच करें।
+
+**सामान्य गलतियाँ जिनसे बचें**
+जलन पर बर्फ़ या घरेलू उपाय लगाना; परिवहन के दौरान गीली ड्रेसिंग में लपेटे रखना; वायुमार्ग की फिर से जांच करना भूल जाना।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- Joint Trauma System. *Burn Care Clinical Practice Guideline.*
+- TCCC Guidelines. *Burn Care.* <https://tccc.org.ua/en/guide/burn-care-cpg>
+- NAEMT. *Tactical Combat Casualty Care.* <https://www.naemt.org/education/naemt-tccc>
+
+*Prepared for the Arogya Sutra museum TCCC training cubicle. Informational only; not a substitute for current CoTCCC Guidelines or qualified medical training. The Rule of Ten fluid formula and the 20% TBSA threshold are confirmed against the live TCCC Guidelines Burn Care page; the Rule-of-Nines percentage breakdown and palm-method figure rest on standard secondary teaching — check these against the primary Joint Trauma System CPG where exact precision matters.*

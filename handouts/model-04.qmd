@@ -1,0 +1,60 @@
+---
+title: "Nutrition Model 2: Nuts, Oils & Seeds"
+subtitle: "Healthy Fats and Plant Protein"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+A display tray of plastic replicas of nuts, cooking oils and seeds — the food group that supplies most of the diet's fat and a meaningful share of its protein. A teaching model, not real food — it groups together foods that are often small in quantity but nutritionally dense.
+
+**Nutrition Benefits**
+Nuts and seeds such as almonds, pistachios, cashews, walnuts, hazelnuts, chia, pumpkin, flax and sesame seeds contain substantial protein alongside healthy fats (ICMR-NIN). Walnuts, flax seeds, chia seeds, soyabean, fenugreek and mustard seeds are plant sources of omega-3 (n-3) fatty acids — important for vegetarians who don't eat fatty fish (ICMR-NIN). Cooking oils supply essential polyunsaturated fatty acids (PUFA) the body cannot make itself, and help absorb fat-soluble vitamins A, D, E and K.
+
+**Role in a Balanced Diet**
+ICMR-NIN's 'My Plate for the Day' allots 35g/day of nuts & seeds (≈9% of energy) and 27g/day of fats & oils (≈12% of energy) in a 2000 Kcal vegetarian diet. Total dietary fat should stay under 30% of total energy (WHO), with a preference for unsaturated oils — groundnut, soyabean, sesame, sunflower, safflower and mustard oils have a better unsaturated-fat profile than ghee, coconut oil or palm oil (ICMR-NIN, Fig. 7.2). This builds directly on the museum's Invisible Fat in Food poster, which covers the hidden fat already present in cereals and pulses before any visible oil is added.
+
+**Enhancing Consumption**
+Rotate cooking oils rather than using only one kind all the time — no single oil has an ideal fatty-acid balance on its own (ICMR-NIN). Keep nuts and seeds to a small daily handful, eaten raw or lightly roasted rather than deep-fried, since they are energy-dense. Use oil measured by spoon, not poured freely, to keep visible-fat intake within the daily target.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह मेवे, खाना पकाने के तेल और बीजों की प्लास्टिक प्रतिकृतियों की एक प्रदर्शन ट्रे है — वह खाद्य समूह जो आहार में अधिकांश वसा और प्रोटीन का एक सार्थक हिस्सा देता है। यह एक शिक्षण मॉडल है, असली भोजन नहीं — यह उन खाद्य पदार्थों को एक साथ दिखाता है जो मात्रा में कम लेकिन पोषण में सघन होते हैं।
+
+**पोषण संबंधी लाभ**
+बादाम, पिस्ता, काजू, अखरोट, हेज़लनट, चिया, कद्दू और तिल के बीज जैसे मेवे और बीज स्वस्थ वसा के साथ-साथ पर्याप्त प्रोटीन भी देते हैं। अखरोट, अलसी के बीज, चिया बीज, सोयाबीन, मेथी और सरसों के बीज ओमेगा-3 (n-3) वसा अम्ल के पौध-स्रोत हैं — उन शाकाहारियों के लिए विशेष रूप से महत्वपूर्ण जो वसायुक्त मछली नहीं खाते। खाना पकाने के तेल आवश्यक पॉलीअनसैचुरेटेड वसा अम्ल (पीयूएफए) देते हैं जिन्हें शरीर स्वयं नहीं बना सकता, और विटामिन ए, डी, ई व के जैसे वसा-घुलनशील विटामिनों को अवशोषित करने में मदद करते हैं।
+
+**संतुलित आहार में भूमिका**
+आईसीएमआर-एनआईएन का 'माई प्लेट फॉर द डे' 2000 किलोकैलोरी शाकाहारी आहार में प्रतिदिन 35 ग्राम मेवे व बीज (लगभग 9% ऊर्जा) और 27 ग्राम वसा व तेल (लगभग 12% ऊर्जा) निर्धारित करता है। कुल आहार वसा कुल ऊर्जा के 30% से कम रहनी चाहिए, और असंतृप्त तेलों को प्राथमिकता दी जानी चाहिए — मूंगफली, सोयाबीन, तिल, सूरजमुखी, कुसुम (सैफ़्लावर) और सरसों के तेलों में घी, नारियल तेल या पाम तेल की तुलना में बेहतर असंतृप्त-वसा प्रोफ़ाइल होती है। यह संग्रहालय के भोजन में छिपी वसा पोस्टर से सीधे जुड़ता है, जो किसी दृश्य तेल डालने से पहले ही अनाज और दालों में मौजूद छिपी वसा को दर्शाता है।
+
+**सेवन कैसे बढ़ाएं**
+हमेशा एक ही प्रकार का तेल उपयोग करने के बजाय खाना पकाने के तेलों को बदल-बदल कर उपयोग करें — किसी एक तेल में अकेले आदर्श वसा-अम्ल संतुलन नहीं होता। मेवे और बीज ऊर्जा में सघन होते हैं, इसलिए इन्हें प्रतिदिन थोड़ी मात्रा में, कच्चा या हल्का भूनकर खाएं, डीप-फ्राई करके नहीं। तेल को खुलेआम डालने के बजाय चम्मच से नापकर उपयोग करें, ताकि दृश्य-वसा का सेवन दैनिक लक्ष्य के भीतर रहे।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- ICMR-NIN — Dietary Guidelines for Indians, 2024. <https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf>
+- ICMR-NIN — Dietary Guidelines for Indians booklet. <https://nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf>
+- WHO — Healthy diet. <https://www.who.int/news-room/fact-sheets/detail/healthy-diet>
+
+*Prepared for the Arogya Sutra museum resource page. Not a substitute for official dietary guidance.*

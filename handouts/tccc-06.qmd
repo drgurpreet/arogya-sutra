@@ -1,0 +1,65 @@
+---
+title: "Hypothermia"
+subtitle: "TCCC Training Station — Prevent It Before It Starts"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**The Training Station**
+This station documents hypothermia prevention and management, one of the "H"s in TCCC's MARCH sequence, alongside head injury, using the real thermal-protection and warming items kept at the station. Hypothermia, together with coagulopathy and acidosis, forms trauma's "triad of death", each one worsens the other two, and all three raise the risk of a casualty bleeding to death. Prevention is prioritized because treating hypothermia in the field is far harder than preventing it.
+
+**Treatment Items at This Station**
+The thermal blanket is an insulating/reflective layer used to cover the casualty and reduce heat loss, placed over clothing or an inner vapor barrier, never directly on bare skin, with heat sources kept off the skin and away from high-pressure areas like under the back. Warm fluids: IV fluids are warmed before administration, since cold fluids directly worsen a casualty's core temperature.
+
+**Recognize It**
+Shivering, cool skin, and clumsiness are early signs; shivering itself stops at around 30°C core temperature, after which the casualty can no longer generate their own heat. Any casualty with significant bleeding, burns, or exposure to cold, wet, or windy conditions is at risk, even in a hot climate, since blood loss and shock cause heat loss on their own. Confusion, slurred speech, or loss of consciousness in a cold casualty signals worsening hypothermia.
+
+**Field Management Steps**
+Minimize the casualty's exposure to cold ground, wind, and air from the point of injury onward. Replace wet clothing with dry clothing or another thermal barrier where possible; if not possible, wrap an impermeable vapor layer around the casualty. Apply active heat (such as a chemical heat source) to the torso/axillae, never directly on the skin or wrapped tightly around the chest, and check the skin regularly for burns. Cover the casualty with a heat-reflective shell/thermal blanket to limit further heat loss. Warm any IV fluids given, rather than administering them cold. Continue monitoring for hypothermia throughout transport and at each level of care.
+
+**Common Errors to Avoid**
+Treating hypothermia as a lower priority than it deserves, since it directly worsens bleeding and survival odds; placing an active heat source directly against bare skin or under a casualty's back; giving cold IV fluids, which actively cools the casualty further.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**प्रशिक्षण स्टेशन**
+इस स्टेशन में हाइपोथर्मिया की रोकथाम और प्रबंधन दर्शाया गया है, टीसीसीसी के मार्च क्रम के एच में से एक, सिर की चोट के साथ, स्टेशन पर रखी असली थर्मल-सुरक्षा और गर्माने वाली सामग्री के साथ। हाइपोथर्मिया, कोएगुलोपैथी और एसिडोसिस के साथ मिलकर युद्ध-चोट का ट्रायड ऑफ डेथ बनाता है, हर एक दूसरे दोनों को बिगाड़ता है, और तीनों मिलकर घायल के खून बहाकर मरने का खतरा बढ़ाते हैं।
+
+**इस स्टेशन पर उपचार सामग्री**
+थर्मल ब्लैंकेट घायल को ढकने और गर्मी का नुकसान कम करने के लिए एक इंसुलेटिंग/परावर्तक परत है, कपड़ों या भीतरी वाष्प-रोधी परत के ऊपर लगाई जाती है, कभी सीधे त्वचा पर नहीं। गर्म तरल पदार्थ: देने से पहले आईवी तरल को गर्म किया जाता है, क्योंकि ठंडा तरल सीधे घायल के शरीर का तापमान और बिगाड़ता है।
+
+**पहचानें**
+कंपकंपी, ठंडी त्वचा, और अनाड़ीपन शुरुआती संकेत हैं; कंपकंपी खुद लगभग 30 डिग्री सेल्सियस मुख्य तापमान पर रुक जाती है, जिसके बाद घायल खुद गर्मी पैदा नहीं कर सकता। किसी भी गंभीर रक्तस्राव, जलन, या ठंडी, गीली, हवादार स्थिति के संपर्क वाले घायल को खतरा है, गर्म मौसम में भी, क्योंकि खून बहना और शॉक अपने आप गर्मी कम करते हैं।
+
+**फील्ड प्रबंधन के चरण**
+घायल को ठंडी ज़मीन, हवा और वायु से चोट लगने के समय से ही यथासंभव दूर रखें। जहाँ संभव हो गीले कपड़ों को सूखे कपड़ों या किसी अन्य थर्मल बैरियर से बदलें; न बदल सकें तो घायल के चारों ओर एक वाटरप्रूफ वाष्प परत लपेटें। सक्रिय गर्मी धड़/बगल पर लगाएं, कभी सीधे त्वचा पर या छाती के चारों ओर कसकर नहीं, और जलने के लिए त्वचा की नियमित जांच करें। घायल को हीट-रिफ्लेक्टिव शेल/थर्मल ब्लैंकेट से ढकें। कोई भी आईवी तरल ठंडा देने की बजाय गर्म करके दें।
+
+**सामान्य गलतियाँ जिनसे बचें**
+हाइपोथर्मिया को उतनी प्राथमिकता न देना जितनी इसे मिलनी चाहिए; सक्रिय गर्मी का स्रोत सीधे नंगी त्वचा पर या घायल की पीठ के नीचे रखना; ठंडा आईवी तरल देना, जो घायल को और ठंडा कर देता है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- TCCC Guidelines. *Hypothermia Prevention and Treatment.* <https://tccc.org.ua/en/guide/hypothermia-prevention-and-treatment-cpg>
+- NAEMT. *Tactical Combat Casualty Care.* <https://www.naemt.org/education/naemt-tccc>
+
+*Prepared for the Arogya Sutra museum TCCC training cubicle. Informational only; not a substitute for current CoTCCC Guidelines or qualified medical training. The "triad of death" framing, the torso/axillae heat-application site, the never-on-bare-skin caution, and the warmed-IV-fluid guidance are confirmed against the live TCCC Guidelines Hypothermia Prevention and Treatment CPG page.*

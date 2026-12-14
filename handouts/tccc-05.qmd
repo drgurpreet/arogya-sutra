@@ -1,0 +1,65 @@
+---
+title: "Open Chest Injury"
+subtitle: "TCCC Training Station — Seal It, Watch for Tension, Decompress if Needed"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**The Training Station**
+This station uses a model showing an open chest injury with a fractured rib, not a real patient, paired with the real seal, medication, and equipment used to manage a penetrating chest wound. Respiration is the "R" in TCCC's MARCH sequence, treated immediately after massive hemorrhage and airway. An open ("sucking") chest wound lets air enter the chest cavity directly, which can collapse a lung and, if untreated, progress to a life-threatening tension pneumothorax.
+
+**Treatment Items at This Station**
+The model lets trainees practise recognising and sealing a penetrating chest wound. A chest seal dressing is an adhesive seal applied over the wound to stop air entering the chest cavity, ideally a vented design. An IV antibiotic is given for penetrating torso trauma, once IV access is established. Gloves are a standard precaution before handling the wound. Syringes are used to administer IV medication.
+
+**Recognize It**
+A visible penetrating wound to the chest, sometimes with an audible "sucking" sound as the casualty breathes. A fractured rib may accompany the wound and cause pain with breathing; watch for a "flail" segment moving opposite the rest of the chest wall. Signs of a developing tension pneumothorax include worsening or severe difficulty breathing, absent or markedly decreased breath sounds on the injured side, a falling oxygen level, or shock.
+
+**Field Management Steps**
+Cover every open or sucking chest wound immediately with a vented chest seal; use a non-vented seal only if no vented seal is available. Continuously monitor the casualty for a delayed tension pneumothorax. If signs of tension pneumothorax appear, first "burp" the seal, lifting one edge briefly to let trapped air escape, then reseal it. If burping doesn't resolve it, perform a needle decompression on the injured side, at either the 2nd intercostal space in the mid-clavicular line or the 5th intercostal space in the anterior axillary line. Give IV antibiotics for penetrating torso trauma once IV access is established. Reassess continually; if a successful decompression later fails again, repeat at the same site with a new needle/catheter.
+
+**Common Errors to Avoid**
+Using a non-vented seal when a vented one is available; missing a developing tension pneumothorax because the casualty wasn't reassessed after the initial seal was applied; inserting a decompression needle too far medially (close to the nipple line) when using the mid-clavicular site.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**प्रशिक्षण स्टेशन**
+इस स्टेशन में टूटी पसली के साथ छाती की खुली चोट दिखाने वाला मॉडल है, असली रोगी नहीं, साथ में भेदने वाले छाती के घाव के प्रबंधन में उपयोग होने वाली असली सील, दवा और उपकरण भी हैं। रेस्पिरेशन टीसीसीसी के मार्च क्रम का आर है, जिसे भारी रक्तस्राव और वायुमार्ग के तुरंत बाद संभाला जाता है। छाती का खुला (सकिंग) घाव हवा को सीधे छाती की गुहा में जाने देता है, जिससे फेफड़ा पिचक सकता है और अगर इलाज न हो तो जानलेवा टेंशन न्यूमोथोरैक्स बन सकता है।
+
+**इस स्टेशन पर उपचार सामग्री**
+मॉडल प्रशिक्षुओं को भेदने वाले छाती के घाव को पहचानने और सील करने का अभ्यास कराता है। चेस्ट सील ड्रेसिंग छाती की गुहा में हवा जाने से रोकने के लिए घाव पर लगाई जाने वाली चिपकने वाली सील है, आदर्श रूप से वेंटेड डिज़ाइन की। आईवी एंटीबायोटिक आईवी पहुंच स्थापित होने के बाद भेदने वाली धड़ की चोट के लिए दी जाती है। दस्ताने घाव को संभालने से पहले सामान्य सावधानी हैं। सिरिंज आईवी दवा देने के लिए उपयोग होती है।
+
+**पहचानें**
+छाती में दिखता हुआ भेदने वाला घाव, कभी-कभी घायल के सांस लेने पर सकिंग आवाज़ के साथ। साथ में टूटी पसली हो सकती है जिससे सांस लेने में दर्द होता है; देखें कि कोई हिस्सा बाकी छाती की दीवार के उल्टी दिशा में हिल रहा है या नहीं। विकसित होते टेंशन न्यूमोथोरैक्स के संकेत हैं बिगड़ती या गंभीर सांस की तकलीफ, चोट वाली तरफ सांस की आवाज़ न आना या बहुत कम होना, ऑक्सीजन का स्तर गिरना, या शॉक।
+
+**फील्ड प्रबंधन के चरण**
+हर खुले या सकिंग छाती के घाव को तुरंत एक वेंटेड चेस्ट सील से ढकें; वेंटेड सील उपलब्ध न होने पर ही बिना वेंट वाली सील का उपयोग करें। घायल में देर से बनने वाले टेंशन न्यूमोथोरैक्स के लिए लगातार निगरानी रखें। अगर टेंशन न्यूमोथोरैक्स के संकेत दिखें, तो पहले सील को बर्प करें, एक किनारा थोड़ी देर उठाकर फंसी हवा निकलने दें, फिर वापस बंद करें। अगर बर्प करने से ठीक न हो, तो घायल वाली तरफ नीडल डीकंप्रेशन करें, या तो दूसरी पसली के स्थान पर मिड-क्लैविकुलर लाइन पर, या पांचवीं जगह पर एंटीरियर एक्सिलरी लाइन पर। आईवी पहुंच स्थापित होने के बाद भेदने वाली धड़ की चोट के लिए आईवी एंटीबायोटिक दें।
+
+**सामान्य गलतियाँ जिनसे बचें**
+वेंटेड सील उपलब्ध होने पर भी बिना वेंट वाली सील लगाना; पहली सील लगने के बाद दोबारा जांच न करने से विकसित होते टेंशन न्यूमोथोरैक्स को नज़रअंदाज़ करना; मिड-क्लैविकुलर साइट पर सुई को निप्पल लाइन के बहुत पास लगाना।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- TCCC Guidelines. *Respiration / Chest Trauma.* <https://tccc.org.ua/en/guide/tfc-respiration-chest-trauma>
+- NAEMT. *Tactical Combat Casualty Care.* <https://www.naemt.org/education/naemt-tccc>
+
+*Prepared for the Arogya Sutra museum TCCC training cubicle. Informational only; not a substitute for current CoTCCC Guidelines or qualified medical training. The vented-seal recommendation, the burp-then-decompress sequence, and the two needle-decompression landmarks are confirmed against the live TCCC Guidelines Respiration/Chest Trauma page. The IV-antibiotic step for penetrating torso trauma is standard TCCC teaching carried over from a separate antibiotics module, not itself stated on the cited page.*

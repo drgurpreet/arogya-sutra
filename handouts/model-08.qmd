@@ -1,0 +1,60 @@
+---
+title: "Nutrition Model 6: Liver, Egg & Papaya"
+subtitle: "Iron, Folate and Vitamin A Together"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+A display tray of plastic replicas of liver, egg and papaya — foods often highlighted together for their role in preventing anaemia. A teaching model only, meant to show which everyday foods are especially rich in iron and folate, not an eating recommendation on quantity.
+
+**Nutrition Benefits**
+Liver, along with green leafy vegetables, legumes and nuts, is one of ICMR-NIN's named good sources of folate, essential for haemoglobin synthesis and preventing anaemia. Eggs supply complete protein, vitamin B12, and iron that the body absorbs well — flesh foods in general have better iron bioavailability than most plant foods (ICMR-NIN). Papaya contributes carotenoids (a vitamin A precursor) and vitamin C; the vitamin C further improves iron absorption from the meal (ICMR-NIN).
+
+**Role in a Balanced Diet**
+Iron and folate requirements rise sharply during pregnancy, where deficiency increases maternal risk and can affect fetal brain development and birth weight (ICMR-NIN) — these foods fall under the 'flesh foods' and 'fruits' groups of the daily plate. Flesh foods including liver are a source of good-bioavailability iron, complementing plant sources such as pulses and green leafy vegetables, which are iron-rich but less readily absorbed (ICMR-NIN). This connects to the museum's maternal-health posters, which also stress adequate iron and folic acid intake and supplementation during pregnancy.
+
+**Enhancing Consumption**
+Pair an iron-rich food (liver, egg) with a vitamin-C food (papaya, citrus, tomato) in the same meal to improve iron absorption (ICMR-NIN). Where eggs are acceptable and affordable, a daily egg is a simple way to add complete protein, B12 and iron to a meal. Follow medical advice on iron-folic acid (IFA) supplementation during pregnancy rather than relying on diet alone, as ICMR-NIN recommends for this life stage.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह लिवर (कलेजी), अंडा और पपीता की प्लास्टिक प्रतिकृतियों की एक प्रदर्शन ट्रे है — ये खाद्य पदार्थ अक्सर एनीमिया रोकने में अपनी भूमिका के लिए साथ दिखाए जाते हैं। यह केवल एक शिक्षण मॉडल है, जिसका उद्देश्य यह दिखाना है कि कौन-से रोज़मर्रा के खाद्य पदार्थ आयरन और फोलेट में विशेष रूप से समृद्ध हैं, मात्रा के बारे में खाने की सिफारिश नहीं।
+
+**पोषण संबंधी लाभ**
+लिवर (कलेजी), हरी पत्तेदार सब्ज़ियों, फलियों और मेवों के साथ, आईसीएमआर-एनआईएन द्वारा बताए गए फोलेट के अच्छे स्रोतों में से एक है, जो हीमोग्लोबिन संश्लेषण और एनीमिया रोकने के लिए आवश्यक है। अंडे पूर्ण प्रोटीन, विटामिन बी12, और ऐसा आयरन देते हैं जिसे शरीर अच्छी तरह अवशोषित करता है — मांसाहारी खाद्य पदार्थों में आम तौर पर अधिकांश पौध-खाद्य पदार्थों की तुलना में आयरन की जैव-उपलब्धता बेहतर होती है। पपीता कैरोटिनॉयड (विटामिन ए का पूर्वगामी) और विटामिन सी देता है; विटामिन सी भोजन से आयरन अवशोषण को और बेहतर बनाता है।
+
+**संतुलित आहार में भूमिका**
+गर्भावस्था के दौरान आयरन और फोलेट की आवश्यकता तेज़ी से बढ़ती है, जहां कमी से मातृ जोखिम बढ़ता है और भ्रूण के मस्तिष्क विकास व जन्म-वज़न पर असर पड़ सकता है — ये खाद्य पदार्थ दैनिक थाली के 'मांसाहारी खाद्य' और 'फल' समूहों में आते हैं। लिवर सहित मांसाहारी खाद्य पदार्थ अच्छी जैव-उपलब्धता वाले आयरन का स्रोत हैं, जो दालों और हरी पत्तेदार सब्ज़ियों जैसे पौध-स्रोतों के पूरक हैं, जो आयरन-युक्त तो हैं पर कम सरलता से अवशोषित होते हैं। यह संग्रहालय के मातृ-स्वास्थ्य पोस्टरों से जुड़ता है, जो गर्भावस्था के दौरान पर्याप्त आयरन और फोलिक एसिड सेवन व पूरक आहार पर भी ज़ोर देते हैं।
+
+**सेवन कैसे बढ़ाएं**
+आयरन अवशोषण बेहतर बनाने के लिए आयरन-युक्त खाद्य (लिवर, अंडा) को उसी भोजन में विटामिन-सी युक्त खाद्य (पपीता, खट्टे फल, टमाटर) के साथ मिलाएं। जहां अंडे स्वीकार्य और किफ़ायती हों, वहां प्रतिदिन एक अंडा भोजन में पूर्ण प्रोटीन, बी12 और आयरन जोड़ने का एक सरल तरीका है। गर्भावस्था के दौरान केवल आहार पर निर्भर रहने के बजाय आयरन-फोलिक एसिड (आईएफए) पूरक आहार के लिए चिकित्सकीय सलाह का पालन करें, जैसा आईसीएमआर-एनआईएन इस जीवन-चरण के लिए सुझाता है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- ICMR-NIN — Dietary Guidelines for Indians, 2024. <https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf>
+- ICMR-NIN — Dietary Guidelines for Indians booklet. <https://nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf>
+- WHO — Healthy diet. <https://www.who.int/news-room/fact-sheets/detail/healthy-diet>
+
+*Prepared for the Arogya Sutra museum resource page. Not a substitute for official dietary guidance.*

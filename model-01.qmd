@@ -1,0 +1,155 @@
+---
+title: "Thermal Fogging Machine"
+subtitle: "Vector-Control Equipment — Space Spraying Against Adult Mosquitoes"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-cloud-haze2"></i>
+<span class="icon-caption">Vector control equipment</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/model-01.svg){fig-alt="Illustrative schematic of a thermal fogging machine's main components (insecticide tank, heating chamber, fog discharge) — not a photograph of the museum's physical exhibit. Museum model, Station Health Organization, SMC 2 Wing Air Force." width="70%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/model-01-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/model-01-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** Why does the museum have a fogging machine on display?
+
+**Expert:** It shows how we kill adult mosquitoes quickly during a dengue or malaria outbreak.
+
+**Student:** How does it actually make the fog?
+
+**Expert:** It heats an oil-based insecticide mix until it vaporizes into very fine droplets, under thirty microns across.
+
+**Student:** Does fogging alone solve the mosquito problem?
+
+**Expert:** No. It only kills flying adults — it does nothing to eggs or larvae sitting in water.
+
+**Student:** So when is fogging actually used?
+
+**Expert:** Mainly for emergency outbreak response, timed to early morning or dusk when mosquitoes are most active.
+
+**Student:** Is it safe for people nearby?
+
+**Expert:** Only trained operators run it, and people with breathing problems should avoid the sprayed area.
+
+**Student:** What should visitors take away from this model?
+
+**Expert:** Fogging buys time — breaking the mosquito's breeding cycle is what actually wins the fight.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/model-01-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/model-01-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** संग्रहालय में फॉगिंग मशीन क्यों रखी गई है?
+
+**विशेषज्ञ:** यह दिखाती है कि डेंगू या मलेरिया फैलने पर वयस्क मच्छरों को तेज़ी से कैसे मारा जाता है।
+
+**छात्रा:** यह धुआं असल में कैसे बनाती है?
+
+**विशेषज्ञ:** यह तेल-आधारित कीटनाशक मिश्रण को गर्म करके बहुत छोटी बूंदों में बदल देती है, तीस माइक्रोन से भी छोटी।
+
+**छात्रा:** क्या सिर्फ फॉगिंग से मच्छरों की समस्या खत्म हो जाती है?
+
+**विशेषज्ञ:** नहीं। यह केवल उड़ते वयस्क मच्छरों को मारती है, पानी में अंडे या लार्वा पर इसका कोई असर नहीं होता।
+
+**छात्रा:** तो फॉगिंग का उपयोग कब किया जाता है?
+
+**विशेषज्ञ:** मुख्यतः आपातकालीन प्रकोप नियंत्रण में, सुबह या शाम के समय जब मच्छर सबसे अधिक सक्रिय होते हैं।
+
+**छात्रा:** क्या यह आस-पास के लोगों के लिए सुरक्षित है?
+
+**विशेषज्ञ:** इसे केवल प्रशिक्षित कर्मी ही चलाते हैं, और सांस की समस्या वालों को छिड़काव वाले क्षेत्र से दूर रहना चाहिए।
+
+**छात्रा:** इस मॉडल से दर्शकों को क्या सीखना चाहिए?
+
+**विशेषज्ञ:** फॉगिंग समय खरीदती है, मच्छर के प्रजनन चक्र को तोड़ना ही असली जीत है।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/model-01.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**What This Model Shows**
+
+- A simplified cutaway model of a **thermal fogging machine** — the vector-control equipment used to kill flying adult mosquitoes over an area, quickly.
+- This is a teaching model: it shows the main functional parts rather than the exact specifications of any one field machine.
+- It directly complements the museum's **Lifecycle of the Mosquito** model, which shows the three earlier stages this machine never touches.
+
+**How It Works**
+
+- A thermal fogger heats an oil-based insecticide mixture until it vaporizes into a dense fog of very fine droplets — WHO specifies an optimum of 10–20 µm for mosquitoes (up to 30 µm for larger flies such as tsetse flies).
+- The fog drifts through the air and vegetation, killing adult mosquitoes on contact; it has little or no lasting ("residual") effect once the fog clears (WHO).
+- A related technique, **Ultra-Low-Volume (ULV) "cold fogging,"** produces a similarly fine mist without heating, and is preferred wherever a visible hot fog could be a traffic hazard (WHO).
+- India's vector-control programmes commonly fog with insecticides such as technical malathion, pyrethrum extract, or cyphenothrin, keeping outdoor droplet size below 50 microns (Punjab NVBDCP).
+
+**Role in Vector-Borne Disease Control**
+
+- Fogging only ever reaches the **adult** mosquito — it does nothing to eggs, larvae, or pupae developing in water, so it is always paired with other measures, never used alone.
+- It is best suited to **emergency outbreak response** or short bursts of seasonal control, alongside source reduction and larviciding as part of Integrated Vector Management (NVBDCP). For malaria specifically, WHO's current guidance favours prioritising indoor residual spraying and insecticide-treated nets over space spraying in most settings, given space spraying's unproven impact on malaria transmission.
+- It is the equipment behind the control measures shown on the museum's dengue/malaria posters, including *"Small Tricks, Freedom from Malaria and Dengue."*
+
+**Safe / Correct Use**
+
+- Fogging is carried out by **trained operators only**, typically timed to early morning or dusk, when adult mosquitoes are most active and wind is calm (Punjab NVBDCP).
+- Operators are trained to handle the equipment safely (a thermal fogger's nozzle can exceed 500°C) and to limit insecticide exposure to themselves and bystanders.
+- People with respiratory conditions may feel discomfort from the fog (Punjab NVBDCP).
+
+**Sources:** [WHO — Space spray application of insecticides: a practitioner's guide](https://www.who.int/publications/i/item/WHO-CDS-WHOPES-GCDPP-2003.5) · [WHO — Protecting the health and safety of workers in emergency vector control of Aedes mosquitoes](https://www.who.int/publications/i/item/protecting-the-health-and-safety-of-workers-in-emergency-vector-control-of-aedes-mosquitoes) · [Punjab NVBDCP — Dengue FAQ](https://nvbdcp.punjab.gov.in/Download/Dengue-FAQ.pdf) · [WHO — Guidelines for malaria vector control](https://files.givewell.org//files/DWDA%202009/AMF/WHO_Guidelines_for_malaria_vector_control.pdf)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**यह मॉडल क्या दिखाता है**
+
+- यह **थर्मल फॉगिंग मशीन** का एक सरल कटावदार मॉडल है — वह उपकरण जो किसी क्षेत्र में उड़ते वयस्क मच्छरों को तेज़ी से मारने के लिए उपयोग होता है।
+- यह एक शिक्षण मॉडल है: यह मुख्य कार्यात्मक हिस्सों को दिखाता है, किसी एक विशेष फील्ड मशीन की सटीक विशिष्टियों को नहीं।
+- यह संग्रहालय के **मच्छर का जीवन-चक्र** मॉडल से सीधे जुड़ता है, जो उन तीन पहले चरणों को दिखाता है जिन्हें यह मशीन कभी नहीं छूती।
+
+**यह कैसे काम करती है**
+
+- थर्मल फॉगर तेल-आधारित कीटनाशक मिश्रण को गर्म करके उसे बहुत छोटी बूंदों के घने धुएं में बदल देता है — विश्व स्वास्थ्य संगठन के अनुसार 30 माइक्रोन से कम, आदर्श रूप से 10–15 माइक्रोन।
+- यह धुआं हवा और झाड़ियों में फैलकर वयस्क मच्छरों को संपर्क में आने पर मार देता है; धुआं हटने के बाद इसका कोई स्थायी प्रभाव नहीं रहता।
+- एक संबंधित तकनीक, **अल्ट्रा-लो-वॉल्यूम (यूएलवी) "कोल्ड फॉगिंग,"** बिना गर्म किए समान रूप से बारीक धुंध बनाती है, और उन जगहों पर प्राथमिकता दी जाती है जहाँ दिखने वाला गर्म धुआं यातायात के लिए खतरा बन सकता है।
+- भारत के वेक्टर-नियंत्रण कार्यक्रम आमतौर पर मैलाथियान, पाइरेथ्रम अर्क, या साइफेनोथ्रिन जैसे कीटनाशकों से फॉगिंग करते हैं, बाहरी बूंद का आकार 50 माइक्रोन से कम रखते हुए।
+
+**रोग नियंत्रण में भूमिका**
+
+- फॉगिंग केवल **वयस्क** मच्छर तक पहुंचती है — पानी में विकसित हो रहे अंडे, लार्वा, या प्यूपा पर इसका कोई असर नहीं होता, इसीलिए इसे हमेशा अन्य उपायों के साथ उपयोग किया जाता है, कभी अकेले नहीं।
+- यह मुख्यतः **आपातकालीन प्रकोप नियंत्रण** या मौसमी नियंत्रण के छोटे दौर के लिए उपयुक्त है, स्रोत कटौती और लार्वानाशी के साथ मिलकर। मलेरिया के लिए विशेष रूप से, विश्व स्वास्थ्य संगठन का मौजूदा दृष्टिकोण अधिकांश परिस्थितियों में फॉगिंग के बजाय इनडोर अवशिष्ट छिड़काव और कीटनाशक-उपचारित मच्छरदानी को प्राथमिकता देता है।
+- यह संग्रहालय के डेंगू/मलेरिया पोस्टरों में दिखाए गए नियंत्रण उपायों के पीछे का असली उपकरण है।
+
+**सुरक्षित / सही उपयोग**
+
+- फॉगिंग केवल **प्रशिक्षित कर्मियों** द्वारा की जाती है, आमतौर पर सुबह या शाम के समय, जब वयस्क मच्छर सबसे सक्रिय होते हैं और हवा शांत होती है।
+- कर्मी उपकरण को सुरक्षित रूप से संभालने (फॉगर की नोज़ल 500°C से अधिक गर्म हो सकती है) और स्वयं व आस-पास के लोगों को कीटनाशक के संपर्क से बचाने के लिए प्रशिक्षित होते हैं।
+- सांस की समस्या वाले लोगों को धुएं से असुविधा हो सकती है।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन, पंजाब राष्ट्रीय वेक्टर जनित रोग नियंत्रण कार्यक्रम — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

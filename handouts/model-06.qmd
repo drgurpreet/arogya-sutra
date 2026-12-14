@@ -1,0 +1,60 @@
+---
+title: "Nutrition Model 4: Green Peas, Legumes, Pulses & Eggs"
+subtitle: "Plant and Animal Protein Together"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+A display tray of plastic replicas of green peas, legumes, pulses and eggs — the museum's main protein-group model, combining plant and animal sources. A teaching model, grouping foods by their shared role as protein sources rather than by how they are cooked.
+
+**Nutrition Benefits**
+Pulses, legumes and green peas (lentils, green gram, horse gram, black gram, chickpeas, kidney beans, cowpeas, soyabean) are rich plant sources of protein, and are low-fat, high-fibre foods that also supply iron, potassium, zinc and magnesium (ICMR-NIN). Eggs provide complete, high-quality protein containing all nine essential amino acids, plus vitamin B12 and well-absorbed iron (ICMR-NIN). Pulses are higher in lysine but lower in methionine/cysteine than cereals — the reverse of cereals — so combining the two completes the amino-acid profile (ICMR-NIN).
+
+**Role in a Balanced Diet**
+ICMR-NIN's 'My Plate for the Day' allots 85g/day of pulses (≈14% of energy) in a vegetarian 2000 Kcal diet, or 55g pulses + 70g eggs/meat/poultry/fish in a non-vegetarian version. The recommended cereal : pulse ratio is 3 : 1 by raw weight, so that the amino-acid profiles complement each other for complete protein (ICMR-NIN) — e.g. dal with rice or roti. For non-vegetarians, 30g of pulses may be substituted with egg or meat on a given day (ICMR-NIN).
+
+**Enhancing Consumption**
+Always serve pulses with a cereal (dal–roti, dal–chawal) in the same meal, as the 3:1 ratio recommends, to get complete protein. Sprouting pulses and green gram before cooking can improve nutrient availability and is a simple, affordable home technique. A boiled egg is a simple, affordable, high-quality protein add-on where eggs are acceptable and accessible.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह हरी मटर, फलियों, दालों और अंडों की प्लास्टिक प्रतिकृतियों की एक प्रदर्शन ट्रे है — संग्रहालय का मुख्य प्रोटीन-समूह मॉडल, जो पौध और पशु दोनों स्रोतों को जोड़ता है। यह एक शिक्षण मॉडल है, जो खाद्य पदार्थों को उनके पकाने के तरीके के बजाय प्रोटीन-स्रोत के रूप में उनकी साझा भूमिका के अनुसार समूहित करता है।
+
+**पोषण संबंधी लाभ**
+दालें, फलियां और हरी मटर (मसूर, मूंग, कुल्थी, उड़द, चना, राजमा, लोबिया, सोयाबीन) प्रोटीन के समृद्ध पौध-स्रोत हैं, और कम वसा, उच्च फाइबर वाले खाद्य पदार्थ हैं जो आयरन, पोटैशियम, ज़िंक और मैग्नीशियम भी देते हैं। अंडे नौ आवश्यक अमीनो अम्ल युक्त पूर्ण, उच्च-गुणवत्ता प्रोटीन, साथ ही विटामिन बी12 और सरलता से अवशोषित होने वाला आयरन देते हैं। दालों में अनाज की तुलना में लाइसिन अधिक लेकिन मेथियोनिन/सिस्टीन कम होता है — अनाज में इसका उल्टा होता है — इसलिए दोनों को मिलाने से अमीनो-अम्ल प्रोफ़ाइल पूर्ण हो जाती है।
+
+**संतुलित आहार में भूमिका**
+आईसीएमआर-एनआईएन का 'माई प्लेट फॉर द डे' शाकाहारी 2000 किलोकैलोरी आहार में प्रतिदिन 85 ग्राम दालें (लगभग 14% ऊर्जा) निर्धारित करता है, या मांसाहारी संस्करण में 55 ग्राम दालें + 70 ग्राम अंडा/मांस/मुर्गी/मछली। अनुशंसित अनाज : दाल अनुपात 3 : 1 (कच्चे वज़न में) है, ताकि अमीनो-अम्ल प्रोफ़ाइल एक-दूसरे की पूरक बनकर पूर्ण प्रोटीन दें — जैसे चावल या रोटी के साथ दाल। मांसाहारियों के लिए, किसी दिन 30 ग्राम दाल को अंडे या मांस से बदला जा सकता है।
+
+**सेवन कैसे बढ़ाएं**
+पूर्ण प्रोटीन पाने के लिए दालों को हमेशा अनाज के साथ (दाल-रोटी, दाल-चावल) एक ही भोजन में परोसें, जैसा कि 3:1 अनुपात सुझाता है। पकाने से पहले दालों और मूंग को अंकुरित करना पोषक तत्वों की उपलब्धता बढ़ा सकता है और यह एक सरल, किफ़ायती घरेलू तरीका है। जहां अंडे स्वीकार्य और सुलभ हों, वहां उबला अंडा एक सरल, किफ़ायती, उच्च-गुणवत्ता प्रोटीन का अतिरिक्त स्रोत है।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- ICMR-NIN — Dietary Guidelines for Indians, 2024. <https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf>
+- ICMR-NIN — Dietary Guidelines for Indians booklet. <https://nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf>
+- WHO — Healthy diet. <https://www.who.int/news-room/fact-sheets/detail/healthy-diet>
+
+*Prepared for the Arogya Sutra museum resource page. Not a substitute for official dietary guidance.*

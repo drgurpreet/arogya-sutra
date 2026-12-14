@@ -1,0 +1,165 @@
+---
+title: "Nutrition Model 2: Nuts, Oils & Seeds"
+subtitle: "Healthy Fats and Plant Protein"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-egg-fried"></i>
+<span class="icon-caption">Nutrition education model</span>
+:::
+:::
+
+::: {.food-photo-grid}
+<figure>
+<img src="images/food/nuts.jpg" alt="Photograph of a bowl of assorted mixed nuts, representative of the item in this tray">
+<figcaption>Nuts<span class="photo-credit">CC0, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure>
+<img src="images/food/cooking-oil.jpg" alt="Photograph of cooking oil in a bottle alongside butter, representative of the item in this tray">
+<figcaption>Oil<span class="photo-credit">Public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+:::
+
+*Representative photographs of the items with a verified public-domain/CC0 match (Wikimedia Commons). No suitable verified photo was found for seeds — the illustrative schematic below still covers the full tray, including seeds.*
+
+::: {.poster-image}
+![](images/model-04.svg){fig-alt="Illustrative schematic of the Nutrition Model 2 display tray (Nuts, Oils, Seeds) — not a photograph of the museum's plastic food-replica exhibit. Museum model, Station Health Organization, SMC 2 Wing Air Force." width="55%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/model-04-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/model-04-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** Why nuts, oils and seeds together on one tray?
+
+**Expert:** Because together they supply most of our dietary fat, plus a good share of protein, in small quantities.
+
+**Student:** Which ones give omega-3?
+
+**Expert:** Walnuts, flax seeds, chia seeds and mustard seeds, that matters most for vegetarians who don't eat fatty fish.
+
+**Student:** How much oil should we really use in a day?
+
+**Expert:** ICMR-NIN sets about twenty-seven grams a day for a two-thousand-calorie diet, roughly twelve percent of energy.
+
+**Student:** Are all cooking oils equally healthy?
+
+**Expert:** No, oils like groundnut, soyabean, sesame and mustard are better than ghee, coconut oil or palm oil, which are higher in saturated fat.
+
+**Student:** Any practical tip for using oil?
+
+**Expert:** Measure it by the spoon instead of pouring freely, and rotate between different oils rather than using just one kind.
+
+**Student:** What about nuts and seeds themselves?
+
+**Expert:** Keep them to a small daily handful, raw or lightly roasted, they're healthy but very energy-dense.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/model-04-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/model-04-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** मेवे, तेल और बीज एक ही ट्रे में क्यों रखे गए हैं?
+
+**विशेषज्ञ:** क्योंकि ये मिलकर हमारी अधिकांश आहार-वसा, साथ ही थोड़ी मात्रा में अच्छा प्रोटीन भी देते हैं।
+
+**छात्रा:** इनमें से कौन-से ओमेगा-3 देते हैं?
+
+**विशेषज्ञ:** अखरोट, अलसी के बीज, चिया बीज और सरसों के बीज, यह उन शाकाहारियों के लिए सबसे महत्वपूर्ण है जो वसायुक्त मछली नहीं खाते।
+
+**छात्रा:** हमें एक दिन में असल में कितना तेल उपयोग करना चाहिए?
+
+**विशेषज्ञ:** आईसीएमआर-एनआईएन दो हज़ार कैलोरी आहार के लिए लगभग सत्ताईस ग्राम प्रतिदिन निर्धारित करता है, यानी लगभग बारह प्रतिशत ऊर्जा।
+
+**छात्रा:** क्या सभी खाना पकाने के तेल समान रूप से स्वस्थ हैं?
+
+**विशेषज्ञ:** नहीं, मूंगफली, सोयाबीन, तिल और सरसों जैसे तेल घी, नारियल तेल या पाम तेल से बेहतर हैं, जिनमें संतृप्त वसा अधिक होती है।
+
+**छात्रा:** तेल उपयोग करने के लिए कोई व्यावहारिक सुझाव?
+
+**विशेषज्ञ:** इसे खुलेआम डालने के बजाय चम्मच से नापें, और केवल एक प्रकार के बजाय अलग-अलग तेलों को बदल-बदल कर उपयोग करें।
+
+**छात्रा:** मेवों और बीजों के बारे में क्या?
+
+**विशेषज्ञ:** इन्हें प्रतिदिन थोड़ी मात्रा में, कच्चा या हल्का भूनकर खाएं, ये स्वस्थ हैं पर ऊर्जा में बहुत सघन हैं।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/model-04.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**What This Model Shows**
+
+- A display tray of **plastic replicas of nuts, cooking oils and seeds** — the food group that supplies most of the diet's fat and a meaningful share of its protein.
+- A teaching model, not real food — it groups together foods that are often small in quantity but nutritionally dense.
+
+**Nutrition Benefits**
+
+- Nuts and seeds such as **almonds, pistachios, cashews, walnuts, hazelnuts, chia, pumpkin, flax and sesame seeds** contain substantial protein alongside healthy fats (ICMR-NIN).
+- **Walnuts, flax seeds, chia seeds, soyabean, fenugreek and mustard seeds** are plant sources of **omega-3 (n-3) fatty acids** — important for vegetarians who don't eat fatty fish (ICMR-NIN).
+- Cooking **oils** supply essential polyunsaturated fatty acids (PUFA) the body cannot make itself, and help absorb fat-soluble vitamins A, D, E and K.
+
+**Role in a Balanced Diet**
+
+- ICMR-NIN's 'My Plate for the Day' allots **35g/day of nuts & seeds** (≈9% of energy) and **27g/day of fats & oils** (≈12% of energy) in a 2000 Kcal vegetarian diet.
+- Total dietary fat should stay under **30% of total energy** (WHO), with a preference for unsaturated oils — **groundnut, soyabean, sesame, sunflower, safflower and mustard** oils have a better unsaturated-fat profile than ghee, coconut oil or palm oil (ICMR-NIN, Fig. 7.2).
+- This builds directly on the museum's **Invisible Fat in Food** poster, which covers the hidden fat already present in cereals and pulses before any visible oil is added.
+
+**Enhancing Consumption**
+
+- **Rotate cooking oils** rather than using only one kind all the time — no single oil has an ideal fatty-acid balance on its own (ICMR-NIN).
+- Keep nuts and seeds to a **small daily handful**, eaten raw or lightly roasted rather than deep-fried, since they are energy-dense.
+- Use oil **measured by spoon**, not poured freely, to keep visible-fat intake within the daily target.
+
+**Sources:** [ICMR-NIN — Dietary Guidelines for Indians booklet](https://nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf) · [WHO — Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**यह मॉडल क्या दिखाता है**
+
+- यह **मेवे, खाना पकाने के तेल और बीजों की प्लास्टिक प्रतिकृतियों** की एक प्रदर्शन ट्रे है — वह खाद्य समूह जो आहार में अधिकांश वसा और प्रोटीन का एक सार्थक हिस्सा देता है।
+- यह एक शिक्षण मॉडल है, असली भोजन नहीं — यह उन खाद्य पदार्थों को एक साथ दिखाता है जो मात्रा में कम लेकिन पोषण में सघन होते हैं।
+
+**पोषण संबंधी लाभ**
+
+- **बादाम, पिस्ता, काजू, अखरोट, हेज़लनट, चिया, कद्दू और तिल के बीज** जैसे मेवे और बीज स्वस्थ वसा के साथ-साथ पर्याप्त प्रोटीन भी देते हैं।
+- **अखरोट, अलसी के बीज, चिया बीज, सोयाबीन, मेथी और सरसों के बीज** ओमेगा-3 (n-3) वसा अम्ल के पौध-स्रोत हैं — उन शाकाहारियों के लिए विशेष रूप से महत्वपूर्ण जो वसायुक्त मछली नहीं खाते।
+- खाना पकाने के **तेल** आवश्यक पॉलीअनसैचुरेटेड वसा अम्ल (पीयूएफए) देते हैं जिन्हें शरीर स्वयं नहीं बना सकता, और विटामिन ए, डी, ई व के जैसे वसा-घुलनशील विटामिनों को अवशोषित करने में मदद करते हैं।
+
+**संतुलित आहार में भूमिका**
+
+- आईसीएमआर-एनआईएन का 'माई प्लेट फॉर द डे' 2000 किलोकैलोरी शाकाहारी आहार में प्रतिदिन **35 ग्राम मेवे व बीज** (लगभग 9% ऊर्जा) और **27 ग्राम वसा व तेल** (लगभग 12% ऊर्जा) निर्धारित करता है।
+- कुल आहार वसा **कुल ऊर्जा के 30% से कम** रहनी चाहिए, और असंतृप्त तेलों को प्राथमिकता दी जानी चाहिए — **मूंगफली, सोयाबीन, तिल, सूरजमुखी, कुसुम (सैफ़्लावर) और सरसों** के तेलों में घी, नारियल तेल या पाम तेल की तुलना में बेहतर असंतृप्त-वसा प्रोफ़ाइल होती है।
+- यह संग्रहालय के **भोजन में छिपी वसा** पोस्टर से सीधे जुड़ता है, जो किसी दृश्य तेल डालने से पहले ही अनाज और दालों में मौजूद छिपी वसा को दर्शाता है।
+
+**सेवन कैसे बढ़ाएं**
+
+- हमेशा एक ही प्रकार का तेल उपयोग करने के बजाय **खाना पकाने के तेलों को बदल-बदल कर** उपयोग करें — किसी एक तेल में अकेले आदर्श वसा-अम्ल संतुलन नहीं होता।
+- मेवे और बीज ऊर्जा में सघन होते हैं, इसलिए इन्हें प्रतिदिन **थोड़ी मात्रा में**, कच्चा या हल्का भूनकर खाएं, डीप-फ्राई करके नहीं।
+- तेल को खुलेआम डालने के बजाय **चम्मच से नापकर** उपयोग करें, ताकि दृश्य-वसा का सेवन दैनिक लक्ष्य के भीतर रहे।
+
+**स्रोत:** आईसीएमआर-एनआईएन, विश्व स्वास्थ्य संगठन — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

@@ -1,0 +1,65 @@
+---
+title: "Airway Management"
+subtitle: "TCCC Training Station — Open It, Check It, Keep Checking It"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**The Training Station**
+This station uses an airway-training mannequin, not a real patient, paired with the real airway adjuncts used to open and maintain an airway in the field and at higher levels of care. Airway is the "A" in TCCC's MARCH sequence, addressed immediately after massive hemorrhage is controlled. The station lets trainees progress from basic manual airway maneuvers through to advanced equipment used once a casualty reaches more capable care.
+
+**Treatment Items at This Station**
+The mannequin lets a trainee practise chin-lift/jaw-thrust, the manual airway-opening maneuvers used first on any casualty with a compromised airway. A nasopharyngeal tube (NPA) is a soft tube inserted through the nostril, used on an unconscious casualty when basic maneuvers alone aren't enough; it is not well tolerated by a casualty who is still conscious enough to resist it. An endotracheal tube is a definitive airway placed into the trachea, an advanced-care adjunct used by trained personnel once equipment and time permit. A laryngoscope is the instrument used to visualize the airway for endotracheal tube placement. An Ambu bag (bag-valve-mask) manually ventilates a casualty who isn't breathing adequately on their own. An oxygen cylinder supplies supplemental oxygen, particularly important for casualties with a traumatic brain injury.
+
+**Recognize It**
+Altered mental status in a casualty, a common cause of airway compromise, can itself come from brain injury, shock, hypoxia, or pain medication. No airway problem exists in a conscious, talking casualty, so no airway intervention is needed. Obstruction or impending obstruction shows as noisy breathing, gurgling, or an unconscious casualty who cannot protect their own airway.
+
+**Field Management Steps**
+Secure the casualty's weapon or sensitive items first if their mental status is altered. For an unconscious casualty with no obstruction, open the airway with a chin lift or jaw thrust, or insert an NPA, then place in the recovery position. For a casualty with obstruction or impending obstruction, allow a conscious casualty to sit up or adopt whatever position protects their airway best, use chin lift/jaw thrust and suction if available, and if unconscious use an NPA then the recovery position. If these basic measures fail, a surgical cricothyroidotomy is indicated. Where equipment and trained personnel allow, definitive airway management with an endotracheal tube, laryngoscope, bag-valve-mask and supplemental oxygen may be used. Reassess the airway continually, especially with facial, neck, or inhalation injuries.
+
+**Common Errors to Avoid**
+Leaving an unconscious casualty on their back without an airway maneuver or recovery position; attempting advanced airway techniques under fire, when basic maneuvers plus evacuation are the priority; forgetting to recheck the airway after moving or repositioning the casualty.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**प्रशिक्षण स्टेशन**
+इस स्टेशन में एक वायुमार्ग-प्रशिक्षण मॉडल है, असली रोगी नहीं, साथ में मैदान और देखभाल के उच्च स्तर पर वायुमार्ग खोलने और बनाए रखने में उपयोग होने वाली असली सामग्री भी है। वायुमार्ग टीसीसीसी के मार्च क्रम का ए है, जिसे भारी रक्तस्राव नियंत्रित होने के तुरंत बाद संभाला जाता है।
+
+**इस स्टेशन पर उपचार सामग्री**
+मॉडल प्रशिक्षु को चिन-लिफ्ट/जॉ-थ्रस्ट का अभ्यास करने देता है, जो किसी भी बाधित वायुमार्ग वाले घायल पर सबसे पहले उपयोग होने वाले हाथ से किए जाने वाले तरीके हैं। नैज़ोफैरिंजियल ट्यूब (एनपीए) नाक के रास्ते डाली जाने वाली नरम ट्यूब है, जब बुनियादी तरीके काफी न हों। एंडोट्रेकियल ट्यूब श्वास नली में रखी जाने वाली निश्चित वायुमार्ग ट्यूब है, एक उन्नत देखभाल उपकरण। लैरिंजोस्कोप एंडोट्रेकियल ट्यूब लगाने के लिए वायुमार्ग देखने का उपकरण है। एम्बु बैग ऐसे घायल को हाथ से सांस देने के लिए है जो खुद ठीक से सांस नहीं ले पा रहा। ऑक्सीजन सिलेंडर सप्लीमेंटल ऑक्सीजन देता है, सिर की चोट वाले घायल के लिए विशेष रूप से ज़रूरी।
+
+**पहचानें**
+घायल में मानसिक स्थिति में बदलाव, वायुमार्ग बाधित होने का एक सामान्य कारण, खुद सिर की चोट, शॉक, ऑक्सीजन की कमी, या दर्द की दवा से हो सकता है। होश में और बात कर रहे घायल में वायुमार्ग की कोई समस्या नहीं होती, इसलिए किसी हस्तक्षेप की ज़रूरत नहीं। रुकावट या संभावित रुकावट शोर भरी सांस, गुड़गुड़ाहट, या ऐसे बेहोश घायल से दिखती है जो अपना वायुमार्ग खुद सुरक्षित न रख सके।
+
+**फील्ड प्रबंधन के चरण**
+अगर मानसिक स्थिति बदली हो, तो पहले घायल का हथियार या संवेदनशील सामान सुरक्षित करें। बिना रुकावट वाले बेहोश घायल में चिन लिफ्ट या जॉ थ्रस्ट से वायुमार्ग खोलें, या एनपीए डालें, फिर रिकवरी पोज़िशन में लिटाएं। रुकावट या संभावित रुकावट वाले घायल को, होश में हो तो बैठने दें या जो भी स्थिति वायुमार्ग सुरक्षित रखे अपनाने दें, चिन लिफ्ट/जॉ थ्रस्ट और उपलब्ध हो तो सक्शन करें, बेहोश हो तो एनपीए के बाद रिकवरी पोज़िशन। ये बुनियादी उपाय असफल हों तो सर्जिकल क्रिकोथायरॉइडोटॉमी ज़रूरी है। जहाँ उपकरण और प्रशिक्षित व्यक्ति उपलब्ध हों, वहाँ एंडोट्रेकियल ट्यूब, लैरिंजोस्कोप, बैग-वाल्व-मास्क और सप्लीमेंटल ऑक्सीजन से निश्चित वायुमार्ग प्रबंधन किया जा सकता है। वायुमार्ग की लगातार पुनः जांच करें।
+
+**सामान्य गलतियाँ जिनसे बचें**
+बेहोश घायल को बिना किसी वायुमार्ग उपाय या रिकवरी पोज़िशन के छोड़ देना; गोलीबारी के बीच सीधे उन्नत वायुमार्ग तकनीकों पर जाना; घायल को हिलाने के बाद वायुमार्ग की फिर से जांच करना भूल जाना।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- TCCC Guidelines. *Airway Management (Tactical Field Care).* <https://tccc.org.ua/en/guide/tfc-airway>
+- NAEMT. *Tactical Combat Casualty Care.* <https://www.naemt.org/education/naemt-tccc>
+
+*Prepared for the Arogya Sutra museum TCCC training cubicle. Informational only; not a substitute for current CoTCCC Guidelines or qualified medical training. The basic chin-lift/jaw-thrust/NPA/recovery-position sequence is confirmed against the live TCCC Guidelines Airway page; TCCC guidance evolves, so always check the current CoTCCC release for the latest specifics.*

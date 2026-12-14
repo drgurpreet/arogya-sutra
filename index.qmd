@@ -1,15 +1,11 @@
 ---
 title: "Preface"
-subtitle: "Station Health Organization Museum — Health Education Resource"
+subtitle: "Arogya Sutra: Health and Wellness Museum — Health Education Resource"
 ---
 
-Welcome. This site walks through the health-education posters on display at
-the Station Health Organization museum, SMC 2 Wing, Air Force, one page per
-poster, in both English and हिन्दी.
+Welcome. This site walks through the health-education posters and models on display at the Station Health Organization museum in both English and हिन्दी.
 
-*स्वागत है। यह वेबसाइट स्टेशन स्वास्थ्य संगठन, एसएमसी 2 विंग, वायु सेना के
-संग्रहालय में प्रदर्शित स्वास्थ्य-शिक्षा पोस्टरों की जानकारी, प्रति पोस्टर एक
-पृष्ठ के रूप में, अंग्रेज़ी और हिन्दी दोनों में प्रस्तुत करती है।*
+स्वागत है। यह साइट 'स्टेशन हेल्थ ऑर्गनाइजेशन' संग्रहालय में प्रदर्शित स्वास्थ्य-शिक्षा पोस्टरों और मॉडलों के बारे में जानकारी देती है, जो अंग्रेज़ी और हिंदी दोनों भाषाओं में उपलब्ध हैं।ं में प्रस्तुत करती है।*
 
 ### What's on each poster's page
 
@@ -26,13 +22,13 @@ poster, in both English and हिन्दी.
 Every claim is drawn only from WHO, CDC, and Government of India program
 sources (MoHFW, NVBDCP, NTEP/Ni-kshay, NACO, ICMR, PIB, AIIMS centres, and
 similar), and every entry is checked against its sources before publication.
-Nothing is invented — if a claim can't be sourced, it's softened or dropped.
 
 ### Browse the posters
 
 Use the **Posters** menu in the navigation bar above to open any poster's
 page, or pick one directly from the full list below:
 
+0. [Features of Mental Disorders](poster-00.qmd). 
 1. [Say No to Drugs](poster-01.qmd)
 2. [What Is Health?](poster-02.qmd)
 3. [Suicide Prevention](poster-03.qmd)
@@ -70,3 +66,34 @@ page, or pick one directly from the full list below:
 35. [Could It Be Scrub Typhus?](poster-35.qmd)
 36. [Protection from Kala-azar](poster-36.qmd)
 37. [Rabies](poster-37.qmd)
+
+### Browse the models
+
+Use the **Models** menu in the navigation bar above to open any model's
+page, or pick one directly from the full list below:
+
+1. [Thermal Fogging Machine](model-01.qmd)
+2. [Lifecycle of the Mosquito](model-02.qmd)
+3. [Nutrition Model 1: Papaya, Mango, Tomato & Orange](model-03.qmd)
+4. [Nutrition Model 2: Nuts, Oils & Seeds](model-04.qmd)
+5. [Nutrition Model 3: Oil, Ghee, Cabbage & Pumpkin](model-05.qmd)
+6. [Nutrition Model 4: Green Peas, Legumes, Pulses & Eggs](model-06.qmd)
+7. [Nutrition Model 5: Pulses & Coconut](model-07.qmd)
+8. [Nutrition Model 6: Liver, Egg & Papaya](model-08.qmd)
+9. [Nutrition Model 7: Fish, Walnut, Dates & Groundnuts](model-09.qmd)
+10. [Nutrition Model 8: Carrot, Cabbage & Cheese](model-10.qmd)
+11. [Nutrition Model 9: Pulses, Cashew Nuts, Groundnuts & Almonds](model-11.qmd)
+12. [Nutrition Model 10: Milk, Beans, Almond & Paneer](model-12.qmd)
+
+### Browse the TCCC stations
+
+Use the **TCCC** menu in the navigation bar above to open any training
+station's page, or pick one directly from the full list below:
+
+1. [Eye Injury](tccc-01.qmd)
+2. [Burns](tccc-02.qmd)
+3. [Hemostasis & Open Abdominal Injury](tccc-03.qmd)
+4. [Airway Management](tccc-04.qmd)
+5. [Open Chest Injury](tccc-05.qmd)
+6. [Hypothermia](tccc-06.qmd)
+7. [Fracture Management](tccc-07.qmd)

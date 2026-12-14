@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <title>Illustrative schematic of a vented chest seal and needle-decompression landmark — not a photograph of the museum's exhibit/mannequin</title>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="#fbfaf7" stroke="#e3ddd2" stroke-width="2"/>
+  <text x="320" y="36" text-anchor="middle" font-size="19" font-weight="700" fill="#122733">Open Chest Injury — Vented Seal, Watch for Tension Pneumothorax</text>
+
+  <!-- torso outline -->
+  <rect x="190" y="70" width="260" height="260" rx="30" fill="#ffffff" stroke="#1e4c4e" stroke-width="3"/>
+  <!-- ribs -->
+  <path d="M210 110 Q320 120 430 110" fill="none" stroke="#e3ddd2" stroke-width="3"/>
+  <path d="M210 150 Q320 160 430 150" fill="none" stroke="#e3ddd2" stroke-width="3"/>
+  <path d="M210 190 Q320 200 430 190" fill="none" stroke="#e3ddd2" stroke-width="3"/>
+  <!-- fractured rib highlight -->
+  <path d="M250 150 Q280 162 310 150" fill="none" stroke="#b2672e" stroke-width="5" stroke-dasharray="3 4"/>
+  <text x="280" y="140" text-anchor="middle" font-size="11" fill="#b2672e">fractured rib</text>
+
+  <!-- chest seal -->
+  <circle cx="370" cy="175" r="34" fill="#2f6f72" opacity="0.25" stroke="#2f6f72" stroke-width="3"/>
+  <circle cx="370" cy="175" r="6" fill="#2f6f72"/>
+  <circle cx="370" cy="175" r="6" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <text x="370" y="225" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3a4a">Vented chest seal</text>
+  <text x="370" y="241" text-anchor="middle" font-size="11" fill="#635f56">(valve lets trapped air out)</text>
+
+  <!-- needle decompression landmark -->
+  <circle cx="260" cy="110" r="5" fill="#b2672e"/>
+  <path d="M260 110 L150 95" stroke="#b2672e" stroke-width="2"/>
+  <text x="90" y="92" text-anchor="middle" font-size="11" fill="#1d3a4a">2nd ICS,</text>
+  <text x="90" y="106" text-anchor="middle" font-size="11" fill="#1d3a4a">mid-clavicular line</text>
+
+  <circle cx="440" cy="200" r="5" fill="#b2672e"/>
+  <path d="M440 200 L540 215" stroke="#b2672e" stroke-width="2"/>
+  <text x="560" y="212" text-anchor="middle" font-size="11" fill="#1d3a4a">5th ICS,</text>
+  <text x="560" y="226" text-anchor="middle" font-size="11" fill="#1d3a4a">anterior axillary line</text>
+  <text x="560" y="240" text-anchor="middle" font-size="10" fill="#635f56">(either site, if burping</text>
+  <text x="560" y="253" text-anchor="middle" font-size="10" fill="#635f56">the seal doesn't resolve it)</text>
+
+  <text x="320" y="360" text-anchor="middle" font-size="13" font-weight="600" fill="#1e4c4e">Suspect tension pneumothorax: worsening breathing, shock, no breath sounds one side</text>
+  <text x="320" y="395" text-anchor="middle" font-size="13" font-style="italic" fill="#635f56">Illustrative schematic — not a photograph of the museum's exhibit.</text>
+</svg>

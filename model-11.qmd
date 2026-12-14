@@ -1,0 +1,165 @@
+---
+title: "Nutrition Model 9: Pulses, Cashew Nuts, Groundnuts & Almonds"
+subtitle: "Plant Protein from Dal and Dry Fruits"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-nut"></i>
+<span class="icon-caption">Nutrition education model</span>
+:::
+:::
+
+::: {.food-photo-grid}
+<figure>
+<img src="images/food/cashew-nuts.jpg" alt="Photograph of a pile of raw cashew nuts, representative of the item in this tray">
+<figcaption>Cashew Nuts<span class="photo-credit">CC0, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure>
+<img src="images/food/groundnuts.jpg" alt="Photograph of a bowl of roasted peanuts, representative of the item in this tray">
+<figcaption>Groundnuts<span class="photo-credit">CC0, via Wikimedia Commons</span></figcaption>
+</figure>
+:::
+
+*Representative photographs of the items with a verified CC0 match (Wikimedia Commons). No suitable verified photo was found for pulses or almonds — the illustrative schematic below still covers the full tray.*
+
+::: {.poster-image}
+![](images/model-11.svg){fig-alt="Illustrative schematic of the Nutrition Model 9 display tray (Pulses, Cashew Nuts, Groundnuts, Almonds) — not a photograph of the museum's plastic food-replica exhibit. Museum model, Station Health Organization, SMC 2 Wing Air Force." width="55%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/model-11-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/model-11-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** Pulses, cashew nuts, groundnuts, almonds, this tray is protein-heavy.
+
+**Expert:** Yes, four everyday plant protein sources shown together.
+
+**Student:** What do pulses bring that nuts don't?
+
+**Expert:** Pulses are low-fat and high-fibre, while nuts add healthy fats along with their protein.
+
+**Student:** Are cashew, groundnut and almond interchangeable?
+
+**Expert:** Nutritionally similar, yes, all give protein, healthy fat, and minerals like magnesium and zinc.
+
+**Student:** How much of these should we eat daily?
+
+**Expert:** About thirty-five grams of nuts and seeds a day, and eighty-five grams of pulses, per ICMR-NIN's plate model.
+
+**Student:** Any cost-saving tip?
+
+**Expert:** Groundnuts are a low-cost substitute for cashew or almond, with a similar protein and healthy-fat benefit.
+
+**Student:** And the dal itself?
+
+**Expert:** Best served with rice or roti, that combination completes the amino-acid profile for full protein.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/model-11-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/model-11-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** दालें, काजू, मूंगफली, बादाम, यह ट्रे प्रोटीन से भरपूर है।
+
+**विशेषज्ञ:** हां, चार रोज़मर्रा के पौध प्रोटीन स्रोत एक साथ दिखाए गए हैं।
+
+**छात्रा:** दालें ऐसा क्या देती हैं जो मेवे नहीं देते?
+
+**विशेषज्ञ:** दालें कम वसा, उच्च फाइबर वाली हैं, जबकि मेवे अपने प्रोटीन के साथ स्वस्थ वसा भी जोड़ते हैं।
+
+**छात्रा:** क्या काजू, मूंगफली और बादाम एक-दूसरे के विकल्प हैं?
+
+**विशेषज्ञ:** पोषण की दृष्टि से हां, सभी प्रोटीन, स्वस्थ वसा, और मैग्नीशियम व ज़िंक जैसे खनिज देते हैं।
+
+**छात्रा:** हमें इनमें से कितना प्रतिदिन खाना चाहिए?
+
+**विशेषज्ञ:** आईसीएमआर-एनआईएन के थाली मॉडल के अनुसार लगभग पैंतीस ग्राम मेवे व बीज, और पचासी ग्राम दालें प्रतिदिन।
+
+**छात्रा:** कोई लागत बचाने वाला सुझाव?
+
+**विशेषज्ञ:** मूंगफली काजू या बादाम का कम लागत वाला विकल्प है, जिसमें समान प्रोटीन और स्वस्थ-वसा लाभ है।
+
+**छात्रा:** और दाल के बारे में?
+
+**विशेषज्ञ:** चावल या रोटी के साथ परोसना सबसे बेहतर है, यह संयोजन पूर्ण प्रोटीन के लिए अमीनो-अम्ल प्रोफ़ाइल पूर्ण करता है।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/model-11.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**What This Model Shows**
+
+- A display tray of **plastic replicas of pulses, cashew nuts, groundnuts and almonds** — four everyday plant protein sources shown together.
+- A teaching model only, grouping foods often eaten as dal, roasted snacks, or garnish rather than as a single dish.
+
+**Nutrition Benefits**
+
+- **Pulses** are low-fat, high-fibre and rich in protein, iron, potassium, zinc and magnesium (ICMR-NIN).
+- **Cashew nuts, groundnuts and almonds** all contain substantial protein along with healthy fats, and are commonly used nuts/oilseeds in Indian diets (ICMR-NIN).
+- Nuts and seeds in general supply minerals such as magnesium and zinc in addition to protein and fat (ICMR-NIN).
+
+**Role in a Balanced Diet**
+
+- Pulses contribute to the **85g/day pulses** target, best combined with cereals in the recommended **3:1 cereal:pulse ratio** for complete protein (ICMR-NIN).
+- Cashew, groundnut and almond count toward the **35g/day nuts & seeds** target in the 'My Plate for the Day' model.
+- Protein quality improves when pulses are eaten **with cereals, or with flesh food/eggs/milk**, since each supplies the amino acids the other is comparatively lower in (ICMR-NIN).
+
+**Enhancing Consumption**
+
+- Keep a **measured, small daily portion** of nuts, since they are energy-dense despite their health benefits.
+- Use **groundnuts as a low-cost substitute** for cashew or almond when budget is limited, while still getting a comparable protein/healthy-fat benefit.
+- Serve dal **with rice or roti** at most meals rather than as a stand-alone dish, to complete the amino-acid profile.
+
+**Sources:** [ICMR-NIN — Dietary Guidelines for Indians booklet](https://nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf) · [WHO — Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**यह मॉडल क्या दिखाता है**
+
+- यह **दालों, काजू, मूंगफली और बादाम की प्लास्टिक प्रतिकृतियों** की एक प्रदर्शन ट्रे है — चार रोज़मर्रा के पौध प्रोटीन स्रोत एक साथ दिखाए गए हैं।
+- यह केवल एक शिक्षण मॉडल है, जो उन खाद्य पदार्थों को समूहित करता है जो आमतौर पर दाल, भुने नाश्ते या गार्निश के रूप में खाए जाते हैं, एक ही व्यंजन के रूप में नहीं।
+
+**पोषण संबंधी लाभ**
+
+- **दालें** कम वसा, उच्च फाइबर वाली हैं और प्रोटीन, आयरन, पोटैशियम, ज़िंक व मैग्नीशियम से भरपूर हैं।
+- **काजू, मूंगफली और बादाम** सभी में स्वस्थ वसा के साथ पर्याप्त प्रोटीन होता है, और ये भारतीय आहार में सामान्यतः उपयोग किए जाने वाले मेवे/तिलहन हैं।
+- मेवे और बीज सामान्यतः प्रोटीन व वसा के अतिरिक्त मैग्नीशियम और ज़िंक जैसे खनिज भी देते हैं।
+
+**संतुलित आहार में भूमिका**
+
+- दालें **प्रतिदिन 85 ग्राम दाल** लक्ष्य में योगदान देती हैं, और पूर्ण प्रोटीन के लिए अनुशंसित **3:1 अनाज:दाल अनुपात** में अनाज के साथ सबसे बेहतर मिलाई जाती हैं।
+- काजू, मूंगफली और बादाम 'माई प्लेट फॉर द डे' मॉडल में **प्रतिदिन 35 ग्राम मेवे व बीज** के लक्ष्य में गिने जाते हैं।
+- जब दालों को **अनाज, या मांसाहारी खाद्य/अंडे/दूध के साथ** खाया जाता है तो प्रोटीन की गुणवत्ता बेहतर होती है, क्योंकि हर एक दूसरे में अपेक्षाकृत कम अमीनो अम्ल की पूर्ति करता है।
+
+**सेवन कैसे बढ़ाएं**
+
+- मेवों को एक **नापी हुई, थोड़ी दैनिक मात्रा** में ही रखें, क्योंकि स्वास्थ्य लाभ के बावजूद ये ऊर्जा में सघन होते हैं।
+- जब बजट सीमित हो, तो काजू या बादाम के बदले **मूंगफली को कम लागत वाले विकल्प** के रूप में उपयोग करें, फिर भी तुलनीय प्रोटीन/स्वस्थ-वसा लाभ मिलता रहेगा।
+- अमीनो-अम्ल प्रोफ़ाइल पूर्ण करने के लिए दाल को अकेले व्यंजन के बजाय अधिकांश भोजन में **चावल या रोटी के साथ** परोसें।
+
+**स्रोत:** आईसीएमआर-एनआईएन, विश्व स्वास्थ्य संगठन — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

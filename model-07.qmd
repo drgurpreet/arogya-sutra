@@ -1,0 +1,151 @@
+---
+title: "Nutrition Model 5: Pulses & Coconut"
+subtitle: "Plant Protein and a Traditional Fat Source"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-circle-half"></i>
+<span class="icon-caption">Nutrition education model</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/model-07.svg){fig-alt="Illustrative schematic of the Nutrition Model 5 display tray (Pulses, Coconut) — not a photograph of the museum's plastic food-replica exhibit. Museum model, Station Health Organization, SMC 2 Wing Air Force." width="70%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/model-07-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/model-07-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** Just pulses and coconut on this tray, why these two?
+
+**Expert:** It pairs a staple protein food with a traditional fat and flavour ingredient.
+
+**Student:** What do pulses bring here?
+
+**Expert:** Low-fat, high-fibre protein, plus iron, potassium, zinc and magnesium.
+
+**Student:** And coconut?
+
+**Expert:** It's energy-dense and flavourful, but coconut oil is actually one of the highest sources of saturated fat, like ghee.
+
+**Student:** Is coconut water the same thing then?
+
+**Expert:** No, tender coconut water is different, it's a natural source of potassium, not the saturated fat of the kernel or oil.
+
+**Student:** So how should coconut be used?
+
+**Expert:** In small, flavouring amounts, like a garnish, not as the main cooking fat.
+
+**Student:** And the pulses?
+
+**Expert:** Best eaten with rice or roti, in the recommended three-to-one cereal-to-pulse ratio.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/model-07-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/model-07-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** इस ट्रे में केवल दालें और नारियल क्यों हैं?
+
+**विशेषज्ञ:** यह एक प्रमुख प्रोटीन खाद्य को एक पारंपरिक वसा और स्वाद सामग्री के साथ जोड़ती है।
+
+**छात्रा:** दालें यहां क्या देती हैं?
+
+**विशेषज्ञ:** कम वसा, उच्च फाइबर प्रोटीन, साथ ही आयरन, पोटैशियम, ज़िंक और मैग्नीशियम।
+
+**छात्रा:** और नारियल?
+
+**विशेषज्ञ:** यह ऊर्जा-सघन और स्वादिष्ट है, पर नारियल तेल घी की तरह संतृप्त वसा के सबसे अधिक स्रोतों में से एक है।
+
+**छात्रा:** तो क्या नारियल पानी भी वैसा ही है?
+
+**विशेषज्ञ:** नहीं, नारियल पानी अलग है, यह पोटैशियम का प्राकृतिक स्रोत है, गरी या तेल की संतृप्त वसा नहीं।
+
+**छात्रा:** तो नारियल का उपयोग कैसे करना चाहिए?
+
+**विशेषज्ञ:** थोड़ी, स्वाद बढ़ाने वाली मात्रा में, जैसे गार्निश के रूप में, मुख्य खाना पकाने की वसा के रूप में नहीं।
+
+**छात्रा:** और दालें?
+
+**विशेषज्ञ:** चावल या रोटी के साथ, अनुशंसित तीन-से-एक अनाज-दाल अनुपात में, सबसे बेहतर खाई जाती हैं।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/model-07.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**What This Model Shows**
+
+- A display tray of **plastic replicas of pulses and coconut** — a smaller, two-item model pairing a staple protein food with a traditional fat/flavour ingredient.
+- A teaching model only — meant to prompt discussion of portion and frequency, not to represent actual food.
+
+**Nutrition Benefits**
+
+- **Pulses** are low-fat, high-fibre, rich plant sources of protein, iron, potassium, zinc and magnesium (ICMR-NIN).
+- **Coconut** (kernel/oil) is energy-dense and flavourful, but its oil is one of the foods with the **highest proportion of saturated fatty acids**, alongside ghee and palm oil (ICMR-NIN, Fig. 7.2).
+- **Tender coconut water** (distinct from the kernel/oil) is a natural, unsweetened source of **potassium**, alongside beans, lentils, dry fruits and bananas (ICMR-NIN).
+
+**Role in a Balanced Diet**
+
+- Pulses contribute to the **85g/day** pulses target in ICMR-NIN's 'My Plate for the Day', best eaten with cereals in a **3:1 cereal:pulse ratio** for complete protein.
+- Coconut (as oil or grated kernel) falls under the **fats & oils** group, with a daily target of only **27g** — it should be used sparingly given its high saturated-fat content, like ghee.
+- Potassium-rich foods such as tender coconut water help balance sodium intake and support healthy blood pressure (ICMR-NIN).
+
+**Enhancing Consumption**
+
+- Combine pulses **with cereals** at most meals (dal–rice, dal–roti) rather than eating either alone.
+- Use coconut in **small, flavouring amounts** (grated garnish, a little in chutney) rather than as a primary cooking fat.
+- Prefer **tender coconut water** over sugar-sweetened drinks as a natural, potassium-rich beverage.
+
+**Sources:** [ICMR-NIN — Dietary Guidelines for Indians booklet](https://nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf) · [WHO — Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**यह मॉडल क्या दिखाता है**
+
+- यह **दालों और नारियल की प्लास्टिक प्रतिकृतियों** की एक प्रदर्शन ट्रे है — एक छोटा, दो-वस्तु वाला मॉडल जो एक प्रमुख प्रोटीन खाद्य को एक पारंपरिक वसा/स्वाद सामग्री के साथ जोड़ता है।
+- यह केवल एक शिक्षण मॉडल है — जिसका उद्देश्य मात्रा और बारंबारता पर चर्चा शुरू करना है, असली भोजन दिखाना नहीं।
+
+**पोषण संबंधी लाभ**
+
+- **दालें** कम वसा, उच्च फाइबर वाली हैं और प्रोटीन, आयरन, पोटैशियम, ज़िंक व मैग्नीशियम का समृद्ध पौध-स्रोत हैं।
+- **नारियल** (गरी/तेल) ऊर्जा-सघन और स्वादिष्ट है, लेकिन इसका तेल घी और पाम तेल के साथ उन खाद्य पदार्थों में से है जिनमें **संतृप्त वसा अम्ल का अनुपात सबसे अधिक** होता है।
+- **नारियल पानी** (गरी/तेल से अलग) सेम, मसूर, मेवों और केले के साथ **पोटैशियम** का एक प्राकृतिक, बिना-चीनी स्रोत है।
+
+**संतुलित आहार में भूमिका**
+
+- दालें आईसीएमआर-एनआईएन के 'माई प्लेट फॉर द डे' में **प्रतिदिन 85 ग्राम** दाल लक्ष्य में योगदान देती हैं, और पूर्ण प्रोटीन के लिए अनाज के साथ **3:1 अनाज:दाल अनुपात** में सबसे बेहतर खाई जाती हैं।
+- नारियल (तेल या कसा हुआ गरी के रूप में) **वसा व तेल** समूह में आता है, जिसका दैनिक लक्ष्य केवल **27 ग्राम** है — घी की तरह इसकी उच्च संतृप्त-वसा मात्रा के कारण इसे सीमित मात्रा में ही उपयोग करना चाहिए।
+- नारियल पानी जैसे पोटैशियम-युक्त खाद्य पदार्थ सोडियम सेवन को संतुलित करने और स्वस्थ रक्तचाप बनाए रखने में मदद करते हैं।
+
+**सेवन कैसे बढ़ाएं**
+
+- अधिकांश भोजन में दालों को **अनाज के साथ** (दाल-चावल, दाल-रोटी) मिलाकर खाएं, अकेले नहीं।
+- नारियल का उपयोग मुख्य खाना पकाने की वसा के बजाय **थोड़ी, स्वाद बढ़ाने वाली मात्रा** में करें (कसा हुआ गार्निश, चटनी में थोड़ा-सा)।
+- चीनी-युक्त पेय पदार्थों की बजाय एक प्राकृतिक, पोटैशियम-युक्त पेय के रूप में **नारियल पानी** को प्राथमिकता दें।
+
+**स्रोत:** आईसीएमआर-एनआईएन, विश्व स्वास्थ्य संगठन — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

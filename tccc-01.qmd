@@ -1,0 +1,277 @@
+---
+title: "Eye Injury"
+subtitle: "TCCC Training Station — Rigid Shield, Not a Pressure Patch"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-eye"></i>
+<span class="icon-caption">TCCC training station</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/tccc-01.svg){fig-alt="Illustrative schematic of field eye-injury protection with a rigid eye shield — not a photograph of the museum's training mannequin. TCCC training cubicle, Station Health Organization, SMC 2 Wing Air Force." width="70%"}
+:::
+
+::: {.callout-note collapse="true" title="About this page"}
+This page documents one training station in the museum's TCCC (Tactical
+Combat Casualty Care) cubicle — a training mannequin/model simulating an eye
+injury, alongside the real kit items used to treat one. It is informational
+only; a separate, later phase will turn the TCCC cubicle into an
+interactive virtual training scenario.
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/tccc-01-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/tccc-01-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Trainee Airman:** Sir, why do we have an eye-injury station in the TCCC lab?
+
+**TCCC Instructor:** Because the wrong first move here can cost a man his sight.
+
+**Trainee Airman:** What actually causes these injuries out there?
+
+**TCCC Instructor:** Fragments, blast, and blunt trauma — more common than people think.
+
+**Trainee Airman:** What's rule number one?
+
+**TCCC Instructor:** Never put pressure on an injured eye. Ever.
+
+**Trainee Airman:** Why is pressure so dangerous?
+
+**TCCC Instructor:** It can push the eye's own contents out through the wound.
+
+**Trainee Airman:** So what do we cover it with?
+
+**TCCC Instructor:** A rigid eye shield — it never touches the globe itself.
+
+**Trainee Airman:** And if I don't have one?
+
+**TCCC Instructor:** Improvise with a clean paper or foam cup instead.
+
+**Trainee Airman:** Do I shield both eyes if only one is hurt?
+
+**TCCC Instructor:** Just the injured one — covering both makes a walking casualty a litter case.
+
+**Trainee Airman:** There's an object stuck in the eye — do I pull it out?
+
+**TCCC Instructor:** Never. Cut a hole in the shield around it instead.
+
+**Trainee Airman:** Should I still check his vision?
+
+**TCCC Instructor:** Yes — can he read print, count fingers, or just see light from dark.
+
+**Trainee Airman:** What about the antibiotic on the table?
+
+**TCCC Instructor:** Good catch — current guidance calls for a specific oral antibiotic tablet from the kit, not just any antibiotic.
+
+**Trainee Airman:** Why that specific one?
+
+**TCCC Instructor:** Even a small eye injury can get infected deep inside.
+
+**Trainee Airman:** Anything to write down?
+
+**TCCC Instructor:** Everything — the vision check, the shield, the antibiotic, all on his casualty card.
+
+**Trainee Airman:** And then?
+
+**TCCC Instructor:** Evacuate him for an eye specialist — we're only buying time here.
+
+**Trainee Airman:** Does this happen a lot in real deployments?
+
+**TCCC Instructor:** More than you'd think, and a lot of injured eyes still never get shielded in time.
+
+**Trainee Airman:** Why not, if the fix sounds simple?
+
+**TCCC Instructor:** Under fire, people panic and reach for whatever's nearest — a regular dressing, out of habit.
+
+**Trainee Airman:** What about the eye patch material here on the table?
+
+**TCCC Instructor:** That's just to secure the shield in place — it's taped on, never pressed onto the eye itself.
+
+**Trainee Airman:** So speed matters more than extra caution about moving him?
+
+**TCCC Instructor:** Exactly — get the shield on fast and keep him moving toward care.
+
+**Trainee Airman:** Shield, don't press, don't pull, document, evacuate?
+
+**TCCC Instructor:** Exactly. Say that back to yourself every time you walk past this station.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/tccc-01-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/tccc-01-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**प्रशिक्षु एयरमैन:** सर, टीसीसीसी लैब में आँख की चोट वाला स्टेशन क्यों है?
+
+**टीसीसीसी प्रशिक्षक:** क्योंकि यहाँ गलत पहला कदम किसी की आँखों की रोशनी छीन सकता है।
+
+**प्रशिक्षु एयरमैन:** ऐसी चोटें असल में किस वजह से होती हैं?
+
+**टीसीसीसी प्रशिक्षक:** छर्रे, विस्फोट, और सीधी चोट — लोग सोचते हैं उससे कहीं ज़्यादा आम हैं।
+
+**प्रशिक्षु एयरमैन:** सबसे पहला नियम क्या है?
+
+**टीसीसीसी प्रशिक्षक:** चोटिल आँख पर कभी दबाव मत डालो। कभी नहीं।
+
+**प्रशिक्षु एयरमैन:** दबाव इतना खतरनाक क्यों है?
+
+**टीसीसीसी प्रशिक्षक:** यह आँख के भीतरी हिस्से को घाव से बाहर धकेल सकता है।
+
+**प्रशिक्षु एयरमैन:** तो इसे किससे ढकें?
+
+**टीसीसीसी प्रशिक्षक:** एक सख्त आई शील्ड से, जो आँख की गोलाई को छूती ही नहीं।
+
+**प्रशिक्षु एयरमैन:** अगर मेरे पास शील्ड ना हो तो?
+
+**टीसीसीसी प्रशिक्षक:** साफ़ कागज़ या फोम का कप इस्तेमाल करो।
+
+**प्रशिक्षु एयरमैन:** अगर एक ही आँख चोटिल है तो क्या दोनों ढकें?
+
+**टीसीसीसी प्रशिक्षक:** सिर्फ चोटिल आँख — दोनों ढकने से चलने वाला घायल भी स्ट्रेचर पर चला जाता है।
+
+**प्रशिक्षु एयरमैन:** आँख में कोई चीज़ फंसी है, क्या उसे निकालूं?
+
+**टीसीसीसी प्रशिक्षक:** कभी नहीं। शील्ड में उसके लिए जगह काट दो।
+
+**प्रशिक्षु एयरमैन:** क्या मुझे फिर भी नज़र जांचनी चाहिए?
+
+**टीसीसीसी प्रशिक्षक:** हाँ — देखो वह पढ़ सकता है, उंगलियां गिन सकता है, या सिर्फ रोशनी-अंधेरा पहचान सकता है।
+
+**प्रशिक्षु एयरमैन:** मेज़ पर रखी एंटीबायोटिक का क्या?
+
+**टीसीसीसी प्रशिक्षक:** अच्छा सवाल — मौजूदा निर्देश किट की एक विशेष मुंह से ली जाने वाली एंटीबायोटिक गोली की सलाह देते हैं, सामान्य एंटीबायोटिक की नहीं।
+
+**प्रशिक्षु एयरमैन:** वही विशेष गोली क्यों?
+
+**टीसीसीसी प्रशिक्षक:** छोटी दिखने वाली आँख की चोट भी भीतर गहराई तक संक्रमित हो सकती है।
+
+**प्रशिक्षु एयरमैन:** कुछ लिखना ज़रूरी है?
+
+**टीसीसीसी प्रशिक्षक:** सब कुछ — नज़र की जांच, शील्ड, एंटीबायोटिक, सब उसके कार्ड पर।
+
+**प्रशिक्षु एयरमैन:** और फिर?
+
+**टीसीसीसी प्रशिक्षक:** आँख के विशेषज्ञ तक जल्दी पहुंचाओ, हम तो सिर्फ समय बचा रहे हैं।
+
+**प्रशिक्षु एयरमैन:** क्या असली तैनाती में ऐसा अक्सर होता है?
+
+**टीसीसीसी प्रशिक्षक:** सोचने से कहीं ज़्यादा, और बहुत सी चोटिल आँखों को समय पर शील्ड नहीं मिल पाती।
+
+**प्रशिक्षु एयरमैन:** अगर उपाय इतना आसान है तो ऐसा क्यों?
+
+**टीसीसीसी प्रशिक्षक:** गोलीबारी में लोग घबरा जाते हैं और आदतन जो भी पास हो, सामान्य ड्रेसिंग उठा लेते हैं।
+
+**प्रशिक्षु एयरमैन:** मेज़ पर रखी आई पैड सामग्री का क्या काम है?
+
+**टीसीसीसी प्रशिक्षक:** वह केवल शील्ड को जगह पर बाँधने के लिए है, टेप से — आँख पर कभी नहीं दबाई जाती।
+
+**प्रशिक्षु एयरमैन:** तो हिलाने-डुलाने की सावधानी से ज़्यादा ज़रूरी है तेज़ी?
+
+**टीसीसीसी प्रशिक्षक:** बिल्कुल — शील्ड जल्दी लगाओ और उसे इलाज की ओर बढ़ाते रहो।
+
+**प्रशिक्षु एयरमैन:** शील्ड लगाओ, दबाव मत डालो, मत निकालो, लिखो, और भेजो?
+
+**टीसीसीसी प्रशिक्षक:** बिल्कुल सही, जब भी इस स्टेशन के पास से गुज़रो, यह खुद से दोहराओ।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/tccc-01.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**The Training Station**
+
+- This station uses a training mannequin/model simulating an eye injury — **not a real patient** — paired with the actual kit items used to treat one in the field.
+- It lets trainee airmen practise recognising and immediately managing an eye injury the way they would during real Tactical Combat Casualty Care (TCCC).
+- Eye injuries in combat commonly come from fragments, blast, or blunt trauma, and mismanaging the first few minutes can cost a casualty their sight.
+
+**Treatment Items at This Station**
+
+- **Orthoptic eye patch:** a soft, padded eye covering kept at the station; for a suspected globe (eyeball) injury, current TCCC guidance instead calls for a **rigid eye shield** rather than a soft/pressure patch, since pressure on an open globe can push its contents out through the wound — worth knowing the difference.
+- **Gauze piece:** general wound-covering material kept alongside the patch.
+- **Micropore tape:** used to secure the patch/gauze in place — taped across the forehead and cheek rather than pressed onto the eye itself.
+- **Antibiotic:** a general infection-prevention item displayed at the station; current TCCC guidance for combat eye-injury infection prevention specifically calls for an **oral or IV/IM antibiotic** (400 mg moxifloxacin, from the Combat Wound Medication Pack).
+
+**Recognize It**
+
+- Pain, blurred or lost vision, a visible laceration, blood in the front of the eye, an irregular pupil, or a visible foreign body/impaled object.
+- Do a rapid field visual-acuity check and record it — reading print, counting fingers, detecting hand motion, or telling light from dark — **without** forcing a swollen eye open.
+
+**Field Management Steps (per TCCC Guidelines)**
+
+- Cover the injured eye with a **rigid eye shield** — never a pressure patch or dressing directly on the eye; pressure can push the eye's own contents out through the wound and cause permanent vision loss.
+- Shield **only the injured eye** unless both eyes are clearly injured — covering both turns an otherwise walking casualty into one needing a litter.
+- If an object is impaled in the eye, **do not remove it** — cut a hole in the shield so it fits through, or use an improvised shield (even a paper or foam cup) if a standard one can't be fitted.
+- Give the Combat Wound Medication Pack's oral antibiotic (400 mg moxifloxacin) if the casualty can swallow; IV/IM antibiotics if they cannot.
+- Document every finding and action, including the visual-acuity result, on the casualty card, and evacuate for ophthalmology review.
+
+**Common Errors to Avoid**
+
+- Applying a pressure dressing or taping gauze directly against the globe.
+- Trying to remove an impaled object, or forcing a swollen eye open to "check" vision.
+- Treating a minor-looking eye injury as low priority — infection or an occult globe rupture can still cause blindness.
+
+**Sources:** [TCCC Guidelines — Module: Eye Injuries](https://tccc.org.ua/en/guide/module-14-eye-injuries-cmc) · [NAEMT — Tactical Combat Casualty Care](https://www.naemt.org/education/naemt-tccc)
+
+This page is informational and for training-familiarisation purposes; it is
+not a substitute for current CoTCCC Guidelines for Medical Personnel or
+qualified medical training.
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**प्रशिक्षण स्टेशन**
+
+- इस स्टेशन में आँख की चोट को दर्शाने वाला एक प्रशिक्षण मॉडल/मैनिकिन है — **असली रोगी नहीं** — साथ में वे असली उपचार सामग्री भी हैं जो मैदान में उपयोग होती हैं।
+- यह प्रशिक्षु एयरमैन को वास्तविक टीसीसीसी (टैक्टिकल कॉम्बैट कैज़ुअल्टी केयर) की तरह आँख की चोट को पहचानने और तुरंत संभालने का अभ्यास करने देता है।
+- युद्ध क्षेत्र में आँख की चोटें अक्सर छर्रों, विस्फोट, या सीधी चोट से होती हैं, और शुरुआती मिनटों में गलती करने से रोशनी जा सकती है।
+
+**इस स्टेशन पर उपचार सामग्री**
+
+- **ऑर्थोप्टिक आई पैड:** स्टेशन पर रखी एक नरम, गद्देदार आँख ढकने वाली सामग्री; संदिग्ध नेत्रगोलक (ग्लोब) चोट के लिए मौजूदा टीसीसीसी निर्देश नरम/दबाव वाले पैड की बजाय एक **सख्त आई शील्ड** की सलाह देते हैं, क्योंकि खुले नेत्रगोलक पर दबाव उसकी भीतरी सामग्री को घाव से बाहर धकेल सकता है — यह अंतर जानना ज़रूरी है।
+- **गॉज़ पीस:** पैड के साथ रखी गई सामान्य घाव-ढकने की सामग्री।
+- **माइक्रोपोर टेप:** पैड/गॉज़ को जगह पर बाँधने के लिए उपयोग होता है — माथे और गाल पर टेप किया जाता है, आँख पर सीधे दबाया नहीं जाता।
+- **एंटीबायोटिक:** स्टेशन पर प्रदर्शित एक सामान्य संक्रमण-रोकथाम सामग्री; युद्ध-क्षेत्र में आँख की चोट के संक्रमण-रोकथाम हेतु मौजूदा टीसीसीसी निर्देश विशेष रूप से **मुंह से या नस/मांसपेशी में दी जाने वाली एंटीबायोटिक** (कॉम्बैट वुंड मेडिकेशन पैक से 400 मि.ग्रा. मोक्सीफ्लॉक्सासिन) की सलाह देते हैं।
+
+**पहचानें**
+
+- दर्द, धुंधली या खोई हुई नज़र, दिखता हुआ कटाव, आँख के सामने खून, असामान्य पुतली, या फंसी हुई कोई बाहरी वस्तु।
+- एक त्वरित फील्ड दृष्टि-जांच करें और उसे दर्ज करें — पढ़ना, उंगलियां गिनना, हाथ की हरकत पहचानना, या केवल रोशनी-अंधेरा बताना — सूजी हुई आँख को ज़बरदस्ती **न** खोलें।
+
+**फील्ड प्रबंधन के चरण (टीसीसीसी निर्देशों के अनुसार)**
+
+- चोटिल आँख को **सख्त आई शील्ड** से ढकें — कभी भी सीधे दबाव वाली ड्रेसिंग से नहीं; दबाव आँख के भीतरी हिस्से को घाव से बाहर धकेल सकता है और स्थायी रूप से रोशनी छीन सकता है।
+- केवल **चोटिल आँख** को ढकें, जब तक दोनों आँखें स्पष्ट रूप से चोटिल न हों — दोनों ढकने से चलने वाला घायल भी स्ट्रेचर पर चला जाता है।
+- यदि आँख में कोई वस्तु फंसी है, तो उसे **न निकालें** — शील्ड में उसके लिए जगह काटें, या मानक शील्ड न होने पर कोई सुधारी हुई शील्ड (कागज़ या फोम का कप भी) उपयोग करें।
+- कॉम्बैट वुंड मेडिकेशन पैक की मुंह से ली जाने वाली एंटीबायोटिक (400 मि.ग्रा. मोक्सीफ्लॉक्सासिन) दें यदि घायल निगल सकता हो; न निगल पाने पर नस/मांसपेशी में।
+- हर जांच और कार्रवाई को, दृष्टि-जांच सहित, कैज़ुअल्टी कार्ड पर दर्ज करें, और नेत्र-विशेषज्ञ के पास भेजें।
+
+**सामान्य गलतियाँ जिनसे बचें**
+
+- आँख पर सीधे दबाव वाली ड्रेसिंग या गॉज़ लगाना।
+- फंसी वस्तु को निकालने की कोशिश करना, या नज़र जांचने के लिए सूजी हुई आँख को ज़बरदस्ती खोलना।
+- मामूली दिखने वाली आँख की चोट को कम गंभीर मान लेना — संक्रमण या छिपा हुआ आँख का फटना भी अंधापन दे सकता है।
+
+**स्रोत:** टीसीसीसी निर्देश, नाएम्ट (NAEMT) — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

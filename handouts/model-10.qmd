@@ -1,0 +1,60 @@
+---
+title: "Nutrition Model 8: Carrot, Cabbage & Cheese"
+subtitle: "Vegetables and Dairy Fat in Moderation"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+A display tray of plastic replicas of carrot, cabbage and cheese — two vitamin-rich vegetables alongside a full-fat dairy product. A teaching model only, meant to prompt discussion of vegetable intake and of how much full-fat dairy to include.
+
+**Nutrition Benefits**
+Carrot is a deep-orange vegetable rich in beta-carotene, which the body converts to vitamin A (ICMR-NIN). Cabbage is a low-calorie, fibre-rich vegetable that also provides vitamin C. Cheese provides calcium and protein, but is also a full-fat dairy product — ICMR-NIN specifically lists full-fat dairy, including cheese, among dietary sources of saturated fat.
+
+**Role in a Balanced Diet**
+Carrot and cabbage count toward the 400g/day vegetables target in ICMR-NIN's 'My Plate for the Day', within the guidance that vegetables/fruits/GLV/tubers form essentially half the plate. Milk products including cheese fall under the dairy group, with milk/curd set at 300ml/day in the plate model — cheese, being full-fat, should be an occasional addition rather than the main dairy source. This connects to the museum's hypertension-related posters: potassium-rich vegetables help balance sodium, while high-fat, high-salt dairy products like cheese are best limited.
+
+**Enhancing Consumption**
+Prefer low-fat milk or curd on most days, keeping cheese as an occasional flavour addition rather than a daily staple. Cook cabbage lightly or serve raw as salad, and eat carrot raw or lightly cooked, to preserve heat-sensitive vitamin C. Use grated cheese sparingly as a garnish rather than as a primary ingredient, given its saturated-fat content.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह गाजर, पत्तागोभी और चीज़ की प्लास्टिक प्रतिकृतियों की एक प्रदर्शन ट्रे है — दो विटामिन-युक्त सब्ज़ियों के साथ एक पूर्ण-वसा डेयरी उत्पाद। यह केवल एक शिक्षण मॉडल है, जिसका उद्देश्य सब्ज़ियों के सेवन और कितनी पूर्ण-वसा डेयरी शामिल करनी चाहिए, इस पर चर्चा शुरू करना है।
+
+**पोषण संबंधी लाभ**
+गाजर गहरे नारंगी रंग की सब्ज़ी है जिसमें बीटा-कैरोटीन भरपूर होता है, जिसे शरीर विटामिन ए में बदल देता है। पत्तागोभी कम कैलोरी वाली, फाइबर-युक्त सब्ज़ी है जो विटामिन सी भी देती है। चीज़ कैल्शियम और प्रोटीन देता है, लेकिन यह एक पूर्ण-वसा डेयरी उत्पाद भी है — आईसीएमआर-एनआईएन विशेष रूप से चीज़ सहित पूर्ण-वसा डेयरी को संतृप्त वसा के आहार-स्रोतों में गिनता है।
+
+**संतुलित आहार में भूमिका**
+गाजर और पत्तागोभी आईसीएमआर-एनआईएन के 'माई प्लेट फॉर द डे' में प्रतिदिन 400 ग्राम सब्ज़ियों के लक्ष्य में गिने जाते हैं, इस मार्गदर्शन के भीतर कि सब्ज़ियां/फल/हरी पत्तेदार सब्ज़ियां/कंद थाली का लगभग आधा हिस्सा बनाते हैं। चीज़ सहित दूध उत्पाद डेयरी समूह में आते हैं, जिसमें थाली मॉडल में दूध/दही 300 मिली प्रतिदिन निर्धारित है — पूर्ण-वसा होने के कारण चीज़ को मुख्य डेयरी स्रोत के बजाय कभी-कभार जोड़ा जाना चाहिए। यह संग्रहालय के उच्च-रक्तचाप संबंधी पोस्टरों से जुड़ता है: पोटैशियम-युक्त सब्ज़ियां सोडियम को संतुलित करने में मदद करती हैं, जबकि चीज़ जैसे उच्च-वसा, उच्च-नमक डेयरी उत्पादों को सीमित रखना बेहतर है।
+
+**सेवन कैसे बढ़ाएं**
+अधिकांश दिनों में कम वसा वाले दूध या दही को प्राथमिकता दें, और चीज़ को रोज़ाना के मुख्य आहार के बजाय कभी-कभार स्वाद बढ़ाने के लिए रखें। गर्मी-संवेदनशील विटामिन सी सुरक्षित रखने के लिए पत्तागोभी को हल्का पकाएं या कच्चा सलाद के रूप में परोसें, और गाजर को कच्चा या हल्का पकाकर खाएं। चीज़ की संतृप्त-वसा मात्रा को देखते हुए इसे मुख्य सामग्री के बजाय गार्निश के रूप में थोड़ी मात्रा में कसा हुआ उपयोग करें।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- ICMR-NIN — Dietary Guidelines for Indians, 2024. <https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf>
+- ICMR-NIN — Dietary Guidelines for Indians booklet. <https://nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf>
+- WHO — Healthy diet. <https://www.who.int/news-room/fact-sheets/detail/healthy-diet>
+
+*Prepared for the Arogya Sutra museum resource page. Not a substitute for official dietary guidance.*

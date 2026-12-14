@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Helvetica, Arial, sans-serif">
+  <title>Illustrative Rule-of-Nines burn-area diagram — not a photograph of the museum's exhibit/mannequin</title>
+  <rect x="0" y="0" width="640" height="440" rx="10" fill="#fbfaf7" stroke="#e3ddd2" stroke-width="2"/>
+  <text x="320" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#122733">Burns — Rule of Nines (%TBSA, adult)</text>
+
+  <!-- simple body outline, front view -->
+  <circle cx="320" cy="85" r="30" fill="#ffffff" stroke="#1e4c4e" stroke-width="3"/>
+  <text x="320" y="90" text-anchor="middle" font-size="13" fill="#1d3a4a">9%</text>
+
+  <rect x="265" y="118" width="110" height="120" rx="10" fill="#ffffff" stroke="#1e4c4e" stroke-width="3"/>
+  <text x="320" y="170" text-anchor="middle" font-size="13" fill="#1d3a4a">Front trunk</text>
+  <text x="320" y="190" text-anchor="middle" font-size="13" fill="#1d3a4a">18%</text>
+
+  <!-- arms -->
+  <rect x="195" y="120" width="55" height="150" rx="10" fill="#ffffff" stroke="#1e4c4e" stroke-width="3"/>
+  <text x="222" y="190" text-anchor="middle" font-size="13" fill="#1d3a4a">Arm</text>
+  <text x="222" y="208" text-anchor="middle" font-size="13" fill="#1d3a4a">9%</text>
+
+  <rect x="390" y="120" width="55" height="150" rx="10" fill="#ffffff" stroke="#1e4c4e" stroke-width="3"/>
+  <text x="417" y="190" text-anchor="middle" font-size="13" fill="#1d3a4a">Arm</text>
+  <text x="417" y="208" text-anchor="middle" font-size="13" fill="#1d3a4a">9%</text>
+
+  <!-- groin -->
+  <rect x="300" y="238" width="40" height="22" fill="#b2672e" opacity="0.3" stroke="#b2672e" stroke-width="2"/>
+  <text x="320" y="284" text-anchor="middle" font-size="12" fill="#1d3a4a">groin 1%</text>
+
+  <!-- legs -->
+  <rect x="270" y="262" width="55" height="160" rx="10" fill="#ffffff" stroke="#1e4c4e" stroke-width="3"/>
+  <text x="297" y="340" text-anchor="middle" font-size="13" fill="#1d3a4a">Leg</text>
+  <text x="297" y="358" text-anchor="middle" font-size="13" fill="#1d3a4a">18%</text>
+
+  <rect x="315" y="262" width="55" height="160" rx="10" fill="#ffffff" stroke="#1e4c4e" stroke-width="3"/>
+  <text x="342" y="340" text-anchor="middle" font-size="13" fill="#1d3a4a">Leg</text>
+  <text x="342" y="358" text-anchor="middle" font-size="13" fill="#1d3a4a">18%</text>
+
+  <!-- burn highlight patch example -->
+  <circle cx="417" cy="170" r="22" fill="#b2672e" opacity="0.55"/>
+
+  <text x="500" y="150" font-size="13" fill="#635f56">Back of trunk: 18%</text>
+  <text x="500" y="172" font-size="13" fill="#635f56">(not shown, mirrors front)</text>
+  <text x="500" y="210" font-size="13" fill="#b2672e">Shaded area = example</text>
+  <text x="500" y="230" font-size="13" fill="#b2672e">burn being estimated</text>
+
+  <text x="320" y="405" text-anchor="middle" font-size="13" font-style="italic" fill="#635f56">Illustrative diagram — not a photograph of the museum's exhibit.</text>
+</svg>

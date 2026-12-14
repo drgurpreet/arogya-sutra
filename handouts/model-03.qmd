@@ -1,0 +1,60 @@
+---
+title: "Nutrition Model 1: Papaya, Mango, Tomato & Orange"
+subtitle: "Fruits & Vitamin-Rich Vegetables"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+A display tray of four plastic fruit/vegetable replicas — papaya, mango, tomato and orange — used to teach which everyday foods supply key vitamins and antioxidants. These are teaching replicas, not real food; the model is meant to help visitors recognise and recall these foods, not to be eaten.
+
+**Nutrition Benefits**
+Papaya and mango are deep-yellow/orange fruits rich in carotenoids — plant pigments the body converts into vitamin A, important for vision and immunity (ICMR-NIN). Tomato supplies vitamin C and lycopene, the red pigment antioxidant; orange (a citrus fruit) is also a leading source of vitamin C (ICMR-NIN). Vitamin C from citrus fruits and tomatoes also improves the body's absorption of iron from plant foods such as pulses and green leafy vegetables (ICMR-NIN). All four foods count toward WHO's recommendation of at least 400g (5 portions) of fruit and vegetables a day for protection against heart disease, stroke and some cancers.
+
+**Role in a Balanced Diet**
+ICMR-NIN's 'My Plate for the Day' recommends 400g vegetables (incl. green leafy vegetables) + 100g fruit daily in a 2000 Kcal diet — vegetables, fruits, green leafy vegetables, tubers and roots should together form essentially half the plate. The guideline specifically says to prefer fresh fruits and avoid juices — matching papaya, mango and orange being modelled here as whole fruits. This builds on the museum's Vegetarian Balanced Diet for Women poster, which uses the same portion-based approach to a balanced plate.
+
+**Enhancing Consumption**
+Choose seasonal, locally grown papaya, mango, tomato and orange — fresher, cheaper, and less likely to lose vitamin C in storage. Eat tomato and orange as whole fruit/salad rather than juice, which keeps the fibre and avoids added sugar. Pair a vitamin-C food (tomato, orange) with an iron-rich meal (dal, green leafy vegetables) in the same sitting to boost iron absorption (ICMR-NIN).
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह चार प्लास्टिक फल/सब्ज़ी प्रतिकृतियों — पपीता, आम, टमाटर और संतरा — की एक प्रदर्शन ट्रे है, जो यह सिखाती है कि रोज़मर्रा के कौन-से खाद्य पदार्थ मुख्य विटामिन और एंटीऑक्सीडेंट देते हैं। ये शिक्षण प्रतिकृतियां हैं, असली भोजन नहीं; मॉडल का उद्देश्य दर्शकों को इन खाद्य पदार्थों को पहचानने और याद रखने में मदद करना है, न कि इन्हें खाना।
+
+**पोषण संबंधी लाभ**
+पपीता और आम गहरे पीले/नारंगी रंग के फल हैं जिनमें कैरोटिनॉयड भरपूर होते हैं — पौधों के ये रंगद्रव्य शरीर में विटामिन ए में बदल जाते हैं, जो दृष्टि और रोग-प्रतिरोधक क्षमता के लिए ज़रूरी है। टमाटर में विटामिन सी और लाइकोपीन (लाल रंगद्रव्य एंटीऑक्सीडेंट) होता है; संतरा (खट्टे फल) भी विटामिन सी का एक प्रमुख स्रोत है। खट्टे फलों और टमाटर से मिलने वाला विटामिन सी दाल और हरी पत्तेदार सब्ज़ियों जैसे पौध-खाद्य पदार्थों से आयरन के अवशोषण को बेहतर बनाता है। ये चारों खाद्य पदार्थ विश्व स्वास्थ्य संगठन की सिफारिश — प्रतिदिन कम-से-कम 400 ग्राम (5 हिस्से) फल और सब्ज़ियां — में गिने जाते हैं, जो हृदय रोग, स्ट्रोक और कुछ कैंसर से सुरक्षा देते हैं।
+
+**संतुलित आहार में भूमिका**
+आईसीएमआर-एनआईएन का 'माई प्लेट फॉर द डे' 2000 किलोकैलोरी आहार में प्रतिदिन 400 ग्राम सब्ज़ियां (हरी पत्तेदार सहित) + 100 ग्राम फल की सिफारिश करता है — सब्ज़ियां, फल, हरी पत्तेदार सब्ज़ियां, कंद और जड़ें मिलकर थाली का लगभग आधा हिस्सा बनाने चाहिए। दिशानिर्देश स्पष्ट रूप से कहता है कि ताज़े फल प्राथमिकता दें और जूस से बचें — यही कारण है कि यहां पपीता, आम और संतरा साबुत फलों के रूप में दिखाए गए हैं। यह संग्रहालय के महिलाओं के लिए संतुलित शाकाहारी आहार पोस्टर से जुड़ता है, जो संतुलित थाली के लिए इसी हिस्सा-आधारित तरीके का उपयोग करता है।
+
+**सेवन कैसे बढ़ाएं**
+मौसमी और स्थानीय रूप से उगाए गए पपीता, आम, टमाटर और संतरा चुनें — ये ताज़े, सस्ते होते हैं और भंडारण में विटामिन सी कम नष्ट होता है। टमाटर और संतरे को जूस की बजाय साबुत फल/सलाद के रूप में खाएं, जिससे फाइबर बना रहे और अतिरिक्त चीनी से बचा जा सके। आयरन अवशोषण बढ़ाने के लिए विटामिन-सी युक्त खाद्य पदार्थ (टमाटर, संतरा) को आयरन-युक्त भोजन (दाल, हरी पत्तेदार सब्ज़ियां) के साथ एक ही समय पर खाएं।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- ICMR-NIN — Dietary Guidelines for Indians, 2024. <https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf>
+- ICMR-NIN — Dietary Guidelines for Indians booklet. <https://nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf>
+- WHO — Healthy diet. <https://www.who.int/news-room/fact-sheets/detail/healthy-diet>
+
+*Prepared for the Arogya Sutra museum resource page. Not a substitute for official dietary guidance.*

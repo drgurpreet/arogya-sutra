@@ -1,0 +1,162 @@
+---
+title: "Nutrition Model 10: Milk, Beans, Almond & Paneer"
+subtitle: "Calcium and Protein for Growing Children"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-cup-straw"></i>
+<span class="icon-caption">Nutrition education model</span>
+:::
+:::
+
+::: {.food-photo-grid}
+<figure>
+<img src="images/food/milk.jpg" alt="Photograph of glass milk bottles, representative of the item in this tray">
+<figcaption>Milk<span class="photo-credit">Public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+:::
+
+*A verified public-domain photograph was found only for milk. No suitable verified photo was found for beans, almond, or paneer — the illustrative schematic below still covers the full tray.*
+
+::: {.poster-image}
+![](images/model-12.svg){fig-alt="Illustrative schematic of the Nutrition Model 10 display tray (Milk, Beans, Almond, Paneer) — not a photograph of the museum's plastic food-replica exhibit. Museum model, Station Health Organization, SMC 2 Wing Air Force." width="55%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/model-12-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/model-12-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** Milk, beans, almond, paneer, who is this tray mainly for?
+
+**Expert:** Children and adolescents especially, it's about calcium and protein for growth.
+
+**Student:** Why milk specifically?
+
+**Expert:** It's rich in calcium and good-quality protein, and ICMR-NIN sets about three hundred millilitres a day.
+
+**Student:** And paneer?
+
+**Expert:** ICMR-NIN names paneer, along with Bengal gram and tofu, as a good protein source, especially valued for older children.
+
+**Student:** What do beans and almond add?
+
+**Expert:** Beans are a low-fat, high-fibre plant protein, almond adds healthy fat and minerals too.
+
+**Student:** Why does this age group need so much calcium?
+
+**Expert:** They're building peak bone mass, which is why adequate daily milk matters so much at this stage.
+
+**Student:** Any affordable tip here?
+
+**Expert:** Home-made paneer or curd is a lower-cost, lower-salt alternative to many processed dairy products.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/model-12-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/model-12-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** दूध, सेम, बादाम, पनीर, यह ट्रे मुख्यतः किसके लिए है?
+
+**विशेषज्ञ:** विशेष रूप से बच्चों और किशोरों के लिए, यह वृद्धि के लिए कैल्शियम और प्रोटीन के बारे में है।
+
+**छात्रा:** दूध विशेष रूप से क्यों?
+
+**विशेषज्ञ:** यह कैल्शियम और अच्छी गुणवत्ता के प्रोटीन से भरपूर है, और आईसीएमआर-एनआईएन लगभग तीन सौ मिलीलीटर प्रतिदिन निर्धारित करता है।
+
+**छात्रा:** और पनीर?
+
+**विशेषज्ञ:** आईसीएमआर-एनआईएन चने और टोफू के साथ पनीर को भी अच्छे प्रोटीन स्रोत के रूप में बताता है, विशेष रूप से बड़े बच्चों के लिए महत्वपूर्ण।
+
+**छात्रा:** सेम और बादाम क्या जोड़ते हैं?
+
+**विशेषज्ञ:** सेम कम वसा, उच्च फाइबर वाला पौध प्रोटीन है, बादाम स्वस्थ वसा और खनिज भी जोड़ता है।
+
+**छात्रा:** इस आयु-वर्ग को इतना कैल्शियम क्यों चाहिए?
+
+**विशेषज्ञ:** वे शिखर अस्थि-द्रव्यमान बना रहे होते हैं, इसीलिए इस चरण में पर्याप्त दैनिक दूध इतना महत्वपूर्ण है।
+
+**छात्रा:** यहां कोई किफ़ायती सुझाव?
+
+**विशेषज्ञ:** घर का बना पनीर या दही कई प्रसंस्कृत डेयरी उत्पादों की तुलना में कम लागत, कम नमक वाला विकल्प है।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/model-12.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**What This Model Shows**
+
+- A display tray of **plastic replicas of milk, beans, almond and paneer** — a dairy-and-protein grouping with special relevance for children and adolescents.
+- A teaching model only, meant to show complementary sources of calcium and protein side by side.
+
+**Nutrition Benefits**
+
+- **Milk** is rich in calcium and provides good-quality protein (ICMR-NIN).
+- **Beans** (a pulse/legume) are a low-fat, high-fibre source of plant protein, iron, potassium, zinc and magnesium (ICMR-NIN).
+- **Almond** contains substantial protein along with healthy fats and minerals.
+- **Paneer**, along with Bengal gram and tofu, is specifically named by ICMR-NIN as a good source of protein — particularly valued for **older children and adolescents**, who need both quality protein and calcium for growth.
+
+**Role in a Balanced Diet**
+
+- ICMR-NIN's 'My Plate for the Day' sets **milk/curd at 300ml/day** (≈11% of energy) in a 2000 Kcal diet, alongside the 85g/day pulses target that beans contribute to.
+- Older children and adolescents are specifically advised to consume **adequate milk** to fulfil high calcium requirements and achieve optimal peak bone mass, alongside protein-rich foods like paneer and nuts (ICMR-NIN).
+- Almonds count toward the **35g/day nuts & seeds** share of the daily plate.
+
+**Enhancing Consumption**
+
+- Ensure children and adolescents get **regular daily milk or curd**, since this life stage has unusually high calcium needs for peak bone mass (ICMR-NIN).
+- **Home-made paneer or curd** is a lower-cost, lower-salt alternative to many commercially processed dairy products.
+- Combine beans **with cereals** (rice/roti) at meals to complete the amino-acid profile, as with other pulses.
+
+**Sources:** [ICMR-NIN — Dietary Guidelines for Indians booklet](https://nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf) · [WHO — Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**यह मॉडल क्या दिखाता है**
+
+- यह **दूध, सेम/फलियों, बादाम और पनीर की प्लास्टिक प्रतिकृतियों** की एक प्रदर्शन ट्रे है — एक डेयरी-और-प्रोटीन समूह जो बच्चों व किशोरों के लिए विशेष रूप से प्रासंगिक है।
+- यह केवल एक शिक्षण मॉडल है, जिसका उद्देश्य कैल्शियम और प्रोटीन के पूरक स्रोतों को साथ-साथ दिखाना है।
+
+**पोषण संबंधी लाभ**
+
+- **दूध** कैल्शियम से भरपूर है और अच्छी गुणवत्ता का प्रोटीन देता है।
+- **सेम/फलियां** (एक दाल/फली) कम वसा, उच्च फाइबर वाला पौध प्रोटीन, आयरन, पोटैशियम, ज़िंक और मैग्नीशियम का स्रोत है।
+- **बादाम** में स्वस्थ वसा और खनिजों के साथ पर्याप्त प्रोटीन होता है।
+- **पनीर**, चने और टोफू के साथ, आईसीएमआर-एनआईएन द्वारा विशेष रूप से प्रोटीन के अच्छे स्रोत के रूप में बताया गया है — विशेष रूप से **बड़े बच्चों और किशोरों** के लिए महत्वपूर्ण, जिन्हें वृद्धि के लिए गुणवत्तापूर्ण प्रोटीन और कैल्शियम दोनों चाहिए।
+
+**संतुलित आहार में भूमिका**
+
+- आईसीएमआर-एनआईएन का 'माई प्लेट फॉर द डे' 2000 किलोकैलोरी आहार में **दूध/दही को प्रतिदिन 300 मिली** (लगभग 11% ऊर्जा) निर्धारित करता है, साथ ही उस 85 ग्राम प्रतिदिन दाल लक्ष्य के साथ जिसमें सेम का योगदान है।
+- बड़े बच्चों और किशोरों को विशेष रूप से उच्च कैल्शियम आवश्यकताओं को पूरा करने और इष्टतम शिखर अस्थि-द्रव्यमान प्राप्त करने के लिए **पर्याप्त दूध** लेने की सलाह दी जाती है, साथ ही पनीर और मेवों जैसे प्रोटीन-युक्त खाद्य पदार्थ भी।
+- बादाम दैनिक थाली के **प्रतिदिन 35 ग्राम मेवे व बीज** हिस्से में गिना जाता है।
+
+**सेवन कैसे बढ़ाएं**
+
+- बच्चों और किशोरों को **नियमित दैनिक दूध या दही** मिलना सुनिश्चित करें, क्योंकि इस जीवन-चरण में शिखर अस्थि-द्रव्यमान के लिए असामान्य रूप से अधिक कैल्शियम आवश्यकता होती है।
+- **घर का बना पनीर या दही** कई व्यावसायिक रूप से प्रसंस्कृत डेयरी उत्पादों की तुलना में कम लागत, कम नमक वाला विकल्प है।
+- अन्य दालों की तरह, अमीनो-अम्ल प्रोफ़ाइल पूर्ण करने के लिए भोजन में सेम को **अनाज के साथ** (चावल/रोटी) मिलाएं।
+
+**स्रोत:** आईसीएमआर-एनआईएन, विश्व स्वास्थ्य संगठन — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

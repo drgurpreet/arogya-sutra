@@ -1,0 +1,160 @@
+---
+title: "Nutrition Model 4: Green Peas, Legumes, Pulses & Eggs"
+subtitle: "Plant and Animal Protein Together"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-egg"></i>
+<span class="icon-caption">Nutrition education model</span>
+:::
+:::
+
+::: {.food-photo-grid}
+<figure>
+<img src="images/food/eggs.jpg" alt="Historical photograph of eggs being collected in a hen house, representative of the item in this tray">
+<figcaption>Eggs<span class="photo-credit">Public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+:::
+
+*A verified public-domain photograph was found only for eggs. No suitable verified photo was found for green peas, legumes, or pulses — the illustrative schematic below still covers the full tray.*
+
+::: {.poster-image}
+![](images/model-06.svg){fig-alt="Illustrative schematic of the Nutrition Model 4 display tray (Green Peas, Legumes, Pulses, Eggs) — not a photograph of the museum's plastic food-replica exhibit. Museum model, Station Health Organization, SMC 2 Wing Air Force." width="55%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/model-06-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/model-06-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** Green peas, legumes, pulses, eggs, why group these together?
+
+**Expert:** They're the museum's main protein tray, mixing plant and animal sources.
+
+**Student:** What's special about pulses for protein?
+
+**Expert:** They're low-fat, high-fibre, and rich in iron, potassium, zinc and magnesium.
+
+**Student:** And eggs?
+
+**Expert:** A complete protein with all nine essential amino acids, plus B12 and well-absorbed iron.
+
+**Student:** Why eat dal with rice or roti then?
+
+**Expert:** Cereals and pulses are weak in different amino acids, combining them in a three-to-one ratio completes the protein.
+
+**Student:** How much pulses should we eat a day?
+
+**Expert:** About eighty-five grams in a vegetarian two-thousand-calorie diet, per ICMR-NIN's plate model.
+
+**Student:** Any simple way to boost this at home?
+
+**Expert:** Sprouting pulses before cooking, and adding a boiled egg where that's acceptable, both help easily.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/model-06-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/model-06-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** हरी मटर, फलियां, दालें, अंडे, इन्हें एक साथ क्यों रखा गया है?
+
+**विशेषज्ञ:** यह संग्रहालय की मुख्य प्रोटीन ट्रे है, जो पौध और पशु दोनों स्रोतों को मिलाती है।
+
+**छात्रा:** दालों में प्रोटीन के लिए क्या खास है?
+
+**विशेषज्ञ:** ये कम वसा, उच्च फाइबर वाली हैं, और आयरन, पोटैशियम, ज़िंक व मैग्नीशियम से भरपूर हैं।
+
+**छात्रा:** और अंडे?
+
+**विशेषज्ञ:** नौ आवश्यक अमीनो अम्ल युक्त एक पूर्ण प्रोटीन, साथ ही बी12 और सरलता से अवशोषित होने वाला आयरन।
+
+**छात्रा:** तो दाल को चावल या रोटी के साथ क्यों खाया जाता है?
+
+**विशेषज्ञ:** अनाज और दालों में अलग-अलग अमीनो अम्ल कम होते हैं, तीन-से-एक अनुपात में मिलाने से प्रोटीन पूर्ण हो जाता है।
+
+**छात्रा:** हमें एक दिन में कितनी दाल खानी चाहिए?
+
+**विशेषज्ञ:** आईसीएमआर-एनआईएन के थाली मॉडल के अनुसार शाकाहारी दो हज़ार कैलोरी आहार में लगभग पचासी ग्राम।
+
+**छात्रा:** घर पर इसे बढ़ाने का कोई सरल तरीका?
+
+**विशेषज्ञ:** पकाने से पहले दालों को अंकुरित करना, और जहां स्वीकार्य हो वहां उबला अंडा जोड़ना, दोनों आसानी से मदद करते हैं।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/model-06.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**What This Model Shows**
+
+- A display tray of **plastic replicas of green peas, legumes, pulses and eggs** — the museum's main protein-group model, combining plant and animal sources.
+- A teaching model, grouping foods by their shared role as protein sources rather than by how they are cooked.
+
+**Nutrition Benefits**
+
+- **Pulses, legumes and green peas** (lentils, green gram, horse gram, black gram, chickpeas, kidney beans, cowpeas, soyabean) are rich plant sources of protein, and are low-fat, high-fibre foods that also supply **iron, potassium, zinc and magnesium** (ICMR-NIN).
+- **Eggs** provide **complete, high-quality protein** containing all nine essential amino acids, plus vitamin B12 and well-absorbed iron (ICMR-NIN).
+- Pulses are higher in **lysine** but lower in methionine/cysteine than cereals — the reverse of cereals — so combining the two completes the amino-acid profile (ICMR-NIN).
+
+**Role in a Balanced Diet**
+
+- ICMR-NIN's 'My Plate for the Day' allots **85g/day of pulses** (≈14% of energy) in a vegetarian 2000 Kcal diet, or **55g pulses + 70g eggs/meat/poultry/fish** in a non-vegetarian version.
+- The recommended **cereal : pulse ratio is 3 : 1** by raw weight, so that the amino-acid profiles complement each other for complete protein (ICMR-NIN) — e.g. dal with rice or roti.
+- For non-vegetarians, **30g of pulses may be substituted with egg or meat** on a given day (ICMR-NIN).
+
+**Enhancing Consumption**
+
+- Always serve pulses **with a cereal** (dal–roti, dal–chawal) in the same meal, as the 3:1 ratio recommends, to get complete protein.
+- **Sprouting** pulses and green gram before cooking can improve nutrient availability and is a simple, affordable home technique.
+- A **boiled egg** is a simple, affordable, high-quality protein add-on where eggs are acceptable and accessible.
+
+**Sources:** [ICMR-NIN — Dietary Guidelines for Indians booklet](https://nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf) · [WHO — Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**यह मॉडल क्या दिखाता है**
+
+- यह **हरी मटर, फलियों, दालों और अंडों की प्लास्टिक प्रतिकृतियों** की एक प्रदर्शन ट्रे है — संग्रहालय का मुख्य प्रोटीन-समूह मॉडल, जो पौध और पशु दोनों स्रोतों को जोड़ता है।
+- यह एक शिक्षण मॉडल है, जो खाद्य पदार्थों को उनके पकाने के तरीके के बजाय प्रोटीन-स्रोत के रूप में उनकी साझा भूमिका के अनुसार समूहित करता है।
+
+**पोषण संबंधी लाभ**
+
+- **दालें, फलियां और हरी मटर** (मसूर, मूंग, कुल्थी, उड़द, चना, राजमा, लोबिया, सोयाबीन) प्रोटीन के समृद्ध पौध-स्रोत हैं, और कम वसा, उच्च फाइबर वाले खाद्य पदार्थ हैं जो **आयरन, पोटैशियम, ज़िंक और मैग्नीशियम** भी देते हैं।
+- **अंडे** नौ आवश्यक अमीनो अम्ल युक्त **पूर्ण, उच्च-गुणवत्ता प्रोटीन**, साथ ही विटामिन बी12 और सरलता से अवशोषित होने वाला आयरन देते हैं।
+- दालों में अनाज की तुलना में **लाइसिन** अधिक लेकिन मेथियोनिन/सिस्टीन कम होता है — अनाज में इसका उल्टा होता है — इसलिए दोनों को मिलाने से अमीनो-अम्ल प्रोफ़ाइल पूर्ण हो जाती है।
+
+**संतुलित आहार में भूमिका**
+
+- आईसीएमआर-एनआईएन का 'माई प्लेट फॉर द डे' शाकाहारी 2000 किलोकैलोरी आहार में प्रतिदिन **85 ग्राम दालें** (लगभग 14% ऊर्जा) निर्धारित करता है, या मांसाहारी संस्करण में **55 ग्राम दालें + 70 ग्राम अंडा/मांस/मुर्गी/मछली**।
+- अनुशंसित **अनाज : दाल अनुपात 3 : 1** (कच्चे वज़न में) है, ताकि अमीनो-अम्ल प्रोफ़ाइल एक-दूसरे की पूरक बनकर पूर्ण प्रोटीन दें — जैसे चावल या रोटी के साथ दाल।
+- मांसाहारियों के लिए, किसी दिन **30 ग्राम दाल को अंडे या मांस से बदला जा सकता है**।
+
+**सेवन कैसे बढ़ाएं**
+
+- पूर्ण प्रोटीन पाने के लिए दालों को हमेशा **अनाज के साथ** (दाल-रोटी, दाल-चावल) एक ही भोजन में परोसें, जैसा कि 3:1 अनुपात सुझाता है।
+- पकाने से पहले दालों और मूंग को **अंकुरित करना** पोषक तत्वों की उपलब्धता बढ़ा सकता है और यह एक सरल, किफ़ायती घरेलू तरीका है।
+- जहां अंडे स्वीकार्य और सुलभ हों, वहां **उबला अंडा** एक सरल, किफ़ायती, उच्च-गुणवत्ता प्रोटीन का अतिरिक्त स्रोत है।
+
+**स्रोत:** आईसीएमआर-एनआईएन, विश्व स्वास्थ्य संगठन — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

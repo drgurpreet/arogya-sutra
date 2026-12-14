@@ -1,0 +1,60 @@
+---
+title: "Nutrition Model 10: Milk, Beans, Almond & Paneer"
+subtitle: "Calcium and Protein for Growing Children"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+    mainfont: "Helvetica Neue"
+    toc: false
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \newfontfamily\devanagarifont{Devanagari MT}[Mapping=tex-text]
+---
+
+## English
+
+**What This Model Shows**
+A display tray of plastic replicas of milk, beans, almond and paneer — a dairy-and-protein grouping with special relevance for children and adolescents. A teaching model only, meant to show complementary sources of calcium and protein side by side.
+
+**Nutrition Benefits**
+Milk is rich in calcium and provides good-quality protein (ICMR-NIN). Beans (a pulse/legume) are a low-fat, high-fibre source of plant protein, iron, potassium, zinc and magnesium (ICMR-NIN). Almond contains substantial protein along with healthy fats and minerals. Paneer, along with Bengal gram and tofu, is specifically named by ICMR-NIN as a good source of protein — particularly valued for older children and adolescents, who need both quality protein and calcium for growth.
+
+**Role in a Balanced Diet**
+ICMR-NIN's 'My Plate for the Day' sets milk/curd at 300ml/day (≈11% of energy) in a 2000 Kcal diet, alongside the 85g/day pulses target that beans contribute to. Older children and adolescents are specifically advised to consume adequate milk to fulfil high calcium requirements and achieve optimal peak bone mass, alongside protein-rich foods like paneer and nuts (ICMR-NIN). Almonds count toward the 35g/day nuts & seeds share of the daily plate.
+
+**Enhancing Consumption**
+Ensure children and adolescents get regular daily milk or curd, since this life stage has unusually high calcium needs for peak bone mass (ICMR-NIN). Home-made paneer or curd is a lower-cost, lower-salt alternative to many commercially processed dairy products. Combine beans with cereals (rice/roti) at meals to complete the amino-acid profile, as with other pulses.
+
+\newpage
+
+```{=latex}
+\begingroup\devanagarifont
+\section*{\devanagarifont हिन्दी}
+```
+
+**यह मॉडल क्या दिखाता है**
+यह दूध, सेम/फलियों, बादाम और पनीर की प्लास्टिक प्रतिकृतियों की एक प्रदर्शन ट्रे है — एक डेयरी-और-प्रोटीन समूह जो बच्चों व किशोरों के लिए विशेष रूप से प्रासंगिक है। यह केवल एक शिक्षण मॉडल है, जिसका उद्देश्य कैल्शियम और प्रोटीन के पूरक स्रोतों को साथ-साथ दिखाना है।
+
+**पोषण संबंधी लाभ**
+दूध कैल्शियम से भरपूर है और अच्छी गुणवत्ता का प्रोटीन देता है। सेम/फलियां (एक दाल/फली) कम वसा, उच्च फाइबर वाला पौध प्रोटीन, आयरन, पोटैशियम, ज़िंक और मैग्नीशियम का स्रोत है। बादाम में स्वस्थ वसा और खनिजों के साथ पर्याप्त प्रोटीन होता है। पनीर, चने और टोफू के साथ, आईसीएमआर-एनआईएन द्वारा विशेष रूप से प्रोटीन के अच्छे स्रोत के रूप में बताया गया है — विशेष रूप से बड़े बच्चों और किशोरों के लिए महत्वपूर्ण, जिन्हें वृद्धि के लिए गुणवत्तापूर्ण प्रोटीन और कैल्शियम दोनों चाहिए।
+
+**संतुलित आहार में भूमिका**
+आईसीएमआर-एनआईएन का 'माई प्लेट फॉर द डे' 2000 किलोकैलोरी आहार में दूध/दही को प्रतिदिन 300 मिली (लगभग 11% ऊर्जा) निर्धारित करता है, साथ ही उस 85 ग्राम प्रतिदिन दाल लक्ष्य के साथ जिसमें सेम का योगदान है। बड़े बच्चों और किशोरों को विशेष रूप से उच्च कैल्शियम आवश्यकताओं को पूरा करने और इष्टतम शिखर अस्थि-द्रव्यमान प्राप्त करने के लिए पर्याप्त दूध लेने की सलाह दी जाती है, साथ ही पनीर और मेवों जैसे प्रोटीन-युक्त खाद्य पदार्थ भी। बादाम दैनिक थाली के प्रतिदिन 35 ग्राम मेवे व बीज हिस्से में गिना जाता है।
+
+**सेवन कैसे बढ़ाएं**
+बच्चों और किशोरों को नियमित दैनिक दूध या दही मिलना सुनिश्चित करें, क्योंकि इस जीवन-चरण में शिखर अस्थि-द्रव्यमान के लिए असामान्य रूप से अधिक कैल्शियम आवश्यकता होती है। घर का बना पनीर या दही कई व्यावसायिक रूप से प्रसंस्कृत डेयरी उत्पादों की तुलना में कम लागत, कम नमक वाला विकल्प है। अन्य दालों की तरह, अमीनो-अम्ल प्रोफ़ाइल पूर्ण करने के लिए भोजन में सेम को अनाज के साथ (चावल/रोटी) मिलाएं।
+
+```{=latex}
+\endgroup
+```
+
+## Sources
+- ICMR-NIN — Dietary Guidelines for Indians, 2024. <https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf>
+- ICMR-NIN — Dietary Guidelines for Indians booklet. <https://nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf>
+- WHO — Healthy diet. <https://www.who.int/news-room/fact-sheets/detail/healthy-diet>
+
+*Prepared for the Arogya Sutra museum resource page. Not a substitute for official dietary guidance.*

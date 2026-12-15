@@ -1,0 +1,155 @@
+---
+title: "Cyphenothrin"
+subtitle: "A Pyrethroid Insecticide for Space Spraying"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-cloud-fog2"></i>
+<span class="icon-caption">Space-spray insecticide</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/model-18.svg){fig-alt="Illustrative schematic of cyphenothrin space spraying — a fine aerosol giving rapid knock-down of adult mosquitoes with no lasting residual effect — not a photograph of the museum's physical exhibit. Museum model, Station Health Organization, SMC 2 Wing Air Force." width="70%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/model-18-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/model-18-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** How is cyphenothrin different from the fogging machine we just saw?
+
+**Expert:** It's actually one of the insecticides that machine can disperse — this is the chemical, that's the equipment.
+
+**Student:** What does it do to mosquitoes?
+
+**Expert:** Like other pyrethroids, it disrupts their nervous system on contact and causes rapid knockdown.
+
+**Student:** Does the spray keep killing mosquitoes for days after?
+
+**Expert:** No — it has little or no lasting effect once the fine mist clears from the air.
+
+**Student:** So when is it actually used?
+
+**Expert:** Mainly for emergency response during an active dengue or malaria outbreak.
+
+**Student:** Does it replace larvicide or source reduction?
+
+**Expert:** Never — it only kills flying adults, so it's always paired with those other measures.
+
+**Student:** What should visitors remember?
+
+**Expert:** An emergency fogging round in your own neighborhood is this exact tool at work — buying time, not fixing the root cause.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/model-18-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/model-18-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** साइफेनोथ्रिन, अभी देखी फॉगिंग मशीन से कैसे अलग है?
+
+**विशेषज्ञ:** यह असल में उन कीटनाशकों में से एक है जो वह मशीन छिड़क सकती है — यह रसायन है, वह उपकरण।
+
+**छात्रा:** यह मच्छरों पर क्या असर करता है?
+
+**विशेषज्ञ:** बाकी पाइरेथ्रॉइड की तरह, यह संपर्क में आते ही तंत्रिका तंत्र बिगाड़ देता है।
+
+**छात्रा:** क्या छिड़काव के बाद भी यह दिनों तक मच्छर मारता रहता है?
+
+**विशेषज्ञ:** नहीं — बारीक धुंध हटते ही इसका लगभग कोई असर नहीं बचता।
+
+**छात्रा:** तो इसका इस्तेमाल कब होता है?
+
+**विशेषज्ञ:** मुख्यतः डेंगू या मलेरिया के सक्रिय प्रकोप में आपातकालीन कार्रवाई के लिए।
+
+**छात्रा:** क्या यह लार्वानाशी या स्रोत कटौती की जगह लेता है?
+
+**विशेषज्ञ:** कभी नहीं — यह केवल उड़ते वयस्कों को मारता है, इसलिए हमेशा उनके साथ ही इस्तेमाल होता है।
+
+**छात्रा:** दर्शकों को क्या याद रखना चाहिए?
+
+**विशेषज्ञ:** आपके मोहल्ले में आपातकालीन फॉगिंग यही उपकरण है — यह समय खरीदती है, जड़ की समस्या नहीं सुलझाती।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/model-18.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**What This Model Shows**
+
+- A display of **Cyphenothrin** (specifically d,d,trans-cyphenothrin), a synthetic pyrethroid insecticide formulated for **space spraying** — fogging or ULV misting against flying adult mosquitoes.
+- This complements the museum's Thermal Fogging Machine model: cyphenothrin is one of the actual insecticides that machine (or a cold-fogging ULV sprayer) can disperse.
+- A teaching display of the formulation only — real space-spray application is carried out by trained vector-control teams.
+
+**How It Works**
+
+- Like other pyrethroids, cyphenothrin disrupts an insect's nervous system on contact, causing rapid "knock-down" and death.
+- In space-spray use, it is dispersed as a fine aerosol that drifts through air and vegetation, killing adult mosquitoes it contacts directly — it has little or no lasting ("residual") effect once the spray clears.
+- A d,d,trans-cyphenothrin 5% emulsifiable concentrate formulation is listed among WHO-prequalified vector-control products, approved for both indoor and outdoor space spraying.
+- WHO's space-spray guidance notes this kind of treatment gives rapid knock-down in emergency or epidemic situations, or for seasonal control of flying vectors, rather than long-term suppression.
+
+**Role in Vector-Borne Disease Control**
+
+- Space-spray adulticides like cyphenothrin are an **emergency-response tool** — used to rapidly cut the number of infectious adult mosquitoes during an active dengue, chikungunya, or malaria outbreak.
+- Like fogging in general, it does nothing to mosquito eggs, larvae, or pupae in water, so it is always paired with larviciding and source reduction, never used as a stand-alone strategy.
+- As with other pyrethroids, resistance in local mosquito populations is monitored and factored into which insecticide a programme chooses for a given spraying round.
+
+**Safe / Correct Use or Key Takeaway**
+
+- Space spraying with cyphenothrin is carried out only by **trained operators**, under a coordinated public-health response — not an everyday or household-level activity.
+- Its effect is temporary and area-wide — it buys time during an outbreak, but does not replace eliminating the mosquito's breeding sites.
+- Visitors should take away that an emergency fogging round they may have seen in their own neighbourhood is this exact tool at work — a short-term measure, not a long-term fix.
+
+**Sources:** [WHO Prequalification Team — Gokilaht-S 5EC (d,d,trans-cyphenothrin 5% EC)](https://extranet.who.int/prequal/vector-control-products/gokilaht-s-5ec) · [WHO — Space spray application of insecticides for vector and public health pest control: a practitioner's guide](https://www.who.int/publications/i/item/WHO-CDS-WHOPES-GCDPP-2003.5)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**यह मॉडल क्या दिखाता है**
+
+- यह **साइफेनोथ्रिन** (विशेष रूप से डी,डी-ट्रांस-साइफेनोथ्रिन) का प्रदर्शन है, एक सिंथेटिक पाइरेथ्रॉइड कीटनाशक जो **स्पेस स्प्रेइंग** — उड़ते वयस्क मच्छरों के विरुद्ध फॉगिंग या यूएलवी धुंध — के लिए बनाया गया है।
+- यह संग्रहालय के थर्मल फॉगिंग मशीन मॉडल का पूरक है: साइफेनोथ्रिन उन असली कीटनाशकों में से एक है जिसे वह मशीन (या कोल्ड-फॉगिंग यूएलवी स्प्रेयर) छिड़क सकती है।
+- यह केवल फॉर्मूले का शिक्षण प्रदर्शन है — असली स्पेस-स्प्रे प्रयोग प्रशिक्षित वेक्टर-नियंत्रण दल ही करते हैं।
+
+**यह कैसे काम करता है**
+
+- बाकी पाइरेथ्रॉइड की तरह, साइफेनोथ्रिन संपर्क में आते ही कीट के तंत्रिका तंत्र को बिगाड़ देता है, जिससे वह तुरंत गिर जाता है और मर जाता है।
+- स्पेस-स्प्रे प्रयोग में, इसे बारीक एरोसोल के रूप में फैलाया जाता है जो हवा और झाड़ियों में बहता है, सीधे संपर्क में आने वाले वयस्क मच्छरों को मार देता है; धुंध हटने के बाद इसका लगभग कोई स्थायी ("अवशिष्ट") प्रभाव नहीं रहता।
+- डी,डी-ट्रांस-साइफेनोथ्रिन 5% इमल्सिफायेबल कॉन्सन्ट्रेट फॉर्मूला विश्व स्वास्थ्य संगठन द्वारा पूर्व-योग्य वेक्टर-नियंत्रण उत्पादों में शामिल है, जो इनडोर और आउटडोर दोनों स्पेस स्प्रेइंग के लिए स्वीकृत है।
+- विश्व स्वास्थ्य संगठन का स्पेस-स्प्रे मार्गदर्शन बताता है कि इस तरह का उपचार आपातकालीन या महामारी की स्थितियों में, या उड़ने वाले वाहकों के मौसमी नियंत्रण के लिए तेज़ी से मच्छर गिराता है, दीर्घकालिक दमन के लिए नहीं।
+
+**रोग नियंत्रण में भूमिका**
+
+- साइफेनोथ्रिन जैसे स्पेस-स्प्रे एडल्टिसाइड **आपातकालीन-प्रतिक्रिया उपकरण** हैं — सक्रिय डेंगू, चिकनगुनिया, या मलेरिया प्रकोप के दौरान संक्रामक वयस्क मच्छरों की संख्या तेज़ी से घटाने के लिए इस्तेमाल होते हैं।
+- सामान्य फॉगिंग की तरह, यह पानी में मौजूद मच्छर के अंडे, लार्वा, या प्यूपा पर कोई असर नहीं करता, इसीलिए इसे हमेशा लार्वानाशन और स्रोत कटौती के साथ इस्तेमाल किया जाता है, कभी अकेले नहीं।
+- अन्य पाइरेथ्रॉइड की तरह, स्थानीय मच्छर आबादी में प्रतिरोध की निगरानी की जाती है और यह तय करता है कि किसी छिड़काव दौर के लिए कार्यक्रम कौन-सा कीटनाशक चुनता है।
+
+**सुरक्षित उपयोग या मुख्य बात**
+
+- साइफेनोथ्रिन से स्पेस स्प्रेइंग केवल **प्रशिक्षित संचालकों** द्वारा, एक समन्वित सार्वजनिक-स्वास्थ्य प्रतिक्रिया के तहत की जाती है — यह रोज़मर्रा या घरेलू स्तर की गतिविधि नहीं है।
+- इसका असर अस्थायी और क्षेत्र-व्यापी होता है — यह प्रकोप के दौरान समय खरीदता है, लेकिन मच्छर के प्रजनन स्थलों को खत्म करने का विकल्प नहीं है।
+- दर्शकों को समझना चाहिए कि उनके अपने मोहल्ले में देखा गया आपातकालीन फॉगिंग दौर यही उपकरण है — एक अल्पकालिक उपाय, दीर्घकालिक समाधान नहीं।
+
+**स्रोत:** विश्व स्वास्थ्य संगठन — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

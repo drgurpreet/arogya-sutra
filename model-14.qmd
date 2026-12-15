@@ -1,0 +1,155 @@
+---
+title: "Foot Powder"
+subtitle: "A Simple Preventive Measure Against Fungal Foot Infection"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-bandaid"></i>
+<span class="icon-caption">Field hygiene</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/model-14.svg){fig-alt="Illustrative schematic of antifungal foot powder and its application to clean, dry feet — not a photograph of the museum's physical exhibit. Museum model, Station Health Organization, SMC 2 Wing Air Force." width="70%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/model-14-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/model-14-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** Why is foot powder in a health museum?
+
+**Expert:** It's a simple example of preventive health equipment, not just a toiletry.
+
+**Student:** What does it actually prevent?
+
+**Expert:** A fungal skin infection of the feet, commonly called athlete's foot.
+
+**Student:** Why do feet get this infection so easily?
+
+**Expert:** Fungi love warm, moist places — closed shoes and sweaty socks are perfect for them.
+
+**Student:** How does the powder actually help?
+
+**Expert:** It absorbs moisture and keeps skin dry, and many versions add an antifungal ingredient too.
+
+**Student:** Who needs this the most?
+
+**Expert:** Anyone wearing closed footwear for long hours, especially in hot or humid conditions.
+
+**Student:** So what's the simple takeaway?
+
+**Expert:** Dry feet, clean socks, and daily powder prevent a problem that's easy to avoid but hard to ignore.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/model-14-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/model-14-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** स्वास्थ्य संग्रहालय में फुट पाउडर क्यों है?
+
+**विशेषज्ञ:** यह निवारक स्वास्थ्य उपकरण का एक सरल उदाहरण है, सिर्फ श्रृंगार की चीज़ नहीं।
+
+**छात्रा:** यह असल में किससे बचाता है?
+
+**विशेषज्ञ:** पैरों के फंगल संक्रमण से, जिसे आमतौर पर एथलीट्स फुट कहा जाता है।
+
+**छात्रा:** पैरों में यह संक्रमण इतनी आसानी से क्यों होता है?
+
+**विशेषज्ञ:** फंगस को गर्म और नम जगह पसंद है — बंद जूते और पसीने से भीगी मोज़े उसके लिए एकदम सही हैं।
+
+**छात्रा:** पाउडर कैसे मदद करता है?
+
+**विशेषज्ञ:** यह नमी सोखकर त्वचा को सूखा रखता है, और कई में एंटीफंगल तत्व भी मिला होता है।
+
+**छात्रा:** इसकी सबसे ज्यादा जरूरत किसे होती है?
+
+**विशेषज्ञ:** जो लंबे समय तक बंद जूते पहनते हैं, खासकर गर्म या नम मौसम में।
+
+**छात्रा:** सीधी-सी बात क्या है?
+
+**विशेषज्ञ:** सूखे पैर, साफ मोज़े, और रोज़ पाउडर — यह आसानी से टल सकने वाली समस्या रोक देते हैं।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/model-14.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**What This Model Shows**
+
+- A display of **antifungal foot powder**, a simple personal-hygiene product used to prevent fungal skin infection of the feet (**tinea pedis**, commonly called athlete's foot).
+- It represents a basic, low-cost preventive item rather than a treatment for an already-established infection.
+- Foot powder is included here alongside the museum's vector-control exhibits as an example of **everyday preventive health equipment**, not a disease model itself.
+
+**How It Works**
+
+- Fungi that cause tinea pedis thrive in **warm, moist** conditions — inside closed shoes, sweaty socks, or communal showers and locker rooms.
+- Foot powder works mainly by **absorbing moisture**, keeping the skin between the toes and on the sole dry; many formulations also carry an added antifungal agent.
+- CDC's general guidance for preventing this kind of fungal skin infection centres on keeping feet clean and dry, changing socks and shoes regularly, and not going barefoot in shared wet areas such as showers or locker rooms.
+- Footwear that traps moisture — closed boots worn for long hours, especially in hot or humid conditions — creates exactly the warm, damp environment these fungi need to grow.
+
+**Role in Field/Garrison Health**
+
+- For personnel on duty for long hours in closed boots, especially in hot or humid conditions, fungal foot infections are a common, preventable cause of discomfort and lost duty time.
+- Daily foot powder use, alongside clean dry socks and well-fitted footwear, is a simple measure to reduce this risk — the kind of basic preventive habit field-hygiene practice emphasizes.
+- It complements, rather than replaces, good footwear practice: rotating shoes so each pair can dry out, and changing socks whenever feet have been wet.
+
+**Safe / Correct Use or Key Takeaway**
+
+- Apply lightly and evenly to clean, dry feet, including between the toes, as part of a daily hygiene routine — more often if feet sweat heavily.
+- Powder is a **preventive/supportive** measure; an already worsening or spreading fungal infection still needs proper antifungal treatment and, if needed, medical review.
+- Simple daily habits — dry feet, clean socks, breathable or rotated footwear — do more to prevent this common problem than any single product.
+
+**Sources:** [CDC — Ringworm Prevention](https://www.cdc.gov/ringworm/aboutemergingringworm/index.html) · [CDC — Healthy Habits: Foot Hygiene](https://www.cdc.gov/hygiene/about/foot-hygiene.html)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**यह मॉडल क्या दिखाता है**
+
+- यह **एंटीफंगल फुट पाउडर** का प्रदर्शन है, पैरों के फंगल त्वचा संक्रमण (**टीनिया पेडिस**, आमतौर पर एथलीट्स फुट) से बचाव का एक सरल, व्यक्तिगत-स्वच्छता उत्पाद।
+- यह पहले से बन चुके संक्रमण का इलाज नहीं, बल्कि एक सस्ता, बुनियादी निवारक उत्पाद है।
+- फुट पाउडर को यहां संग्रहालय के वेक्टर-नियंत्रण प्रदर्शनों के साथ **रोज़मर्रा के निवारक स्वास्थ्य उपकरण** के उदाहरण के रूप में शामिल किया गया है।
+
+**यह कैसे काम करता है**
+
+- टीनिया पेडिस फैलाने वाले फंगस **गर्म, नम** परिस्थितियों में पनपते हैं — बंद जूतों, पसीने से भीगी मोज़ों, या साझा स्नानघरों में।
+- फुट पाउडर मुख्यतः **नमी सोखकर** काम करता है, पैर की उंगलियों के बीच और तलवे की त्वचा को सूखा रखता है; कई में एंटीफंगल तत्व भी मिला होता है।
+- इस तरह के फंगल संक्रमण से बचाव के लिए सीडीसी का सामान्य मार्गदर्शन पैरों को साफ-सूखा रखने, मोज़े-जूते नियमित बदलने, और साझा गीली जगहों में नंगे पैर न चलने पर केंद्रित है।
+- नमी रोकने वाले जूते — खासकर गर्म या नम मौसम में लंबे समय तक पहने गए बंद बूट — फंगस के पनपने के लिए एकदम सही गर्म-नम वातावरण बनाते हैं।
+
+**फील्ड/सेना स्वास्थ्य में भूमिका**
+
+- लंबे समय तक बंद बूट पहनकर ड्यूटी करने वाले कर्मियों में, विशेषकर गर्म या नम मौसम में, फंगल पैर संक्रमण एक सामान्य लेकिन टाला जा सकने वाला कारण है जो असुविधा और ड्यूटी-हानि का कारण बनता है।
+- साफ-सूखी मोज़ों और सही-फिट जूतों के साथ रोज़ाना फुट पाउडर का इस्तेमाल, इस जोखिम को घटाने का एक सरल उपाय है।
+- यह अच्छे जूता-अभ्यास का विकल्प नहीं, पूरक है — जूतों को बारी-बारी पहनना ताकि वे सूख सकें, और गीले पैरों पर मोज़े तुरंत बदलना।
+
+**सुरक्षित उपयोग या मुख्य बात**
+
+- साफ, सूखे पैरों पर, उंगलियों के बीच सहित, हल्के-समान रूप से लगाएं — पसीना अधिक आए तो ज़्यादा बार।
+- पाउडर एक **निवारक/सहायक** उपाय है; बढ़ता या फैलता संक्रमण उचित एंटीफंगल इलाज और ज़रूरत पड़ने पर चिकित्सकीय जांच मांगता है।
+- सूखे पैर, साफ मोज़े, और बारी-बारी जूते पहनना — कोई भी एक उत्पाद इतना असर नहीं करता जितना ये सरल आदतें।
+
+**स्रोत:** सीडीसी (रोग नियंत्रण केंद्र) — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

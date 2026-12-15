@@ -1,0 +1,153 @@
+---
+title: "Mosquito-Killing Electric Bat"
+subtitle: "A Household Personal-Level Vector-Control Device"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-lightning-charge"></i>
+<span class="icon-caption">Household vector control</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/model-19.svg){fig-alt="Illustrative schematic of a battery-powered electric mosquito swatter — an electrified mesh grid killing a mosquito on direct contact — not a photograph of the museum's physical exhibit. Museum model, Station Health Organization, SMC 2 Wing Air Force." width="70%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/model-19-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/model-19-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** Is this electric swatter actually recommended by WHO?
+
+**Expert:** No — it isn't part of WHO's formally evaluated vector-control tools at all.
+
+**Student:** Then why is it in the museum?
+
+**Expert:** Because it's one of the most common household tools people actually use against mosquitoes in India.
+
+**Student:** How does it work?
+
+**Expert:** A battery charges a capacitor that energizes a mesh grid — touch it, and the mosquito is shocked instantly.
+
+**Student:** Can it treat a whole room at once?
+
+**Expert:** No, only direct contact, one insect at a time — nothing like fogging or spraying.
+
+**Student:** Is it safe to use?
+
+**Expert:** Yes, if kept away from children's hands and never touched while switched on.
+
+**Student:** What's the real lesson here?
+
+**Expert:** Killing a few mosquitoes indoors matters far less than removing the water where hundreds more are breeding outside.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/model-19-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/model-19-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** क्या यह इलेक्ट्रिक बैट विश्व स्वास्थ्य संगठन द्वारा अनुशंसित है?
+
+**विशेषज्ञ:** नहीं — यह विश्व स्वास्थ्य संगठन के औपचारिक रूप से जांचे गए वेक्टर-नियंत्रण उपकरणों में शामिल नहीं है।
+
+**छात्रा:** फिर यह संग्रहालय में क्यों है?
+
+**विशेषज्ञ:** क्योंकि भारत में घरों में मच्छरों के खिलाफ यह सबसे आम इस्तेमाल होने वाला उपकरण है।
+
+**छात्रा:** यह काम कैसे करता है?
+
+**विशेषज्ञ:** बैटरी एक कैपेसिटर चार्ज करती है जो जाली को ऊर्जा देती है — छूते ही मच्छर को तुरंत झटका लगता है।
+
+**छात्रा:** क्या यह पूरे कमरे को एक साथ साफ कर सकता है?
+
+**विशेषज्ञ:** नहीं, केवल सीधे संपर्क से, एक बार में एक कीट — फॉगिंग या छिड़काव जैसा कुछ नहीं।
+
+**छात्रा:** क्या इसका इस्तेमाल सुरक्षित है?
+
+**विशेषज्ञ:** हां, अगर बच्चों की पहुंच से दूर रखा जाए और चालू हालत में जाली को कभी न छुआ जाए।
+
+**छात्रा:** यहां असली सीख क्या है?
+
+**विशेषज्ञ:** घर के अंदर कुछ मच्छर मारना उतना मायने नहीं रखता, जितना बाहर उस पानी को हटाना जहां सैकड़ों और पनप रहे हैं।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/model-19.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**What This Model Shows**
+
+- A display of a **battery-powered electric mosquito swatter ("bat")** — a handheld, racket-shaped device with an electrified mesh that kills mosquitoes and other flying insects on contact.
+- This is a widely used household item in India, shown here as an example of an informal, personal-level vector-control practice, alongside the museum's professional-grade vector-control equipment.
+- A teaching display, not a product endorsement — effectiveness and safety vary by device and manufacturer.
+
+**How It Works**
+
+- The device carries a small rechargeable or disposable battery that charges an internal capacitor, which energizes a **mesh grid** on the racket's head.
+- When a mosquito (or other small flying insect) touches the mesh, it completes an electrical circuit and is killed instantly by the resulting shock.
+- It kills on direct, individual contact only — unlike fogging or space spraying, it cannot treat a whole room or outdoor area at once.
+
+**Role in Vector-Borne Disease Control**
+
+- Electric swatters are **not** among the vector-control interventions formally evaluated or recommended through WHO's pesticide evaluation process — WHO's recognized personal-protection measures are chemical repellents, insecticide-treated nets, window/door screens, and protective clothing (CDC).
+- In practice, they are a popular **supplementary household tool** for killing individual mosquitoes indoors, but they do nothing to reduce breeding sites, and cannot substitute for source reduction, nets, or repellents against disease transmission.
+- They are included in this museum's vector-control section to show the full range of tools people actually use at home — from the professionally evaluated equipment nearby to simple household items like this one.
+
+**Safe / Correct Use or Key Takeaway**
+
+- Keep the mesh away from children's hands, and never touch the mesh while the device is switched on — even though the shock is brief, it is still an electrical charge.
+- Used sensibly, it is a reasonable way to deal with mosquitoes already inside a room — but it is not a substitute for a mosquito net while sleeping, or for eliminating standing water nearby.
+- Visitors should take away that killing the few mosquitoes already indoors matters far less, for disease control, than removing the water where hundreds more are breeding outside.
+
+**Sources:** [CDC — Prevent Mosquito Bites](https://www.cdc.gov/mosquitoes/mosquito-bites/prevent-mosquito-bites.html) · WHO's vector-control evaluation process does not list electric swatters as an evaluated intervention — disclosed here rather than overstated.
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**यह मॉडल क्या दिखाता है**
+
+- यह एक **बैटरी-चालित इलेक्ट्रिक मच्छर बैट** का प्रदर्शन है — हाथ में पकड़ने वाला, रैकेट के आकार का उपकरण जिसकी विद्युतीकृत जाली मच्छरों और अन्य छोटे उड़ने वाले कीटों को संपर्क में आते ही मार देती है।
+- यह भारत में व्यापक रूप से इस्तेमाल होने वाली घरेलू वस्तु है, जिसे यहां संग्रहालय के पेशेवर-स्तरीय वेक्टर-नियंत्रण उपकरणों के साथ, एक अनौपचारिक, व्यक्तिगत-स्तर के वेक्टर-नियंत्रण अभ्यास के उदाहरण के रूप में दिखाया गया है।
+- यह एक शिक्षण प्रदर्शन है, किसी उत्पाद का समर्थन नहीं — प्रभावशीलता और सुरक्षा उपकरण और निर्माता के अनुसार भिन्न होती है।
+
+**यह कैसे काम करता है**
+
+- इस उपकरण में एक छोटी रिचार्जेबल या डिस्पोज़ेबल बैटरी होती है जो एक आंतरिक कैपेसिटर चार्ज करती है, जो रैकेट के सिरे पर लगी **जाली** को ऊर्जा देती है।
+- जब कोई मच्छर (या अन्य छोटा उड़ने वाला कीट) जाली को छूता है, तो विद्युत परिपथ पूरा हो जाता है और परिणामी झटके से वह तुरंत मर जाता है।
+- यह केवल सीधे, व्यक्तिगत संपर्क से मारता है — फॉगिंग या स्पेस स्प्रेइंग के विपरीत, यह एक साथ पूरे कमरे या बाहरी क्षेत्र का उपचार नहीं कर सकता।
+
+**रोग नियंत्रण में भूमिका**
+
+- इलेक्ट्रिक बैट विश्व स्वास्थ्य संगठन की कीटनाशक मूल्यांकन प्रक्रिया द्वारा औपचारिक रूप से मूल्यांकित या अनुशंसित वेक्टर-नियंत्रण उपायों में **शामिल नहीं** है — विश्व स्वास्थ्य संगठन द्वारा मान्यता प्राप्त व्यक्तिगत-सुरक्षा उपाय हैं: रासायनिक रिपेलेंट, कीटनाशक-उपचारित मच्छरदानी, खिड़की/दरवाज़े की जाली, और सुरक्षात्मक कपड़े (सीडीसी)।
+- व्यवहार में, यह घर के अंदर व्यक्तिगत मच्छरों को मारने का एक लोकप्रिय **पूरक घरेलू उपकरण** है, लेकिन यह प्रजनन स्थलों को घटाने में कुछ नहीं करता, और रोग संचरण के विरुद्ध स्रोत कटौती, मच्छरदानी, या रिपेलेंट का विकल्प नहीं बन सकता।
+- इसे संग्रहालय के इस खंड में शामिल किया गया है ताकि लोग घर पर असल में जो उपकरण इस्तेमाल करते हैं उनकी पूरी श्रृंखला दिखाई जाए — पास के पेशेवर रूप से जांचे गए उपकरणों से लेकर इस जैसी सरल घरेलू वस्तु तक।
+
+**सुरक्षित उपयोग या मुख्य बात**
+
+- जाली को बच्चों की पहुंच से दूर रखें, और उपकरण चालू होने पर जाली को कभी न छुएं — झटका भले ही संक्षिप्त हो, फिर भी यह विद्युत आवेश है।
+- समझदारी से इस्तेमाल करने पर, यह कमरे में पहले से मौजूद मच्छरों से निपटने का एक उचित तरीका है — लेकिन यह सोते समय मच्छरदानी या आस-पास के खड़े पानी को खत्म करने का विकल्प नहीं है।
+- दर्शकों को समझना चाहिए कि घर के अंदर कुछ मच्छर मारना, रोग नियंत्रण के लिए, उतना मायने नहीं रखता जितना बाहर उस पानी को हटाना जहां सैकड़ों और पनप रहे हैं।
+
+**स्रोत:** सीडीसी (रोग नियंत्रण केंद्र); विश्व स्वास्थ्य संगठन की वेक्टर-नियंत्रण मूल्यांकन प्रक्रिया इलेक्ट्रिक बैट को एक जांचे गए उपाय के रूप में सूचीबद्ध नहीं करती — यह यहां स्पष्ट रूप से बताया गया है, बढ़ा-चढ़ाकर नहीं।
+:::
+:::

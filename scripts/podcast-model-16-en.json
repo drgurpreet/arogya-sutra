@@ -1,0 +1,14 @@
+[
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Isn't Odomos just a regular product? Why is it in a museum?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "It's here as an example of personal protection, something you apply yourself, not something a team sprays."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "How does a repellent actually work?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "It doesn't kill mosquitoes, it stops them from sensing where your skin is."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Does a higher concentration work better?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "It mostly means longer protection time, not a stronger effect at any one moment."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Can repellent replace a mosquito net?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "No, it's one layer of protection, not a substitute for a net or window screens."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Any rule for applying it?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Only on exposed skin, never under clothing, and always follow the product's own label."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What should visitors take away?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Protecting yourself and controlling mosquitoes at the source both matter, neither alone is enough."}
+]

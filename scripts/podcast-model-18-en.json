@@ -1,0 +1,14 @@
+[
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "How is cyphenothrin different from the fogging machine we just saw?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "It's actually one of the insecticides that machine can disperse, this is the chemical, that's the equipment."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What does it do to mosquitoes?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Like other pyrethroids, it disrupts their nervous system on contact and causes rapid knockdown."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Does the spray keep killing mosquitoes for days after?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "No, it has little or no lasting effect once the fine mist clears from the air."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "So when is it actually used?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Mainly for emergency response during an active dengue or malaria outbreak."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Does it replace larvicide or source reduction?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Never, it only kills flying adults, so it's always paired with those other measures."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What should visitors remember?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "An emergency fogging round in your own neighborhood is this exact tool at work, buying time, not fixing the root cause."}
+]

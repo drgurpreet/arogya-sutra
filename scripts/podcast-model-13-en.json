@@ -1,0 +1,14 @@
+[
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Why is there an investigation kit in a health museum?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "It shows the tools used to find the source when many people fall sick from food or water at once."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What's actually inside a kit like this?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Sample bottles, water-test strips, specimen forms, gloves, and a cold-chain cooler box."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What's the very first step when an outbreak is suspected?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Confirming the diagnosis, then listing every case, who, when, and where they got sick."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Why do the samples need to stay cold?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "A warm or delayed sample can make lab results useless, so the cold chain is critical."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Who actually uses this kit in India?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Field teams under India's Integrated Disease Surveillance Programme, IDSP."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What should visitors remember?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Report a sudden cluster of vomiting or diarrhea quickly, that's what starts an investigation like this."}
+]

@@ -1,0 +1,14 @@
+[
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Why is foot powder in a health museum?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "It's a simple example of preventive health equipment, not just a toiletry."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What does it actually prevent?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "A fungal skin infection of the feet, commonly called athlete's foot."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Why do feet get this infection so easily?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Fungi love warm, moist places, closed shoes and sweaty socks are perfect for them."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "How does the powder actually help?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "It absorbs moisture and keeps skin dry, and many versions add an antifungal ingredient too."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Who needs this the most?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Anyone wearing closed footwear for long hours, especially in hot or humid conditions."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "So what's the simple takeaway?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Dry feet, clean socks, and daily powder prevent a problem that's easy to avoid but hard to ignore."}
+]

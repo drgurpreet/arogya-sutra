@@ -1,0 +1,14 @@
+[
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What is cyfluthrin used for?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "It's a pyrethroid insecticide sprayed on indoor walls to kill mosquitoes that rest there after biting."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Why would a mosquito rest on a wall?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Many mosquito species rest on indoor surfaces to digest a blood meal before flying off again."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "How does the spray actually kill them?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "It acts on the mosquito's nervous system on contact, causing rapid knockdown."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Does this insecticide ever stop working?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Yes, mosquitoes can develop resistance, and it can spread across the whole pyrethroid class."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "So programmes just keep using the same insecticide?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "No, they rotate or combine insecticide classes based on local resistance data."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What's the big picture here?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "The wall a mosquito rests on is itself a control point, that's exactly what this spraying targets."}
+]

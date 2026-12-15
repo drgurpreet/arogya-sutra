@@ -1,0 +1,153 @@
+---
+title: "Odomos"
+subtitle: "A Topical Mosquito Repellent for Personal Protection"
+---
+
+::: {.column-margin}
+::: {.topic-icon-margin}
+<i class="bi bi-shield-check"></i>
+<span class="icon-caption">Personal protection</span>
+:::
+:::
+
+::: {.poster-image}
+![](images/model-16.svg){fig-alt="Illustrative schematic of a topical mosquito repellent applied to skin, repelling rather than killing a mosquito — not a photograph of the museum's physical exhibit. Museum model, Station Health Organization, SMC 2 Wing Air Force." width="70%"}
+:::
+
+## 🎧 Podcast
+
+::: {.panel-tabset}
+## English
+
+<audio controls preload="none" src="audio/model-16-en.m4a">
+Your browser does not support the audio element. [Download the English podcast](audio/model-16-en.m4a).
+</audio>
+
+::: {.callout-note collapse="true" title="Read along (English transcript)"}
+**Student:** Isn't Odomos just a regular product? Why is it in a museum?
+
+**Expert:** It's here as an example of personal protection — something you apply yourself, not something a team sprays.
+
+**Student:** How does a repellent actually work?
+
+**Expert:** It doesn't kill mosquitoes — it stops them from sensing where your skin is.
+
+**Student:** Does a higher concentration work better?
+
+**Expert:** It mostly means longer protection time, not a stronger effect at any one moment.
+
+**Student:** Can repellent replace a mosquito net?
+
+**Expert:** No — it's one layer of protection, not a substitute for a net or window screens.
+
+**Student:** Any rule for applying it?
+
+**Expert:** Only on exposed skin, never under clothing, and always follow the product's own label.
+
+**Student:** What should visitors take away?
+
+**Expert:** Protecting yourself and controlling mosquitoes at the source both matter — neither alone is enough.
+:::
+
+## हिन्दी
+
+<audio controls preload="none" src="audio/model-16-hi.m4a">
+आपका ब्राउज़र ऑडियो चलाने का समर्थन नहीं करता। [हिन्दी पॉडकास्ट डाउनलोड करें](audio/model-16-hi.m4a)।
+</audio>
+
+::: {.callout-note collapse="true" title="पढ़ने के लिए (हिन्दी प्रतिलेख)"}
+::: {.hindi}
+**छात्रा:** ओडोमॉस तो एक आम उत्पाद है, यह संग्रहालय में क्यों है?
+
+**विशेषज्ञ:** यह व्यक्तिगत सुरक्षा का उदाहरण है — कोई टीम नहीं, आप खुद इसे लगाते हैं।
+
+**छात्रा:** रिपेलेंट असल में कैसे काम करता है?
+
+**विशेषज्ञ:** यह मच्छर को नहीं मारता — यह उसे आपकी त्वचा का पता लगाने से रोकता है।
+
+**छात्रा:** क्या ज़्यादा सांद्रता का मतलब ज़्यादा असर है?
+
+**विशेषज्ञ:** इसका मतलब मुख्यतः ज़्यादा देर तक सुरक्षा है, किसी एक पल में ज़्यादा तेज़ असर नहीं।
+
+**छात्रा:** क्या रिपेलेंट मच्छरदानी की जगह ले सकता है?
+
+**विशेषज्ञ:** नहीं — यह सुरक्षा की एक परत है, मच्छरदानी या जाली का विकल्प नहीं।
+
+**छात्रा:** इसे लगाने का कोई नियम है?
+
+**विशेषज्ञ:** केवल खुली त्वचा पर, कभी कपड़ों के नीचे नहीं, और हमेशा उत्पाद के अपने लेबल के अनुसार।
+
+**छात्रा:** दर्शकों को क्या समझना चाहिए?
+
+**विशेषज्ञ:** खुद को बचाना और मच्छर को स्रोत पर रोकना — दोनों ज़रूरी हैं, अकेले कोई काफी नहीं।
+:::
+:::
+:::
+
+## 📄 Handout
+
+[📄 Download the printable bilingual PDF handout](handouts/model-16.pdf){.btn .btn-primary .handout-button role="button"}
+
+## Detailed Explanation
+
+::: {.panel-tabset}
+## English
+
+::: {.writeup-section}
+**What This Model Shows**
+
+- A display of **Odomos**, a widely sold, commercially available topical mosquito-repellent product in India (cream/lotion/spray), shown here as an example of a personal-protection product rather than a vector-control chemical applied to the environment.
+- Exact active-ingredient formulations differ across Odomos product variants (cream, "naturals" lotion, spray, gel) and are stated on each product's own label — this display represents the *category* of topical repellents, not one verified formulation.
+- It belongs alongside the museum's other personal-protection exhibits (nets, clothing) as something an individual, not a vector-control team, applies themselves.
+
+**How It Works**
+
+- Topical repellents work by interfering with a mosquito's ability to detect and locate exposed human skin, rather than by killing the insect.
+- CDC recommends choosing a repellent that has been registered and evaluated for effectiveness by the relevant regulatory authority, rather than judging a product by brand alone.
+- Repellent should be applied to **exposed skin only** — never under clothing — and, when sunscreen is also used, applied after the sunscreen (CDC).
+
+**Role in Vector-Borne Disease Control**
+
+- Personal protection measures like topical repellents are one of several individual mosquito-bite-prevention measures CDC recommends, alongside protective clothing, screens/air-conditioning, and bed nets.
+- Because repellents protect only the person wearing them (not the surrounding area or breeding sites), they work best *alongside* — never instead of — community-level measures like source reduction and larviciding shown elsewhere in this museum.
+- Repellent use is especially emphasized during peak biting hours and during known disease-transmission seasons for dengue, malaria, and chikungunya.
+
+**Safe / Correct Use or Key Takeaway**
+
+- Always read and follow the specific product's own label for application frequency, age restrictions, and reapplication timing — labels differ between product variants.
+- Repellent is not a substitute for a mosquito net while sleeping, or for protective clothing in high-exposure settings — it is one layer among several.
+- The key takeaway for visitors: protecting yourself personally (repellent, clothing, nets) and controlling mosquitoes at the source (the other exhibits in this section) are both necessary — neither alone is enough.
+
+**Sources:** [CDC — Prevent Mosquito Bites](https://www.cdc.gov/mosquitoes/mosquito-bites/prevent-mosquito-bites.html) · [CDC — Preventing Mosquito Bites](https://www.cdc.gov/mosquitoes/prevention/)
+:::
+
+## हिन्दी
+
+::: {.hindi .writeup-section}
+**यह मॉडल क्या दिखाता है**
+
+- यह **ओडोमॉस** का प्रदर्शन है, भारत में व्यापक रूप से बिकने वाला एक सामयिक (त्वचा पर लगाया जाने वाला) मच्छर-रिपेलेंट उत्पाद (क्रीम/लोशन/स्प्रे), जिसे यहां व्यक्तिगत-सुरक्षा उत्पाद के उदाहरण के रूप में दिखाया गया है, न कि पर्यावरण पर लगाए जाने वाले वेक्टर-नियंत्रण रसायन के रूप में।
+- विभिन्न ओडोमॉस उत्पादों (क्रीम, "नेचुरल्स" लोशन, स्प्रे, जेल) के सक्रिय तत्व अलग-अलग होते हैं और प्रत्येक उत्पाद के अपने लेबल पर दर्शाए जाते हैं — यह प्रदर्शन सामयिक रिपेलेंट की *श्रेणी* दिखाता है, किसी एक पुष्ट फॉर्मूले को नहीं।
+- यह संग्रहालय के अन्य व्यक्तिगत-सुरक्षा प्रदर्शनों (मच्छरदानी, कपड़े) के साथ आता है — ऐसी चीज़ जिसे कोई टीम नहीं, बल्कि व्यक्ति स्वयं अपनाता है।
+
+**यह कैसे काम करता है**
+
+- सामयिक रिपेलेंट मच्छर की उजागर त्वचा का पता लगाने की क्षमता में बाधा डालकर काम करते हैं, न कि कीट को मारकर।
+- सीडीसी सुझाव देता है कि संबंधित नियामक प्राधिकरण द्वारा प्रभावशीलता के लिए पंजीकृत और जांचा गया रिपेलेंट चुनें, केवल ब्रांड के आधार पर नहीं।
+- रिपेलेंट केवल **उजागर त्वचा** पर लगाना चाहिए — कभी कपड़ों के नीचे नहीं — और यदि सनस्क्रीन भी इस्तेमाल हो रहा हो तो उसके बाद लगाएं (सीडीसी)।
+
+**रोग नियंत्रण में भूमिका**
+
+- सामयिक रिपेलेंट जैसे व्यक्तिगत सुरक्षा उपाय, सीडीसी द्वारा सुझाए गए कई व्यक्तिगत मच्छर-काटने-रोकथाम उपायों में से एक हैं, साथ में सुरक्षात्मक कपड़े, जाली/एयर-कंडीशनिंग, और मच्छरदानी भी शामिल हैं।
+- क्योंकि रिपेलेंट केवल उसे लगाने वाले व्यक्ति की रक्षा करता है (आस-पास के क्षेत्र या प्रजनन स्थलों की नहीं), यह इस संग्रहालय में दिखाए गए सामुदायिक उपायों (स्रोत कटौती, लार्वानाशन) के *साथ* सबसे अच्छा काम करता है, उनकी जगह कभी नहीं।
+- डेंगू, मलेरिया, और चिकनगुनिया के पीक काटने के समय और संचरण के मौसम में रिपेलेंट के उपयोग पर विशेष ज़ोर दिया जाता है।
+
+**सुरक्षित उपयोग या मुख्य बात**
+
+- हमेशा उत्पाद के अपने लेबल पर दिए गए उपयोग की आवृत्ति, आयु-सीमा, और दोबारा लगाने के समय का पालन करें — अलग-अलग उत्पादों के लेबल अलग होते हैं।
+- रिपेलेंट सोते समय मच्छरदानी या अधिक जोखिम वाली परिस्थितियों में सुरक्षात्मक कपड़ों का विकल्प नहीं है — यह सुरक्षा की कई परतों में से एक है।
+- दर्शकों के लिए मुख्य बात: खुद को व्यक्तिगत रूप से बचाना (रिपेलेंट, कपड़े, मच्छरदानी) और मच्छर को स्रोत पर नियंत्रित करना (इस खंड के अन्य प्रदर्शन) — दोनों ज़रूरी हैं।
+
+**स्रोत:** सीडीसी (रोग नियंत्रण केंद्र) — पूर्ण सूची अंग्रेज़ी टैब में।
+:::
+:::

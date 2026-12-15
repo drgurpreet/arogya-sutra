@@ -1,0 +1,14 @@
+[
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Is this electric swatter actually recommended by WHO?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "No, it isn't part of WHO's formally evaluated vector-control tools at all."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Then why is it in the museum?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Because it's one of the most common household tools people actually use against mosquitoes in India."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "How does it work?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "A battery charges a capacitor that energizes a mesh grid, touch it, and the mosquito is shocked instantly."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Can it treat a whole room at once?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "No, only direct contact, one insect at a time, nothing like fogging or spraying."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "Is it safe to use?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Yes, if kept away from children's hands and never touched while switched on."},
+  {"speaker": "Student (Aditi)", "voice": "Tara", "rate": 190, "text": "What's the real lesson here?"},
+  {"speaker": "Expert (Dr. Verma)", "voice": "Aman", "rate": 175, "text": "Killing a few mosquitoes indoors matters far less than removing the water where hundreds more are breeding outside."}
+]

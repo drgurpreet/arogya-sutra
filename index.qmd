@@ -92,9 +92,9 @@ page, or pick one directly from the full list below:
 18. [Cyphenothrin](model-18.qmd)
 19. [Mosquito-Killing Electric Bat](model-19.qmd)
 
-### Browse the TCCC stations
+### Browse the Yodha Rakshak Combat Casualty Care (YRCCC) stations
 
-Use the **TCCC** menu in the navigation bar above to open any training
+Use the **YRCCC** menu in the navigation bar above to open any training
 station's page, or pick one directly from the full list below:
 
 1. [Eye Injury](tccc-01.qmd)

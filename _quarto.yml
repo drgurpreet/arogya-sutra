@@ -128,7 +128,7 @@ website:
             text: "Cyphenothrin"
           - href: model-19.qmd
             text: "Mosquito-Killing Electric Bat"
-      - text: TCCC
+      - text: YRCCC
         menu:
           - href: tccc-01.qmd
             text: "Eye Injury"
